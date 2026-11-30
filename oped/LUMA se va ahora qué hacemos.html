@@ -17,7 +17,7 @@
       padding-right: 50px;
       padding-top: 50px;
       padding-bottom: 50px;
-      hyphens: auto;
+      hyphens: none;
       overflow-wrap: break-word;
       text-rendering: optimizeLegibility;
       font-kerning: normal;
@@ -168,7 +168,7 @@
   @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#161614;--fg:#ecebe6;--muted:#a8a59c;--accent:#e08a5f;--rule:#2e2d29}}
   :root[data-theme="dark"]{--bg:#161614;--fg:#ecebe6;--muted:#a8a59c;--accent:#e08a5f;--rule:#2e2d29}
   html{background:var(--bg)}
-  body{background:var(--bg);color:var(--fg);font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:19px;line-height:1.65;max-width:680px;margin:0 auto;padding:48px 16px 80px}
+  body{hyphens:none;-webkit-hyphens:none;text-align:left;background:var(--bg);color:var(--fg);font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:19px;line-height:1.65;max-width:680px;margin:0 auto;padding:48px 16px 80px}
   h1{font-size:2.1em;line-height:1.15;margin:0 0 .4em}
   h1+p em{display:block;color:var(--muted);font-size:1.1em;line-height:1.45;margin-bottom:2em}
   h2{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-size:1.05em;letter-spacing:.02em;margin:2.2em 0 .6em;padding-top:1.2em;border-top:1px solid var(--rule)}
