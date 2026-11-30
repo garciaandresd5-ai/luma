@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>LUMA se va, ��ahora qu�� hacemos?</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body{
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body{
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body{
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody{
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>
+  :root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5f5d57;--accent:#b4532a;--rule:#e4e0d6}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#161614;--fg:#ecebe6;--muted:#a8a59c;--accent:#e08a5f;--rule:#2e2d29}}
+  :root[data-theme="dark"]{--bg:#161614;--fg:#ecebe6;--muted:#a8a59c;--accent:#e08a5f;--rule:#2e2d29}
+  html{background:var(--bg)}
+  body{background:var(--bg);color:var(--fg);font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:19px;line-height:1.65;max-width:680px;margin:0 auto;padding:48px 16px 80px}
+  h1{font-size:2.1em;line-height:1.15;margin:0 0 .4em}
+  h1+p em{display:block;color:var(--muted);font-size:1.1em;line-height:1.45;margin-bottom:2em}
+  h2{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-size:1.05em;letter-spacing:.02em;margin:2.2em 0 .6em;padding-top:1.2em;border-top:1px solid var(--rule)}
+  a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px}
+  strong{font-weight:700}
+  p{margin:0 0 1.1em}
+  p:last-child{font-weight:600}
+  </style>
+</head>
+<body>
+<h1 id="luma-se-va-ahora-qué-hacemos">LUMA se va, ¿ahora qué
+hacemos?</h1>
+<p><em>Cambiar un contratista por otro no va a prender la luz. Puerto
+Rico necesita una red que ningún partido, bonista ni contratista pueda
+capturar.</em></p>
+<p>El 25 de noviembre de 2026, el Tribunal Supremo de Puerto Rico anuló,
+cinco a cuatro, la carta de 2022 que mantenía a LUMA operando nuestra
+red (<a href="https://dts.poderjudicial.pr/ts/2026/2026tspr118.pdf">2026
+TSPR 118</a>). Hay un año para la transición. Mucha gente lo celebró,
+con razón. Pero la pregunta no es si LUMA se va. Es qué hacemos para que
+no nos vuelva a pasar.</p>
+<p>Porque nos va a volver a pasar si lo único que hacemos es buscar otra
+compañía.</p>
+<h2 id="el-problema-no-es-solo-luma">El problema no es solo LUMA</h2>
+<p>LUMA falló en lo suyo. El apagón general del 16 de abril de 2025
+empezó con un árbol sobre una línea y un interruptor que falló porque
+unos roedores le mordieron el cable (<a
+href="https://noticel.com/en/ultima-hora/20261015/el-apagon-de-semana-santa-fue-provocado-por-fallas-en-el-mantenimiento-de-luma/">NotiCel</a>).
+Eso es mantenimiento, y eso es culpa del operador.</p>
+<p>Pero los relevos de carga que dejaron sin luz a 205,778 clientes en
+junio vienen de las plantas. El Negociado de Energía calcula que el
+sistema espera quedarse corto de generación 32.5 días al año, cuando el
+estándar de la industria es 0.1 (<a
+href="https://energia.pr.gov/wp-content/uploads/sites/7/2026/04/20260415-AP20230003-Final-Resolution-and-Order.pdf">orden
+tarifaria del NEPR</a>). Y la factura la dispara el combustible: de los
+casi 34 centavos que pagamos por kilovatio hora, más de 17 son
+combustible importado (<a
+href="https://www.elnuevodia.com/noticias/locales/notas/nueva-tarifa-record-alza-de-18-lleva-el-costo-del-kilovatio-hora-a-336-centavos/">El
+Nuevo Día</a>). En Estados Unidos el promedio ronda los 18. Ningún
+operador nuevo arregla eso.</p>
+<h2 id="la-trampa-de-siempre">La trampa de siempre</h2>
+<p>Cada vez que entregamos la red, entregamos también a la gente, los
+sistemas y el conocimiento, como pasó con LUMA en 2021 y con Genera en
+2023. Así cada operador se vuelve demasiado caro de despedir. Por eso
+hoy discutimos una factura de salida de $1,300 millones que reclama LUMA
+(<a
+href="https://www.sanjuandailystar.com/post/luma-argues-before-high-court-that-voiding-extension-would-cost-1-3-billion">San
+Juan Daily Star</a>) por un arreglo que el Supremo declaró nulo.</p>
+<p>Y antes de que alguien diga “pues que vuelva la AEE”: la AEE nació en
+1941 para ser independiente, y la política se la comió. Las tarifas se
+congelaron de 1989 a 2015 mientras los costos subían, y la diferencia se
+pagó con deuda (<a
+href="https://energia.pr.gov/wp-content/uploads/sites/7/2023/06/20230630-AP20230003-Resolution-and-Order.pdf">NEPR</a>).
+La Legislatura reescribió la junta por ley simple en 2016 y en 2019. La
+junta independiente renunció en pleno el 12 de julio de 2018,
+denunciando que los intereses políticos se ponían por encima de la
+ciudadanía (<a
+href="https://www.telemundopr.com/noticias/destacados/Renuncian-todos-los-miembros-de-la-Junta-de-Gobierno-de-la-AEE--488020941.html">Telemundo
+PR</a>). Y el asiento que eligen los consumidores está vacío desde marzo
+de 2024 porque no se aprobó el dinero para la elección.</p>
+<p>Ni privatizar otra vez ni volver a lo de antes. Hace falta otra
+cosa.</p>
+<h2 id="un-fideicomiso-eléctrico-del-pueblo">Un fideicomiso eléctrico
+del pueblo</h2>
+<p>Propongo crear por ley el <strong>Fideicomiso Eléctrico de Puerto
+Rico</strong>: una entidad pública, sin fines de lucro y fuera del
+Gobierno, dueña de la red y obligada a servirle a quien paga la luz. Su
+razón de ser es proteger la red de los tres que se la han querido
+llevar: los partidos, los bonistas y los contratistas.</p>
+<p>La idea tiene raíces. La coalición Queremos Sol propuso desde 2018
+una junta con miembros elegidos por los clientes y representantes de las
+cooperativas y la academia (<a href="https://queremossolpr.org">Queremos
+Sol</a>). Lo que añado es blindaje.</p>
+<p><strong>Dueño, no rehén.</strong> El fideicomiso sería dueño de las
+líneas, los sistemas, los datos y los expedientes federales, y emplearía
+a los celadores. Podría contratar empresas para trabajos específicos,
+pero nunca dependería de una sola.</p>
+<p><strong>Una junta que no se pueda comprar.</strong> Términos
+escalonados de siete años, para que ningún gobernador nombre la mayoría.
+Destitución solo por causa, con aviso y vista. Experiencia requerida por
+ley. Un asiento elegido por los clientes, con el mismo deber que los
+demás hacia todo el sistema, y esa elección pagada con los ingresos de
+la red. Vistas en español en los pueblos afectados y datos abiertos cada
+mes.</p>
+<p><strong>Una meta clara y en orden.</strong> Primero, confiabilidad
+medida con un número. Después, el menor costo razonable. Siempre dentro
+de la ruta a 100% renovable para 2050 que fija la ley. Paul Tucker, que
+estudió por qué funcionan los bancos centrales independientes, advierte
+que darle a una entidad así varias metas del mismo peso es un error, y
+pone de ejemplo al regulador de energía británico (<a
+href="https://www.jstor.org/stable/j.ctvdmx0qh"><em>Unelected
+Power</em></a>, págs. 346 y 347).</p>
+<p><strong>Las tarifas, fuera de su alcance.</strong> Las sigue fijando
+el Negociado de Energía. Subsidios, pensiones y deuda los decide la
+Legislatura a la luz del día. Y la deuda vieja se queda fuera de la
+factura, como ordenó el Negociado en abril.</p>
+<p><strong>Una red que se abre.</strong> El fideicomiso tendría el deber
+de conectar placas, baterías y microrredes comunitarias como las de Casa
+Pueblo, y la distribución podría operarse por regiones, con cooperativas
+o municipios donde las comunidades lo quieran. Ya hay 1,456 megavatios
+en techos, el 20% de la capacidad de la isla y más que todo el gas (<a
+href="https://www.eia.gov/todayinenergy/detail.php?id=67406">EIA</a>).
+Esa planta la construyó la gente.</p>
+<h2 id="funciona">¿Funciona?</h2>
+<p>La evidencia es alentadora, no perfecta. El economista John Kwoka
+encontró, en más de 500 utilidades de Estados Unidos, que la propiedad
+pública tiene costos más bajos en la distribución, que es justo lo que
+operaba LUMA (<a
+href="https://onlinelibrary.wiley.com/doi/abs/10.1111/j.0008-4085.2005.00296.x">Kwoka,
+2005</a>). La ventaja se sostiene en sistemas cercanos a sus clientes, y
+por eso la distribución regional importa.</p>
+<p>La independencia también tiene precedente. Nuestro Supremo acaba de
+anular un contrato porque le faltó el voto de los miembros
+independientes de una junta, a quienes llamó un “poder de veto”. Y en
+Estados Unidos vimos lo contrario: la junta de la Autoridad del Valle de
+Tennessee no tenía protección contra despidos, y en 2025 el presidente
+de Estados Unidos la dejó sin quórum.</p>
+<h2 id="lo-que-hay-que-hacer-ya">Lo que hay que hacer ya</h2>
+<p><strong>Salvar el dinero federal antes de septiembre de
+2027.</strong> De $7,600 millones en fondos de mitigación de FEMA, solo
+$661 millones estaban obligados en diciembre de 2025, y el resto puede
+vencer (<a
+href="https://files.gao.gov/reports/GAO-26-107772/index.html">GAO</a>).
+Cada proyecto necesita un dueño público cuyos expedientes no se vayan
+con LUMA.</p>
+<p><strong>Negociar la salida de LUMA bajo el tribunal,</strong> con la
+mitad de su pago atado a resultados y la entrega de datos y sistemas. El
+Supremo dijo que la nulidad “no es un evento de terminación”, y eso debe
+pesar en la factura.</p>
+<p><strong>Aprobar el fideicomiso con votos de más de un
+partido.</strong> Si lo aprueba uno solo, el próximo lo deshace.</p>
+<p><strong>Separar el combustible de quien opera las plantas.</strong>
+New Fortress opera las plantas a través de Genera y a la vez les vende
+el gas, y este año reestructuró $6,500 millones en deuda (<a
+href="https://ir.newfortressenergy.com/news-releases/news-release-details/new-fortress-energy-signs-restructuring-support-agreement">NFE</a>).
+No hay que botar a Genera el mismo año que a LUMA y arriesgarnos a otro
+apagón general. Pero hay que tener el plan listo, y no cambiar una
+dependencia del gas importado por otra.</p>
+<h2 id="lo-que-todavía-no-sé">Lo que todavía no sé</h2>
+<p>Una ley ordinaria no amarra a la próxima Legislatura: la supermayoría
+que el Supremo hizo valer se eliminó en 2017 y volvió en 2018, ambas
+veces por ley simple. Blindar el fideicomiso puede requerir meter sus
+protecciones en los contratos de sus bonos, o enmendar la Constitución.
+Lo estoy consultando con constitucionalistas, y les invito a
+corregirme.</p>
+<h2 id="por-qué-importa">Por qué importa</h2>
+<p>Después de María, los hogares de Puerto Rico pasaron en promedio 84
+días sin luz, y 9.5% de los hogares reportó que necesitaba equipo
+respiratorio eléctrico (<a
+href="https://www.nejm.org/doi/full/10.1056/NEJMsa1803972">Kishore y
+otros, 2018</a>). Los apagones no son una molestia. Son un costo que
+pagan primero los enfermos, los viejos y los pueblos de la montaña.</p>
+<p>LUMA se va. Si lo único que cambia es el nombre en la factura, la
+próxima vez que se vaya la luz no será culpa de un contratista. Será
+culpa nuestra.</p>
+</body>
+</html>
