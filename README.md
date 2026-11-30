@@ -1,0 +1,58 @@
+# LUMA se va, ¿ahora qué hacemos?
+
+Investigación y borradores sobre la salida de LUMA Energy de la red eléctrica de Puerto Rico (fallo del Tribunal Supremo, 2026 TSPR 118, 25 de noviembre de 2026) y recomendaciones de política pública.
+
+## Estado al 30 de noviembre de 2026
+
+**Documento principal de trabajo:** `reports/Esquema LUMA se va ahora qué hacemos v2.md`. Es el esquema con fuentes, y en él cada afirmación lleva su enlace.
+
+**Informe completo:**
+- `reports/LUMA se va ahora qué hacemos.md`, versión en español con el título y el tema actuales.
+- `reports/LUMA se va ahora qué en español.md`, traducción con el título original.
+- `reports/LUMA se va ahora qué.md`, en inglés.
+- Nota: estos informes son anteriores a la verificación. Las correcciones están en `research_notes/Fideicomiso eléctrico y verificación/fact_check.md` y ya se aplicaron en el esquema v2. La cita de la disidente sí se corrigió en los tres informes.
+
+**Otros archivos:**
+- `reports/Esquema LUMA se va ahora qué hacemos.md` es el primer esquema, sin verificar.
+- `reports/ledger.py` es el registro de cifras en dólares con fuentes. Úsalo con `python3 reports/ledger.py --metrics`.
+
+## Notas de investigación
+
+**Primera ronda** (`research_notes/LUMA se va ahora qué/`):
+- `luma_exit_status.md` cubre el fallo y la transición.
+- `performance_and_federal_funds.md` cubre la confiabilidad, los costos y FEMA.
+- `debt_and_rates.md` cubre el Título III, las tarifas y las pensiones.
+- `generation_solar_storage.md` cubre la generación, las placas solares, las baterías y el gas.
+- `governance_models.md` cubre LIPA, Jamaica, Kauai, Guam y la regulación por desempeño.
+
+**Segunda ronda** (`research_notes/Fideicomiso eléctrico y verificación/`):
+- `fact_check.md` verifica 39 afirmaciones contra fuentes primarias.
+- `literature_verification.md` verifica 22 lecturas y dice cuáles son gratis y cuáles de pago.
+- `independent_public_models.md` cubre la Fed, *Trump v. Slaughter* y *Trump v. Cook*, TVA, Welsh Water, SMUD y Nebraska.
+- `prepa_independence_history.md` cuenta cómo la AEE perdió su independencia.
+- `supreme_court_opinion.md` es la lectura completa de 2026 TSPR 118, con citas exactas.
+- `pr100_lipa_queremossol.md` está pendiente.
+
+## Decisiones tomadas
+
+- El argumento central es un Fideicomiso Eléctrico: público, sin fines de lucro y fuera del Gobierno, "como una Reserva Federal para la red".
+- El estilo es directo, sin rayas ni guiones en la prosa, con titulares en mayúscula solo al inicio, números del uno al nueve en letras y el símbolo %.
+
+## Pendiente
+
+- El usuario va a leer de Tucker, *Unelected Power*:
+  - el apéndice, págs. 569 a 572;
+  - los caps. 5, 6, 14 y 13.
+
+  Esto es para confirmar los principios del Argumento 3.
+- La pregunta para un abogado constitucionalista: ¿puede una supermayoría en una ley ordinaria obligar a una Legislatura futura? Hay que considerar:
+  - la ruta de los convenios de bonos, la cláusula de contratos;
+  - la enmienda constitucional bajo el Art. VII;
+  - PROMESA.
+
+  El fallo muestra que la supermayoría de los miembros de interés público se quitó en 2017 y se restituyó en 2018 por ley ordinaria. La nota 20 de la disidente de Colón Pérez trata la selección de directores a partir de listas legislativas.
+- Integrar al esquema y al informe los hallazgos del fallo:
+  - "la declaración de nulidad no es un evento de terminación";
+  - la cita corregida de la disidente;
+  - la cita oficial, 2026 TSPR 118.
+- La lista de búsquedas para la biblioteca de BC está en el chat. La versión resumida está en "Lo que te toca buscar a ti" del esquema v2.
