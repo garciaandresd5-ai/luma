@@ -31,7 +31,7 @@ Investigación y borradores sobre la salida de LUMA Energy de la red eléctrica 
 - `independent_public_models.md` cubre la Fed, *Trump v. Slaughter* y *Trump v. Cook*, TVA, Welsh Water, SMUD y Nebraska.
 - `prepa_independence_history.md` cuenta cómo la AEE perdió su independencia.
 - `supreme_court_opinion.md` es la lectura completa de 2026 TSPR 118, con citas exactas.
-- `pr100_lipa_queremossol.md` está pendiente.
+- `pr100_lipa_queremossol.md` cubre el informe final de PR100 con cifras en dólares, los informes de la comisión de LIPA (sin abrir; se usaron fuentes secundarias) y Queremos Sol (el sitio vivo es queremossolpr.org).
 
 ## Decisiones tomadas
 
