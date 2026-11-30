@@ -10,13 +10,13 @@ Porque nos va a volver a pasar si lo único que hacemos es buscar otra compañí
 
 LUMA falló en lo suyo. El apagón general del 16 de abril de 2025 empezó con un árbol sobre una línea y un interruptor que falló porque unos roedores le mordieron el cable ([NotiCel](https://noticel.com/en/ultima-hora/20261015/el-apagon-de-semana-santa-fue-provocado-por-fallas-en-el-mantenimiento-de-luma/)). Eso es mantenimiento, y eso es culpa del operador.
 
-Pero los relevos de carga que dejaron sin luz a 205,778 clientes en junio vienen de las plantas. El Negociado calcula que el sistema espera quedarse corto de generación 32.5 días al año, cuando el estándar de la industria es 0.1 ([orden tarifaria del NEPR](https://energia.pr.gov/wp-content/uploads/sites/7/2026/04/20260415-AP20230003-Final-Resolution-and-Order.pdf)). Y la factura la dispara el combustible: de los casi 34 centavos que pagamos por kilovatio hora, más de 17 son combustible importado ([El Nuevo Día](https://www.elnuevodia.com/noticias/locales/notas/nueva-tarifa-record-alza-de-18-lleva-el-costo-del-kilovatio-hora-a-336-centavos/)). En Estados Unidos el promedio ronda los 18. Ningún operador nuevo arregla eso.
+Pero los relevos de carga que dejaron sin luz a 205,778 clientes en junio vienen de las plantas. El Negociado de Energía calcula que el sistema espera quedarse corto de generación 32.5 días al año, cuando el estándar de la industria es 0.1 ([orden tarifaria del NEPR](https://energia.pr.gov/wp-content/uploads/sites/7/2026/04/20260415-AP20230003-Final-Resolution-and-Order.pdf)). Y la factura la dispara el combustible: de los casi 34 centavos que pagamos por kilovatio hora, más de 17 son combustible importado ([El Nuevo Día](https://www.elnuevodia.com/noticias/locales/notas/nueva-tarifa-record-alza-de-18-lleva-el-costo-del-kilovatio-hora-a-336-centavos/)). En Estados Unidos el promedio ronda los 18. Ningún operador nuevo arregla eso.
 
 ## La trampa de siempre
 
 Cada vez que entregamos la red, entregamos también a la gente, los sistemas y el conocimiento, como pasó con LUMA en 2021 y con Genera en 2023. Así cada operador se vuelve demasiado caro de despedir. Por eso hoy discutimos una factura de salida de $1,300 millones que reclama LUMA ([San Juan Daily Star](https://www.sanjuandailystar.com/post/luma-argues-before-high-court-that-voiding-extension-would-cost-1-3-billion)) por un arreglo que el Supremo declaró nulo.
 
-Y antes de que alguien diga "pues que vuelva la AEE": la AEE nació en 1941 para ser independiente, y la política se la comió. Las tarifas se congelaron de 1989 a 2015 mientras los costos subían, y la diferencia se pagó con deuda ([NEPR](https://energia.pr.gov/wp-content/uploads/sites/7/2023/06/20230630-AP20230003-Resolution-and-Order.pdf)). La Legislatura reescribió la junta por ley simple en 2016 y en 2019. La junta independiente renunció en pleno el 12 de julio de 2018, denunciando que los intereses políticos se ponían por encima de la ciudadanía ([Telemundo PR](https://www.telemundopr.com/noticias/destacados/Renuncian-todos-los-miembros-de-la-Junta-de-Gobierno-de-la-AEE--488020941.html)). Y el asiento que eligen los consumidores está vacío desde marzo de 2024 porque nadie quiso pagar la elección.
+Y antes de que alguien diga "pues que vuelva la AEE": la AEE nació en 1941 para ser independiente, y la política se la comió. Las tarifas se congelaron de 1989 a 2015 mientras los costos subían, y la diferencia se pagó con deuda ([NEPR](https://energia.pr.gov/wp-content/uploads/sites/7/2023/06/20230630-AP20230003-Resolution-and-Order.pdf)). La Legislatura reescribió la junta por ley simple en 2016 y en 2019. La junta independiente renunció en pleno el 12 de julio de 2018, denunciando que los intereses políticos se ponían por encima de la ciudadanía ([Telemundo PR](https://www.telemundopr.com/noticias/destacados/Renuncian-todos-los-miembros-de-la-Junta-de-Gobierno-de-la-AEE--488020941.html)). Y el asiento que eligen los consumidores está vacío desde marzo de 2024 porque no se aprobó el dinero para la elección.
 
 Ni privatizar otra vez ni volver a lo de antes. Hace falta otra cosa.
 
@@ -40,7 +40,7 @@ La idea tiene raíces. La coalición Queremos Sol propuso desde 2018 una junta c
 
 La evidencia es alentadora, no perfecta. El economista John Kwoka encontró, en más de 500 utilidades de Estados Unidos, que la propiedad pública tiene costos más bajos en la distribución, que es justo lo que operaba LUMA ([Kwoka, 2005](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.0008-4085.2005.00296.x)). La ventaja se sostiene en sistemas cercanos a sus clientes, y por eso la distribución regional importa.
 
-La independencia también tiene precedente. Nuestro Supremo acaba de anular un contrato porque le faltó el voto de los miembros independientes de una junta, a quienes llamó un "poder de veto". Y en Estados Unidos vimos lo contrario: la junta de la Autoridad del Valle de Tennessee no tenía protección contra despidos, y en 2025 el presidente la dejó sin quórum.
+La independencia también tiene precedente. Nuestro Supremo acaba de anular un contrato porque le faltó el voto de los miembros independientes de una junta, a quienes llamó un "poder de veto". Y en Estados Unidos vimos lo contrario: la junta de la Autoridad del Valle de Tennessee no tenía protección contra despidos, y en 2025 el presidente de Estados Unidos la dejó sin quórum.
 
 ## Lo que hay que hacer ya
 
@@ -58,6 +58,6 @@ Una ley ordinaria no amarra a la próxima Legislatura: la supermayoría que el S
 
 ## Por qué importa
 
-Después de María, los hogares de Puerto Rico pasaron en promedio 84 días sin luz, y en 9.5% había alguien que necesitaba equipo respiratorio eléctrico ([Kishore y otros, 2018](https://www.nejm.org/doi/full/10.1056/NEJMsa1803972)). Los apagones no son una molestia. Son un costo que pagan primero los enfermos, los viejos y los pueblos de la montaña.
+Después de María, los hogares de Puerto Rico pasaron en promedio 84 días sin luz, y 9.5% de los hogares reportó que necesitaba equipo respiratorio eléctrico ([Kishore y otros, 2018](https://www.nejm.org/doi/full/10.1056/NEJMsa1803972)). Los apagones no son una molestia. Son un costo que pagan primero los enfermos, los viejos y los pueblos de la montaña.
 
 LUMA se va. Si lo único que cambia es el nombre en la factura, la próxima vez que se vaya la luz no será culpa de un contratista. Será culpa nuestra.
