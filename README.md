@@ -42,6 +42,8 @@ Investigación y borradores sobre la salida de LUMA Energy de la red eléctrica 
 **Quiebra de la AEE** (`research_notes/Quiebra de la AEE y el fideicomiso/`):
 - `title_iii_and_the_trust.md` explica cómo el Título III limita el fideicomiso, lee PROMESA, la Ley 83, el Trust Agreement de 1974 y dos opiniones del Primer Circuito, calcula cuánto le sumaría a la factura cada acuerdo con los bonistas y propone crear el fideicomiso dentro del plan de ajuste. Al 1 de diciembre de 2026. Sus 40 afirmaciones están en `audit/claims.csv` como TIII-01 a TIII-40.
 
+**Modelos de gobernanza** (`research_notes/Modelos de gobernanza/governance_frameworks.md`): compara diez marcos de propiedad y gobierno de la red (vuelta a la AEE, operador privado, venta a una empresa privada, autoridad pública, junta electa, municipios, cooperativas, fideicomiso sin fines de lucro, autoridad federal e híbridos) contra la quiebra, la Junta, los fondos federales, la política, las tarifas, la confiabilidad y el plazo. Recomienda un híbrido: fideicomiso como dueño, operador contratado, operador público de reserva, junta mixta electa y cooperativas en el borde. Filas GOV en el registro.
+
 ## Decisiones tomadas
 
 - El argumento central es un Fideicomiso Eléctrico: público, sin fines de lucro y fuera del Gobierno, "como una Reserva Federal para la red".
