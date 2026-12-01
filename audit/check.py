@@ -42,9 +42,11 @@ STATUSES = {
     "partial": "Partly true or worded too strongly; the fix column says how to correct it.",
     "unverified": "Not yet checked against a source we have read.",
     "wrong": "Contradicted by the source; must be removed or corrected.",
+    "assumption": "A model assumption, labeled as one, with the anchor it rests on.",
 }
-PUBLISHABLE = {"verified", "verified_caveat"}
-KINDS = {"primary", "secondary", "own_calc", "opinion"}
+PUBLISHABLE = {"verified", "verified_caveat", "assumption"}
+KINDS = {"primary", "secondary", "own_calc", "opinion", "assumption"}
+BEGIN, END = "<!-- model:begin -->", "<!-- model:end -->"
 
 LINK_RE = re.compile(r"\]\((https?://[^)\s]+)\)")
 BARE_URL_RE = re.compile(r"(?<!\()https?://[^\s)>\]]+")
@@ -93,10 +95,30 @@ def doc_tokens(text: str) -> tuple[dict[str, list[int]], dict[str, list[int]]]:
     return nums, urls
 
 
+def check_model(rows_by_id: dict[str, dict], errors: list[str]) -> str | None:
+    """Every model input must match its ledger row. Returns the model's report text."""
+    sys.path.insert(0, str(ROOT / "model"))
+    try:
+        import trust_cost_model as model  # noqa: PLC0415
+    except ImportError as exc:
+        errors.append(f"model: could not import: {exc}")
+        return None
+    for key, (value, lid) in model.INPUTS.items():
+        row = rows_by_id.get(lid)
+        if row is None:
+            errors.append(f"model input {key}: ledger row {lid} not found")
+            continue
+        allowed = [float(x) for x in split(row.get("expected", ""))]
+        if not any(abs(value - a) <= 1e-9 * max(1.0, abs(a)) for a in allowed):
+            errors.append(f"model input {key} = {value} does not match {lid} expected {row.get('expected')}")
+    return model.report()
+
+
 def main() -> int:
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--strict", action="store_true", help="fail on any claim not verified")
     p.add_argument("--report", action="store_true", help="list open claims with their fixes")
+    p.add_argument("--doc", help="limit --strict to claims in this document (path as in the ledger)")
     args = p.parse_args()
 
     with LEDGER.open(encoding="utf-8", newline="") as f:
@@ -123,7 +145,7 @@ def main() -> int:
         if r.get("calc", "").strip():
             try:
                 got = safe_eval(r["calc"])
-                want = float(r["expected"])
+                want = float(split(r["expected"])[0])
             except (ValueError, SyntaxError, KeyError, TypeError) as exc:
                 errors.append(f"{rid}: calc could not run: {exc}")
             else:
@@ -131,12 +153,23 @@ def main() -> int:
                     errors.append(f"{rid}: calc gives {got:,.4f}, ledger says {want:,.4f}")
         by_doc[r["doc"]].append(r)
 
+    model_text = check_model({r["id"]: r for r in rows}, errors)
+
     for doc, drows in by_doc.items():
         path = ROOT / doc
         if not path.exists():
             errors.append(f"{doc}: file not found")
             continue
-        nums, urls = doc_tokens(path.read_text(encoding="utf-8"))
+        if path.suffix != ".md":
+            continue
+        text = path.read_text(encoding="utf-8")
+        if BEGIN in text:
+            head, rest = text.split(BEGIN, 1)
+            block, tail = rest.split(END, 1)
+            if model_text is not None and block.strip() != model_text.strip():
+                errors.append(f"{doc}: model tables are stale; rerun python3 model/trust_cost_model.py and paste")
+            text = head + "\n" * block.count("\n") + tail
+        nums, urls = doc_tokens(text)
         covered_nums = {norm_num(n) for r in drows for n in split(r.get("numbers", ""))}
         covered_urls = {u for r in drows for u in split(r.get("doc_urls", ""))}
         for n, lines in sorted(nums.items()):
@@ -167,6 +200,8 @@ def main() -> int:
 
     if args.strict:
         for r in open_rows:
+            if args.doc and r["doc"] != args.doc:
+                continue
             errors.append(f"{r['id']}: status {r['status']} is not publishable")
 
     if errors:

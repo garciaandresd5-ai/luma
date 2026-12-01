@@ -14,6 +14,8 @@ Investigación y borradores sobre la salida de LUMA Energy de la red eléctrica 
 
 **Auditoría de afirmaciones:** `audit/claims.csv` tiene una fila por cada afirmación publicada, con su fuente, su estado y lo que hay que corregir. `python3 audit/check.py` falla si un número o un enlace de un texto auditado no tiene fila, y GitHub lo corre en cada push. `--strict` es la vara para publicar. Instrucciones en `audit/README.md`.
 
+**Modelo de costos del fideicomiso:** `reports/Public trust cost model.md`, generado por `model/trust_cost_model.py`. Cada insumo tiene su fila en el registro de auditoría.
+
 **Comparación con el CNE:** `reports/Comparison with CNE.md`.
 
 **Otros archivos:**
