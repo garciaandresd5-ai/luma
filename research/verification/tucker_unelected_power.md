@@ -224,7 +224,7 @@ So if a field cannot meet the Principles, keeping it under political control is 
 
 ## Part B. Applying Tucker to the trust
 
-**Labels.** In this part, **[T]** marks Tucker's own position, with a page cite. **[App]** marks my application or inference, which is not Tucker's. The proposal assessed is Argumento 3 of `reports/Esquema LUMA se va ahora qué hacemos v2.md`. That proposal is a public trust, not part of government, with no PREPA debt. It would own the grid workforce, IT, data and federal files. It could contract private operators or act as operator of last resort. Its board would be protected by supermajority entrenchment, for-cause removal, staggered terms longer than the governor's, a customer-elected seat, NEPR-only rates, no free power or transfers, salaries by formula, and monthly metrics.
+**Labels.** In this part, **[T]** marks Tucker's own position, with a page cite. **[App]** marks my application or inference, which is not Tucker's. The proposal assessed is Argumento 3 of `archive/Esquema LUMA se va ahora qué hacemos v2.md`. That proposal is a public trust, not part of government, with no PREPA debt. It would own the grid workforce, IT, data and federal files. It could contract private operators or act as operator of last resort. Its board would be protected by supermajority entrenchment, for-cause removal, staggered terms longer than the governor's, a customer-elected seat, NEPR-only rates, no free power or transfers, salaries by formula, and monthly metrics.
 
 ### B.0 A framing problem first
 

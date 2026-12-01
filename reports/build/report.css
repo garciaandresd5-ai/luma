@@ -1,0 +1,18 @@
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5b5b57;--rule:#d9d5cc;--accent:#1f5f5b;--th:#efebe3;--zebra:#f5f2ec}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161615;--fg:#e8e6e1;--muted:#a9a69e;--rule:#3a3935;--accent:#7fc4bd;--th:#24231f;--zebra:#1c1b19}}
+:root[data-theme="dark"]{--bg:#161615;--fg:#e8e6e1;--muted:#a9a69e;--rule:#3a3935;--accent:#7fc4bd;--th:#24231f;--zebra:#1c1b19}
+html{background:var(--bg);color:var(--fg)}
+body{margin:0 auto;max-width:46rem;padding:3rem 1rem 4rem;font:17px/1.6 Georgia,"Iowan Old Style","Times New Roman",serif;hyphens:none;overflow-wrap:break-word;background:var(--bg)}
+h1{font-size:2.1rem;line-height:1.2;margin:0 0 .6rem}
+h2{font-size:1.4rem;margin:2.6rem 0 .6rem;padding-top:.6rem;border-top:2px solid var(--accent)}
+h3{font-size:1.1rem;margin:1.8rem 0 .4rem}
+h1+p em{color:var(--muted)}
+a{color:var(--accent)}
+code{font-size:.85em;background:var(--th);padding:0 .25em;border-radius:3px}
+.tablewrap{overflow-x:auto;margin:1.2rem 0}
+table{border-collapse:collapse;width:100%;font:14px/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+th,td{border-bottom:1px solid var(--rule);padding:.4rem .5rem;text-align:left;vertical-align:top}
+th{background:var(--th);font-weight:600}
+tbody tr:nth-child(even){background:var(--zebra)}
+p strong:first-child{color:var(--accent)}
+@media print{body{max-width:none;font-size:11pt;padding:0}h2{break-after:avoid;page-break-after:avoid}table{font-size:8.5pt}tr{break-inside:avoid}a{color:inherit;text-decoration:none}}

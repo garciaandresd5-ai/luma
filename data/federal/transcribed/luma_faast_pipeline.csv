@@ -1,0 +1,13 @@
+quarter_end,status,projects,est_amount_billion,note
+2025-12-31,preliminary engineering,0,0,
+2025-12-31,detailed SOW submitted pending FEMA obligation,51,1.9,printed as $1.9 ($M); header says billions
+2025-12-31,obligated in detailed engineering,27,0.349,printed as $349 ($M)
+2025-12-31,obligated construction started,204,2.6,
+2026-03-31,preliminary engineering,0,0,
+2026-03-31,detailed SOW submitted pending FEMA obligation,31,1.6,
+2026-03-31,obligated in detailed engineering,40,1.2,
+2026-03-31,obligated construction started,211,3.5,
+2026-06-30,preliminary engineering,12,0.31,
+2026-06-30,detailed SOW submitted pending FEMA obligation,43,1.7,
+2026-06-30,obligated in detailed engineering,40,1.0,
+2026-06-30,obligated construction started,222,3.8,

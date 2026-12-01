@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>LUMA se va</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>
+  :root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5b5b57;--rule:#d9d5cc;--accent:#1f5f5b;--th:#efebe3;--zebra:#f5f2ec}
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161615;--fg:#e8e6e1;--muted:#a9a69e;--rule:#3a3935;--accent:#7fc4bd;--th:#24231f;--zebra:#1c1b19}}
+  :root[data-theme="dark"]{--bg:#161615;--fg:#e8e6e1;--muted:#a9a69e;--rule:#3a3935;--accent:#7fc4bd;--th:#24231f;--zebra:#1c1b19}
+  html{background:var(--bg);color:var(--fg)}
+  body{margin:0 auto;max-width:46rem;padding:3rem 1rem 4rem;font:17px/1.6 Georgia,"Iowan Old Style","Times New Roman",serif;hyphens:none;overflow-wrap:break-word;background:var(--bg)}
+  h1{font-size:2.1rem;line-height:1.2;margin:0 0 .6rem}
+  h2{font-size:1.4rem;margin:2.6rem 0 .6rem;padding-top:.6rem;border-top:2px solid var(--accent)}
+  h3{font-size:1.1rem;margin:1.8rem 0 .4rem}
+  h1+p em{color:var(--muted)}
+  a{color:var(--accent)}
+  code{font-size:.85em;background:var(--th);padding:0 .25em;border-radius:3px}
+  .tablewrap{overflow-x:auto;margin:1.2rem 0}
+  table{border-collapse:collapse;width:100%;font:14px/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+  th,td{border-bottom:1px solid var(--rule);padding:.4rem .5rem;text-align:left;vertical-align:top}
+  th{background:var(--th);font-weight:600}
+  tbody tr:nth-child(even){background:var(--zebra)}
+  p strong:first-child{color:var(--accent)}
+  .part{margin:3.2rem 0 0;font:600 .85rem/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+  .part+h2{margin-top:.4rem}
+  #toc ol{list-style:none;padding:0;margin:1rem 0}
+  #toc li{margin:.15rem 0}
+  #toc li.toc-part{margin:1.1rem 0 .3rem;font:600 .8rem/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+  #toc a{display:flex;gap:.4rem;color:var(--fg);text-decoration:none}
+  #toc .lead{flex:1;border-bottom:1px dotted var(--rule);margin-bottom:.35em}
+  #toc .pg{min-width:1.6em;text-align:right;color:var(--muted)}
+  @media screen{#toc .lead,#toc .pg{display:none}}
+  @media print{.part{break-before:page}#toc a{color:var(--fg)}h2#executive-summary{break-before:page}h2#contents{break-before:page;border-top:0}#toc li{margin:.05rem 0}#toc li.toc-part{margin:.8rem 0 .2rem}body{max-width:none;font-size:11pt;padding:0}h2{break-after:avoid;page-break-after:avoid}table{font-size:8.5pt}tr{break-inside:avoid}a{color:inherit;text-decoration:none}}
+
+  </style>
+</head>
+<body>
+
+<h1 id="luma-se-va-ahora-qué-hacemos">LUMA se va, ¿ahora qué
+hacemos?</h1>
+<p><em>Tenemos un año para decidir quién manda en la red. Si lo
+desperdiciamos buscando otro nombre para la factura, habremos perdido la
+oportunidad más importante en una generación.</em></p>
+<p>LUMA se va.</p>
+<p>El 25 de noviembre de 2026, el Tribunal Supremo de Puerto Rico anuló,
+cinco a cuatro, la extensión de su contrato (<a
+href="https://dts.poderjudicial.pr/ts/2026/2026tspr118.pdf">el
+fallo</a>). Hay un año para la transición. Mucha gente lo celebró, y yo
+también. Pero la celebración dura un día, y la pregunta que deja dura
+una generación: ¿ahora qué hacemos?</p>
+<p>Les pido que no contestemos esa pregunta con un nombre. Ya lo
+intentamos. Le entregamos la red a la AEE de los partidos, después a un
+contratista privado, y todo el tiempo a la sombra de los bonistas.
+Cambiamos de manos tres veces, y la luz se sigue yendo. Pagamos 33.86
+centavos por kilovatio hora, un récord, contra 18.3 en Estados Unidos
+(<a
+href="https://fortune.com/2026/10/02/puerto-rico-electric-bills-record-high/">AP</a>).
+En 2025, el cliente promedio pasó 36 horas sin luz sin contar los
+eventos mayores. En Estados Unidos fueron unas dos (<a
+href="https://www.eia.gov/todayinenergy/detail.php?id=67926">EIA</a>).</p>
+<p>Un economista político no pregunta quién falló. Pregunta por qué
+cualquiera que se siente en esa silla falla de la misma manera. Y la
+respuesta es tan sencilla como incómoda: en Puerto Rico, quien paga la
+luz no es quien decide sobre la red. Mientras eso no cambie, cambiar de
+compañía es cambiar de problema.</p>
+<p>Esa es la decisión que tenemos delante. No quién viene después de
+LUMA, sino a quién le va a responder la red cuando LUMA ya no esté.</p>
+<h2 id="las-puertas-que-ya-conocemos">Las puertas que ya conocemos</h2>
+<p>Hoy hay tres caminos sobre la mesa, y los tres ya los caminamos.</p>
+<p><strong>Volver a la AEE de antes.</strong> Es el camino de la
+nostalgia, y la nostalgia olvida. Para un político, subir la luz antes
+de una elección es suicidarse, así que no se subió. La tarifa base no
+cambió desde 1989 hasta que empezó una revisión en 2015, mientras los
+costos subían, y la diferencia se pagó con deuda (<a
+href="https://energia.pr.gov/wp-content/uploads/sites/7/2023/06/20230630-AP20230003-Resolution-and-Order.pdf">Negociado
+de Energía</a>). Eso no fue un regalo. Fue un préstamo a nombre de
+nuestros hijos. Y cuando la junta trató de ser independiente, la
+Legislatura se la cambió por ley en 2014, en 2016 y en 2019 (<a
+href="https://www.lexjuris.com/lexlex/leyes2019/lexl2019017.htm">la
+reforma de 2019</a>), y en 2018 cinco de sus siete miembros renunciaron
+juntos denunciando la política (<a
+href="https://www.telemundopr.com/noticias/destacados/Renuncian-todos-los-miembros-de-la-Junta-de-Gobierno-de-la-AEE--488020941.html">Telemundo
+PR</a>).</p>
+<p><strong>Buscar otro contratista.</strong> Es el camino de la
+costumbre. Pero cada vez que entregamos la red, entregamos también a la
+gente, los sistemas y el conocimiento. Mientras más sabe el contratista
+y menos sabemos nosotros, más caro sale botarlo. Por eso LUMA calcula
+hoy que anular la extensión de su contrato costaría unos $1,300 millones
+(<a
+href="https://www.sanjuandailystar.com/post/luma-argues-before-high-court-that-voiding-extension-would-cost-1-3-billion">San
+Juan Daily Star</a>). Y en diciembre de 2025, la Junta de Supervisión
+Fiscal dijo que no sabía de ninguna compañía interesada en sustituirla
+(<a
+href="https://www.sanjuandailystar.com/post/fiscal-board-no-known-candidates-to-replace-luma">San
+Juan Daily Star</a>). Cuando hay un solo candidato, el candidato pone el
+precio.</p>
+<p><strong>No decidir.</strong> Es el camino más peligroso, porque
+parece que no es un camino. La AEE está en quiebra desde 2017, y el
+contrato de los bonos de 1974 deja una puerta abierta: si los dueños de
+una cuarta parte de los bonos lo piden, el fiduciario tiene que buscar
+un síndico que administre la red para pagarles (<a
+href="https://energia.pr.gov/wp-content/uploads/sites/7/2026/02/20260123-SREAEEs-Legal-Brief-Exhibit-A-Trust-Agreement.pdf">el
+contrato de los bonos</a>). Si no escogemos nosotros, otros escogerán
+por nosotros. Y una red administrada para pagarle a un acreedor no es
+una red administrada para nosotros.</p>
+<p>Ninguno de esos grupos es un villano. Cada uno hizo lo racional desde
+su silla. Ese es precisamente el problema.</p>
+<h2 id="la-puerta-que-no-hemos-abierto">La puerta que no hemos
+abierto</h2>
+<p>Si el problema es que quien decide no es quien paga, la solución es
+un dueño cuyo único deber sea con quien paga. Eso es un fideicomiso
+público: un dueño que no puede quedarse con nada, que tiene que
+administrar la red para los clientes de hoy y los de mañana, y al que se
+le puede llevar a corte si no lo hace.</p>
+<p>Nombrar a los de mañana no es poesía. Es una prohibición. Le prohíbe
+a la junta hacer lo que hizo la AEE con la tarifa congelada: dejar que
+la red se caiga a pedazos para que la factura de hoy se vea bien.</p>
+<p>Puerto Rico ya conoce la figura. La usó para el Fideicomiso de los
+Niños en 1999 (<a
+href="https://bvirtualogp.pr.gov/ogp/Bvirtual/LeyesOrganicas/PDF/173-1999.pdf">ley
+de 1999</a>). Pero ese fideicomiso lo manejaba el gobernador, y una
+forma legal no protege nada si la junta le responde a él. Una
+institución vale lo que valen sus defensas, y el fideicomiso de la red
+necesita una contra cada mano que ya nos falló.</p>
+<p>Contra los partidos, una junta con términos escalonados y más largos
+que el de un gobernador, destitución solo por causa y asientos elegidos
+por los clientes. California, por ejemplo, diseñó a Golden State Energy
+para que, con el tiempo, los clientes elijan seis de los nueve miembros
+de su junta (<a href="https://legiscan.com/CA/text/SB350/2019">la ley de
+California</a>). Sin esas defensas pasa lo que pasó en Tennessee, donde
+en 2025 el presidente dejó sin quórum a la junta de la Autoridad del
+Valle de Tennessee (<a
+href="https://www.wfae.org/2025-04-03/tva-board-lacks-quorum-after-trump-fires-2-board-members-in-a-week">WFAE</a>).</p>
+<p>Contra el contratista, un operador privado escogido por competencia,
+con contrato corto y pago por resultados, como el de Long Island, que
+subió la parte en riesgo del pago de su operador de $10 millones a $40
+millones al año después de la tormenta Isaías en 2020 (<a
+href="https://www.publicpower.org/periodical/article/lipa-pseg-long-island-reach-agreement-contract-reforms-response-tropical-storm-failures">APPA</a>).
+Y detrás de él, un operador público de reserva, listo para entrar si el
+contratista falla o si nadie se presenta. California lo autorizó por ley
+en 2020 por si fallaba PG&amp;E, la compañía que le da luz a buena parte
+del estado (<a
+href="https://law.justia.com/codes/california/2020/code-puc/division-1-7/part-3/section-3430/">California</a>).
+Long Island, a mi juicio, no tenía uno listo, y terminó extendiendo a su
+operador por cinco años más (<a
+href="https://www.publicpower.org/periodical/article/lipa-board-approves-five-year-extension-pseg-long-island-agreement">APPA</a>).
+Sin una salida creíble, el dueño no negocia. Suplica.</p>
+<p>Contra los bonistas, nacer dentro de la quiebra. Fuera de ella, el
+contrato de los bonos limita la venta de la red, y mi lectura es que un
+ente público solo podría quedarse con ella si asume también las
+obligaciones con los bonistas. Dentro del plan que cierra la quiebra, el
+fideicomiso puede nacer dueño y libre de la deuda vieja, con lo esencial
+amarrado para que la próxima Legislatura no lo deshaga con una mayoría
+simple.</p>
+<p>Y tiene que ser público de verdad, porque las reglas de FEMA para las
+obras de María dejan pasar los proyectos de un ente público elegible a
+otro, pero no a una entidad privada sin fines de lucro (<a
+href="https://recovery.pr.gov/documents/PAAP_Guide_for_Permanent_Work_DR_4339_PR_V3_2_10_2020_FINAL_508.pdf">la
+guía de FEMA</a>).</p>
+<h2 id="lo-que-no-les-voy-a-prometer">Lo que no les voy a prometer</h2>
+<p>No les voy a prometer una factura más baja. Hice las cuentas, con
+cada número y su fuente en un registro público. En mi caso intermedio,
+el fideicomiso ahorra unos $4.60 al mes en una factura de 800 kilovatios
+hora, cerca del 1.7% de la tarifa. Volver a la AEE sale un poco más
+barato en papel. Quien les prometa que un cambio de dueño baja la luz de
+forma notable les está vendiendo algo que los números no respaldan.</p>
+<p>Lo que el fideicomiso compra es otra cosa. Compra un dueño que nadie
+puede capturar. Y compra un camino seguro para el dinero que de verdad
+puede cambiar esta red: el dinero federal.</p>
+<h2 id="lo-que-podemos-perder-en-el-camino">Lo que podemos perder en el
+camino</h2>
+<p>Aquí está lo que más me preocupa de este año. Cada $1,000 millones de
+fondos federales que se pierdan y haya que pagar con deuda le suman a la
+factura unos $3.26 al mes durante 30 años. Eso se come cerca del 70% de
+todo lo que el fideicomiso podría ahorrar. Una transición desordenada
+puede costarnos más que cualquier dueño.</p>
+<p>Y el dinero ya se está atrasando. LUMA tenía $1,207.2 millones en
+fondos federales para el año que terminó en junio de 2026, y gastó 48%
+(<a
+href="https://energia.pr.gov/wp-content/uploads/sites/7/2026/08/20260814-MI20200019-Motion-to-Submit-Quarterly-Report-for-the-Fourth-Quarterly-of-Fiscal-Year-2026.pdf">LUMA,
+informe del cuarto trimestre</a>). El año anterior había gastado 57%.
+Hay $1,100 millones para la represa de Guajataca que FEMA aprobó pero
+todavía no ha obligado (<a
+href="https://energia.pr.gov/wp-content/uploads/sites/7/2026/09/20260901-MI20210004-Motion-PREPAs-Federal-Funding-Report-for-August-2026.pdf">AEE,
+informe de agosto de 2026</a>). El dinero de mitigación para la red
+puede vencer en septiembre de 2027 (<a
+href="https://files.gao.gov/reports/GAO-26-107772/index.html">GAO</a>).
+A mi entender, el de Guajataca cae bajo esa fecha, aunque solo FEMA lo
+puede confirmar.</p>
+<p>El reloj federal no se detiene por nuestras transiciones. FEMA mide
+la responsabilidad por una obra según quién era dueño cuando pasó el
+huracán, y en 2025 se negó a pasar las obras dañadas del Municipio de
+Ponce a la Autoridad de los Puertos de Ponce porque el traspaso no
+estaba completo cuando pasó María (<a
+href="https://www.fema.gov/appeal/legal-responsibility-59">FEMA</a>). Lo
+que le pasó a un puerto le puede pasar a la red entera.</p>
+<h2 id="lo-que-hay-que-hacer-y-en-qué-orden">Lo que hay que hacer, y en
+qué orden</h2>
+<p>Por eso el orden importa más que cualquier paso por separado. Si me
+preguntan qué hacer mañana, esta es mi respuesta:</p>
+<ol type="1">
+<li><strong>Pedirle a FEMA su aprobación por escrito.</strong> Si FEMA
+dice que un dueño nuevo reabre sus revisiones, la AEE se queda con el
+título hasta que cierre la quiebra y por ahora solo cambia el
+operador.</li>
+<li><strong>Crear por ley el operador público de reserva,</strong> antes
+de que LUMA se vaya.</li>
+<li><strong>Proteger el dinero que ya está en camino.</strong> Obligar
+lo de Guajataca antes del traspaso, no durante, y exigirle a LUMA un
+presupuesto federal hecho con los proyectos que FEMA de verdad
+obligó.</li>
+<li><strong>Negociar la salida de LUMA bajo el tribunal,</strong> con el
+último pago atado a la entrega de los datos, los sistemas y los
+expedientes federales.</li>
+<li><strong>Aprobar la ley del fideicomiso con votos de más de un
+partido.</strong> Si la aprueba un solo partido, el próximo la
+deshace.</li>
+<li><strong>Cerrar la quiebra con un plan que la factura pueda
+pagar,</strong> y que el fideicomiso nazca ahí.</li>
+</ol>
+<p>No tengo todas las respuestas. No sé si FEMA aceptará un dueño nuevo
+sin reabrir sus revisiones. Un abogado de quiebras tiene que revisar
+esta ruta, y ninguna ley amarra del todo a la próxima Legislatura. Si
+usted ha trabajado con FEMA o con COR3, quiero oírle.</p>
+<h2 id="lo-que-nos-jugamos">Lo que nos jugamos</h2>
+<p>Esto va a tener oposición, y con dinero. En Maine, en 2023, los
+votantes rechazaron por más de dos a uno una compañía eléctrica de los
+clientes, después de que los comités en contra recaudaron casi $40
+millones contra cerca de $1.2 millones a favor (<a
+href="https://ballotpedia.org/Maine_Pine_Tree_Power_Company_Initiative_%282023%29">Ballotpedia</a>).
+Quien hoy cobra de la red va a defender su lugar, y tiene con qué.</p>
+<p>Pero la lógica no cambia. La red la pagamos nosotros. La sufrimos
+nosotros. Y cuando falla, pierden primero los que menos voz tienen: los
+enfermos, los viejos, los pueblos de la montaña. Lo justo, y también lo
+eficiente, es que la red le responda a quien paga las consecuencias.</p>
+<p>Tenemos un año. Podemos usarlo para buscar otro nombre para la
+factura, o para cambiar, por fin, quién manda.</p>
+<p>LUMA se va. Si lo único que cambia es el nombre en la factura, y en
+el cambio se nos escapa el dinero federal, la próxima vez que se vaya la
+luz no será culpa de un contratista. Será culpa nuestra.</p>
+<p>Sé lo que muchos están pensando. Todo esto suena muy bien, pero
+¿cómo? ¿Qué dice la Constitución? ¿Quién tiene la llave de la quiebra?
+¿Cuántos votos hacen falta, y alcanza el tiempo? Son las preguntas
+correctas, y tengo las respuestas. Las daré en la segunda parte, con la
+ley en la mano y sin prometer más de lo que la ley permite.</p>
+<hr />
+<p><em>Este ensayo resume un informe más largo, en inglés, con cada
+número, cada fuente y cada cálculo auditados: <a
+href="PEGAR_AQUI_EL_ENLACE_AL_PDF">After LUMA, el informe completo
+(PDF)</a>.</em></p>
+</body>
+</html>

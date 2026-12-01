@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Why the money sits</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>
+  :root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5b5b57;--rule:#d9d5cc;--accent:#1f5f5b;--th:#efebe3;--zebra:#f5f2ec}
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161615;--fg:#e8e6e1;--muted:#a9a69e;--rule:#3a3935;--accent:#7fc4bd;--th:#24231f;--zebra:#1c1b19}}
+  :root[data-theme="dark"]{--bg:#161615;--fg:#e8e6e1;--muted:#a9a69e;--rule:#3a3935;--accent:#7fc4bd;--th:#24231f;--zebra:#1c1b19}
+  html{background:var(--bg);color:var(--fg)}
+  body{margin:0 auto;max-width:46rem;padding:3rem 1rem 4rem;font:17px/1.6 Georgia,"Iowan Old Style","Times New Roman",serif;hyphens:none;overflow-wrap:break-word;background:var(--bg)}
+  h1{font-size:2.1rem;line-height:1.2;margin:0 0 .6rem}
+  h2{font-size:1.4rem;margin:2.6rem 0 .6rem;padding-top:.6rem;border-top:2px solid var(--accent)}
+  h3{font-size:1.1rem;margin:1.8rem 0 .4rem}
+  h1+p em{color:var(--muted)}
+  a{color:var(--accent)}
+  code{font-size:.85em;background:var(--th);padding:0 .25em;border-radius:3px}
+  .tablewrap{overflow-x:auto;margin:1.2rem 0}
+  table{border-collapse:collapse;width:100%;font:14px/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+  th,td{border-bottom:1px solid var(--rule);padding:.4rem .5rem;text-align:left;vertical-align:top}
+  th{background:var(--th);font-weight:600}
+  tbody tr:nth-child(even){background:var(--zebra)}
+  p strong:first-child{color:var(--accent)}
+  .part{margin:3.2rem 0 0;font:600 .85rem/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+  .part+h2{margin-top:.4rem}
+  #toc ol{list-style:none;padding:0;margin:1rem 0}
+  #toc li{margin:.15rem 0}
+  #toc li.toc-part{margin:1.1rem 0 .3rem;font:600 .8rem/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+  #toc a{display:flex;gap:.4rem;color:var(--fg);text-decoration:none}
+  #toc .lead{flex:1;border-bottom:1px dotted var(--rule);margin-bottom:.35em}
+  #toc .pg{min-width:1.6em;text-align:right;color:var(--muted)}
+  @media screen{#toc .lead,#toc .pg{display:none}}
+  @media print{.part{break-before:page}#toc a{color:var(--fg)}h2#executive-summary{break-before:page}h2#contents{break-before:page;border-top:0}#toc li{margin:.05rem 0}#toc li.toc-part{margin:.8rem 0 .2rem}body{max-width:none;font-size:11pt;padding:0}h2{break-after:avoid;page-break-after:avoid}table{font-size:8.5pt}tr{break-inside:avoid}a{color:inherit;text-decoration:none}}
+
+  </style>
+</head>
+<body>
+
+<h1 id="why-the-money-sits">Why the money sits</h1>
+<p><em>Why LUMA and PREPA leave approved federal grid money unspent.
+Dec. 1, 2026. Companion to
+<code>reports/Federal money tracker.md</code>. Every figure has a row in
+<code>audit/claims.csv</code> (rows WHY-01 to WHY-30); evidence notes
+are in
+<code>research/federal-money/federal_spending_causes.md</code>.</em></p>
+<h2 id="the-short-answer">The short answer</h2>
+<p>Approved money is not cash in hand. Between a FEMA approval and a
+repaired line sit four steps, and each one is slow in Puerto Rico: FEMA
+has to obligate each project, the operator has to front the money, it
+has to document every dollar, and only then does COR3 reimburse it. In
+fiscal 2026 the first two steps did most of the damage. By LUMA’s own
+program by program explanations, waiting for FEMA to obligate projects
+accounts for $339.0 million of its unspent federal budget, and PREPA’s
+cut and reshuffled project list for another $253.1 million. Under both
+sits a cash problem: a bankrupt owner cannot borrow, the advances that
+used to bridge the gap were pulled back, and PREPA says LUMA is waiting
+on more than $1 billion in reimbursements for federal work it already
+paid for. And no one’s pay depends on fixing any of this.</p>
+<p>That is the economist’s version: the money is there, but every party
+in the chain bears the cost of moving faster and none bears the cost of
+moving slowly.</p>
+<h2 id="how-a-federal-dollar-becomes-a-repaired-line">How a federal
+dollar becomes a repaired line</h2>
+<p>FEMA obligates money project by project to COR3, the island’s
+recovery office, which passes it to PREPA (<a
+href="https://files.gao.gov/reports/GAO-26-107772/index.html">GAO-26-107772</a>).
+PREPA stays the applicant for every FEMA reimbursement even though LUMA
+does the work (<a
+href="https://docs.pr.gov/files/P3-PublicaPrivadas/Projects/Projects/TD%20-%20LUMA/OM%20Agreement/executed-consolidated-om-agreement-td.pdf">LUMA
+contract</a>, Section 1.2(i)). The money then moves by reimbursement:
+GAO describes COR3’s payments as reimbursements, “meaning funds are
+disbursed once PREPA has expended the money and requested
+reimbursement.” COR3’s interim director put it plainly in July 2026:
+federal disbursements “no se producen automáticamente una vez se obligan
+los fondos,” that is, they are not automatic once money is obligated;
+they follow progress and documented reimbursement requests (<a
+href="https://eldiariony.com/2026/07/23/cor3-dice-que-informe-de-la-gao-sobre-fondos-federales-para-la-red-electrica-no-contempla-avance-de-proyectos-este-ano/">El
+Diario NY, July 23, 2026</a>).</p>
+<p>So the bottleneck can sit at four places: the approval of each
+project, the cash to start it, the paperwork to get paid, and the will
+to push it through. We take them in order of dollars.</p>
+<h2 id="cause-1-waiting-for-fema-to-obligate-projects">Cause 1: waiting
+for FEMA to obligate projects</h2>
+<p><strong>What is documented.</strong> LUMA blames obligation delays
+for the shortfall in streetlights, advanced meters, vegetation clearing,
+grid automation and transmission pole replacements. Together those
+programs left $339.0 million of their fiscal 2026 federal budget
+unspent, 53% of the total left unspent by programs that underspent (<a
+href="https://energia.pr.gov/wp-content/uploads/sites/7/2026/08/20260814-MI20200019-Motion-to-Submit-Quarterly-Report-for-the-Fourth-Quarterly-of-Fiscal-Year-2026.pdf">LUMA,
+fourth quarter report for fiscal 2026</a>). The grouping is ours, built
+from LUMA’s explanation for each program
+(<code>data/federal/luma_underspend_by_cause.csv</code>).</p>
+<p>GAO found the federal side thin. As of July 2025 all 14 FEMA staff
+doing environmental and historic preservation reviews for the grid were
+temporary, their turnover rose from 3% in 2021 to 19% in 2024, and a
+request for more staff was blocked by a hiring freeze. FEMA’s own
+analysis found it was eight positions short. Stakeholders told GAO that
+environmental review “can extend the project review process by months or
+years.” From June 2025, the secretary of Homeland Security required
+review of grant awards over $100,000, sent up weekly, until the rule was
+rescinded in April 2026. And FEMA had not approved some of LUMA’s cost
+estimates for vegetation clearing, after what GAO called “back and forth
+between LUMA Energy and FEMA.”</p>
+<p><strong>What we infer.</strong> The federal review queue is the
+largest single brake on LUMA’s spending. Part of it is Washington’s
+doing and part is the quality of what Puerto Rico submits; the record
+does not let us split the two.</p>
+<h2 id="cause-2-a-project-list-that-was-cut-and-reshuffled">Cause 2: a
+project list that was cut and reshuffled</h2>
+<p><strong>What is documented.</strong> In August 2025 PREPA’s
+consolidated list of FEMA fixed cost projects “reduced the number of
+active Transmission and Distribution projects from 571 to 282,” in
+LUMA’s words. The Energy Bureau counted the 289 projects left inactive
+and about $402 million in costs already incurred on them (<a
+href="https://eldiariony.com/2026/02/07/aee-debera-restituir-a-luma-energy-cientos-de-millones-en-fondos-federales-de-fema-que-habian-sido-paralizados/">El
+Diario NY, Feb. 7, 2026</a>). On Feb. 27, 2026 the Bureau told PREPA
+that holding about $600 million in reserve “is not justified” and “would
+unnecessarily constrain the timely advancement of reconstruction
+initiatives,” and said it expected “more than $1 billion” to return to
+the fixed cost award after reconciliation (<a
+href="https://energia.pr.gov/wp-content/uploads/sites/7/2026/02/20260227-MI20210002-Resolution-and-Order.pdf">Energy
+Bureau order, Feb. 27, 2026</a>). The Bureau authorized 101 more
+projects worth about $1.5 billion on June 18, 2026, but by June 30 “most
+of these projects had not been reactivated” in FEMA’s grants system,
+LUMA reported.</p>
+<p>The cost shows up in LUMA’s books. For distribution and transmission
+line rebuilds, microgrids and batteries, telecommunications, studies and
+asset management, LUMA explains its shortfall as “a pause in
+architecture and engineering work pending a resolution of project
+prioritization.” Those programs left $253.1 million unspent, 39% of the
+total.</p>
+<p><strong>What is claimed.</strong> LUMA told legislators in September
+2025 that PREPA’s new priority tiers led FEMA to pull 224 LUMA projects
+worth about $6.6 billion from review (<a
+href="https://puertoricoposts.com/53264/">Puerto Rico Posts, Sept. 23,
+2025</a>). PREPA’s side of that dispute is not in what we read.</p>
+<p><strong>What we infer.</strong> When the owner and the operator fight
+over which projects come first, engineering stops. The money did not
+disappear; the queue was rebuilt, and rebuilding it cost most of a
+fiscal year.</p>
+<h2 id="cause-3-cash">Cause 3: cash</h2>
+<p><strong>What is documented.</strong> FEMA’s reimbursement model needs
+a party with cash to front. PREPA, in bankruptcy since 2017, has
+“financial challenges” that “limit PREPA’s ability to borrow funds for
+investment in grid infrastructure,” GAO found. The bridge used to be
+FEMA’s working capital advance, money paid before work starts. COR3 says
+it used to advance 25% of obligated funds, that FEMA then decided
+federal money could not sit in recipients’ accounts, and that COR3
+recovered about $800 million of advances in 2025 and 2026 (<a
+href="https://esnoticiapr.com/atribuyen-desaceleracion-en-desembolsos-de-reconstruccion-a-restricciones-de-fema/">Es
+Noticia PR, Sept. 17, 2026</a>). In December 2025 COR3’s director said
+LUMA could have to return more than $333 million in advances it had not
+reconciled, after returning more than $141 million (<a
+href="https://www.elnuevodia.com/noticias/gobierno/notas/son-super-alto-riesgo-luma-energy-se-expone-a-devolver-sobre-333-millones-en-adelantos-federales/">El
+Nuevo Día, Dec. 23, 2025</a>).</p>
+<p>Meanwhile the operating money ran short too. LUMA reports a $96.3
+million shortfall in PREPA’s deposits to its operating and local capital
+accounts from February to October 2025, and says vegetation work “had
+been halted earlier in the fiscal year due to cash constraints.” GAO
+reported that “Without funding, LUMA Energy halted federally funded
+vegetation clearing efforts in the San Juan region.” PREPA told the
+Energy Bureau in July 2026: “Stated simply: there is insufficient cash”
+(<a
+href="https://energia.pr.gov/wp-content/uploads/sites/7/2026/08/20260731-MI20210004-Motion-for-Reconsideration-of-the-July-13-2026-Resolution-and-Order.pdf">PREPA
+motion, July 31, 2026</a>).</p>
+<p><strong>What is claimed.</strong> In the same filing PREPA says LUMA
+must ensure “timely reimbursement of over $1 billion in federal funds
+for expenditures that LUMA has designated as federally reimbursable and
+paid for with operational funds.” That figure is PREPA’s, and we could
+not check it. If it is near right, it is the largest number in this
+story: customers’ rate money is financing federal work while it waits to
+be repaid.</p>
+<p><strong>What we infer.</strong> Cash is the constraint under the
+other two. An operator that has to front federal work with rate money it
+does not have will slow down whatever FEMA has not yet obligated, and
+the slow obligations make the cash problem worse. The pattern in the
+tracker fits: programs that replace equipment on existing structures,
+where reimbursement is quick, spent their budgets, while new
+construction did not.</p>
+<h2 id="cause-4-paperwork">Cause 4: paperwork</h2>
+<p><strong>What is claimed.</strong> COR3’s then director told
+legislators in September 2025 that LUMA had used only 14% of about $2.4
+billion FEMA had obligated and called its documentation “deficiente.”
+LUMA’s vice president answered that reconciliations with COR3 are slow
+(<a href="https://puertoricoposts.com/53264/">Puerto Rico Posts</a>). By
+July 2026 COR3 counted about $666 million reimbursed to LUMA since 2021,
+about 6% of roughly $11 billion for transmission and distribution under
+the fixed cost award, against about 36% for Genera on generation (<a
+href="https://eldiariony.com/2026/07/23/cor3-dice-que-informe-de-la-gao-sobre-fondos-federales-para-la-red-electrica-no-contempla-avance-de-proyectos-este-ano/">El
+Diario NY, July 23, 2026</a>).</p>
+<p><strong>What we infer.</strong> Both sides are probably right, and
+the gap with Genera matters. The same recovery office and the same FEMA
+reimbursed Genera at six times LUMA’s rate. Generation projects are
+fewer and larger, so the comparison is not exact, but it points to how
+LUMA and PREPA run the process, not only to Washington.</p>
+<h2 id="cause-5-no-one-is-paid-to-spend">Cause 5: no one is paid to
+spend</h2>
+<p><strong>What is documented.</strong> LUMA’s contract says “The only
+compensation payable by Owner to Operator” is the service fee (Section
+3.2). During the bankruptcy that fee is fixed at $115 million a year in
+2020 dollars (supplemental agreement, Section 3.3). Federally funded
+capital spending is one of ten key performance metrics, and the default
+clause bites only if LUMA misses the minimum on three metrics for three
+consecutive contract years (<a
+href="https://energia.pr.gov/wp-content/uploads/sites/7/2023/05/20230511-LUMAs-Brief-in-support-of-the-Request-For-Approval-of-the-Proposed-Annex-IX-to-the-TD-OMA-LUMAS-Performance-Metrics-Targets.pdf">LUMA
+brief on performance metrics, May 11, 2023</a>). We could not read how
+the Energy Bureau finally scored that metric.</p>
+<p><strong>What we infer.</strong> LUMA’s pay is the same whether it
+spends 48% of its federal budget or 100%. PREPA, as owner and applicant,
+has no fee at all at stake. The only party that loses when money sits is
+the customer, through slower repairs, more outages and, if money
+expires, higher rates. That is the incentive problem the rest of this
+report is about, seen through federal money.</p>
+<h2 id="smaller-causes">Smaller causes</h2>
+<p>Some delays have narrower roots. Substation equipment such as
+transformers and breakers “can take several years” to acquire, GAO
+found. LUMA’s control center work, $15.0 million unspent, is stuck in a
+historic preservation dispute in which, LUMA says, “PREPA refused to
+sign the MOA.” Asset data work, $21.8 million, “no longer includes
+projects that are eligible for federal funding.” GAO also flags
+uncertainty over LUMA’s contract itself, which a court has now
+voided.</p>
+<p>PREPA’s own dam, reservoir and hydro projects stall for local reasons
+as well: land appraisals that pause design, missing geotechnical studies
+and a federal design partner with “reduced resources,” by PREPA’s own
+notes (<a
+href="https://energia.pr.gov/wp-content/uploads/sites/7/2026/09/20260901-MI20210004-Motion-PREPAs-Federal-Funding-Report-for-August-2026.pdf">PREPA,
+August 2026</a>).</p>
+<h2 id="which-causes-matter-most">Which causes matter most</h2>
+<p><strong>Table 1. LUMA’s unspent fiscal 2026 federal budget, by the
+cause LUMA gives (millions of dollars)</strong></p>
+<div class="tablewrap"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Cause LUMA gives</th>
+<th>Unspent</th>
+<th>Share</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Waiting for FEMA to obligate projects</td>
+<td>339.0</td>
+<td>53%</td>
+</tr>
+<tr class="even">
+<td>Engineering paused while the project list was reprioritized</td>
+<td>253.1</td>
+<td>39%</td>
+</tr>
+<tr class="odd">
+<td>No longer eligible for federal money</td>
+<td>21.8</td>
+<td>3%</td>
+</tr>
+<tr class="even">
+<td>Slower execution</td>
+<td>16.6</td>
+<td>3%</td>
+</tr>
+<tr class="odd">
+<td>Historic preservation dispute</td>
+<td>15.0</td>
+<td>2%</td>
+</tr>
+<tr class="even">
+<td><strong>Programs that underspent</strong></td>
+<td><strong>645.5</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>Programs that overspent, smaller programs LUMA does not itemize and
+the reserve bring the net unspent amount to $625.3 million. The grouping
+is ours; the dollar figures are LUMA’s preliminary fiscal 2026
+results.</p>
+<p>Measured in the year’s shortfall, FEMA obligations and the reshuffled
+list explain over 90% of it. Measured in money tied up, cash is larger:
+COR3 pulled back about $800 million in advances, and PREPA says LUMA is
+waiting on more than $1 billion in reimbursements. Our judgment is that
+the three feed each other, and that cash is the one a new owner can most
+directly fix.</p>
+<h2 id="what-this-means-for-the-transition">What this means for the
+transition</h2>
+<p><strong>Fund the gap between work and reimbursement.</strong> A
+public trust with a clean balance sheet could borrow tax exempt to run a
+revolving fund that pays contractors while FEMA reimbursement is
+pending. This is the fix PREPA’s bankruptcy has made impossible, and it
+addresses the cause under the other causes.</p>
+<p><strong>Give the project list one owner.</strong> The fight over
+priorities cost most of a year. The trust should own the list, and
+changes should need a public reason and the Energy Bureau’s
+approval.</p>
+<p><strong>Pay the operator for reimbursed dollars, not for
+budgets.</strong> A successor contract should put part of the operator’s
+fee at risk on federal dollars actually reimbursed, so that someone
+besides the customer bears the cost of delay.</p>
+<p><strong>Ask Washington for capacity, not money.</strong> The money is
+obligated. What FEMA lacks is permanent reviewers and use of the
+shortcuts it already has; GAO recommended both, and FEMA agreed.</p>
+</body>
+</html>

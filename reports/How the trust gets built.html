@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>How the trust gets built</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>
+  :root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5b5b57;--rule:#d9d5cc;--accent:#1f5f5b;--th:#efebe3;--zebra:#f5f2ec}
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161615;--fg:#e8e6e1;--muted:#a9a69e;--rule:#3a3935;--accent:#7fc4bd;--th:#24231f;--zebra:#1c1b19}}
+  :root[data-theme="dark"]{--bg:#161615;--fg:#e8e6e1;--muted:#a9a69e;--rule:#3a3935;--accent:#7fc4bd;--th:#24231f;--zebra:#1c1b19}
+  html{background:var(--bg);color:var(--fg)}
+  body{margin:0 auto;max-width:46rem;padding:3rem 1rem 4rem;font:17px/1.6 Georgia,"Iowan Old Style","Times New Roman",serif;hyphens:none;overflow-wrap:break-word;background:var(--bg)}
+  h1{font-size:2.1rem;line-height:1.2;margin:0 0 .6rem}
+  h2{font-size:1.4rem;margin:2.6rem 0 .6rem;padding-top:.6rem;border-top:2px solid var(--accent)}
+  h3{font-size:1.1rem;margin:1.8rem 0 .4rem}
+  h1+p em{color:var(--muted)}
+  a{color:var(--accent)}
+  code{font-size:.85em;background:var(--th);padding:0 .25em;border-radius:3px}
+  .tablewrap{overflow-x:auto;margin:1.2rem 0}
+  table{border-collapse:collapse;width:100%;font:14px/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+  th,td{border-bottom:1px solid var(--rule);padding:.4rem .5rem;text-align:left;vertical-align:top}
+  th{background:var(--th);font-weight:600}
+  tbody tr:nth-child(even){background:var(--zebra)}
+  p strong:first-child{color:var(--accent)}
+  .part{margin:3.2rem 0 0;font:600 .85rem/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+  .part+h2{margin-top:.4rem}
+  #toc ol{list-style:none;padding:0;margin:1rem 0}
+  #toc li{margin:.15rem 0}
+  #toc li.toc-part{margin:1.1rem 0 .3rem;font:600 .8rem/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+  #toc a{display:flex;gap:.4rem;color:var(--fg);text-decoration:none}
+  #toc .lead{flex:1;border-bottom:1px dotted var(--rule);margin-bottom:.35em}
+  #toc .pg{min-width:1.6em;text-align:right;color:var(--muted)}
+  @media screen{#toc .lead,#toc .pg{display:none}}
+  @media print{.part{break-before:page}#toc a{color:var(--fg)}h2#executive-summary{break-before:page}h2#contents{break-before:page;border-top:0}#toc li{margin:.05rem 0}#toc li.toc-part{margin:.8rem 0 .2rem}body{max-width:none;font-size:11pt;padding:0}h2{break-after:avoid;page-break-after:avoid}table{font-size:8.5pt}tr{break-inside:avoid}a{color:inherit;text-decoration:none}}
+
+  </style>
+</head>
+<body>
+
+<h1
+id="how-the-trust-gets-built-the-law-the-votes-the-money-and-an-honest-verdict">How
+the trust gets built: the law, the votes, the money and an honest
+verdict</h1>
+<p><em>A research memo on whether Puerto Rico can actually move its grid
+into a public trust, step by step, with what is settled law, what is an
+open question and what is our own inference.</em></p>
+<p>Dec. 1, 2026. This memo is the legal and practical companion to part
+two of “LUMA se va, ¿ahora qué hacemos?”. Part one and the full report,
+<em>After LUMA</em>, argued for a public trust as the grid’s owner and
+set six steps in order. This memo asks whether each step can be done,
+under which law, by whom, with how many votes and by when, and where the
+plan is most likely to break. Every number and link has a row in
+<code>audit/claims.csv</code> under the prefix HOW. Primary sources
+opened for this memo are logged in
+<code>research/how-trust/sources_log.md</code>. None of this is legal
+advice.</p>
+<p>We label every conclusion one of three ways. <strong>Settled</strong>
+means a statute, a constitutional text or a binding court decision says
+it. <strong>Open</strong> means the law has not answered it and a court
+could go either way. <strong>Inference</strong> means it is our reading
+of the sources, which a lawyer should test.</p>
+<h2 id="the-verdict-in-brief">The verdict in brief</h2>
+<p><strong>The plan is legally possible, and only one route
+works.</strong> The grid can move to a public trust free of the old debt
+only inside the AEE’s bankruptcy plan. That is settled in the sense that
+the bond contract and the bankruptcy statute leave no other clean door.
+The federal bankruptcy law that PROMESA imports lets a plan transfer
+property “to one or more entities,” including one “organized before or
+after the confirmation of such plan,” and sell property “free of any
+lien.” A Puerto Rico law alone cannot do the same thing.</p>
+<p><strong>The weakest link is not a court. It is the Oversight
+Board.</strong> Only the board may file a plan of adjustment for the
+AEE, and a plan must be consistent with the fiscal plan the board
+certifies. The trust therefore reaches the plan only if the board wants
+it there. That is settled law, and it means the trust’s first audience
+is seven appointed members in a board whose own makeup is in litigation,
+not the Legislature.</p>
+<p><strong>The second weakest link is time.</strong> The AEE has been in
+bankruptcy since July 2, 2017, with no confirmed plan. The board offered
+bondholders $3 billion in June 2026; bondholders put their claim near
+$12 billion. A plan confirmed before FEMA’s September 2027 mitigation
+deadline is possible but, on the record, unlikely. The memo’s sequence
+is built so that nothing irreversible depends on it.</p>
+<p><strong>Entrenchment is real but partial.</strong> No ordinary Puerto
+Rico law binds the next Legislature. Three things can: a federal
+confirmation order, bond covenants protected by the contract clauses of
+both constitutions, and a constitutional amendment. The 2019 COFINA plan
+and the 2022 Commonwealth plan both produced court orders declaring the
+Commonwealth’s covenants “valid, binding, legal and enforceable,” and
+the 2022 order told the government it “shall not repeal” the plan’s debt
+authorization. Those are the precedents for locking in a sale ban. They
+are weaker for locking in a board design, and nothing binds
+Congress.</p>
+<p><strong>The board design has a precedent on its side, and a new
+risk.</strong> In <em>Guzmán v. Calderón</em> (2005), Puerto Rico’s
+Supreme Court upheld a law that let the governor remove members of a
+public corporation’s board only for just cause, because the members
+wrote regulations and served a corporation with perpetual existence and
+its own legal personality. That is close to the trust we propose. But
+the court said it followed the federal reading of removal power, and in
+June 2026 the U.S. Supreme Court overruled the federal case it relied
+on. The design should be built to fit <em>Guzmán</em> on its own
+terms.</p>
+<p><strong>The cheapest wins are available now.</strong> A $750 million
+revolving fund for FEMA work already exists in law and is “authorized
+but unavailable” until its guidelines are approved, and its authority
+ends June 30, 2027. LUMA’s own transition plan lets the government take
+over the company that employs LUMA’s workforce. Neither needs the trust
+to exist first.</p>
+<p>Table 1 gives the verdict step by step. The ratings are our judgment
+from the evidence in this memo.</p>
+<p><strong>Table 1. Each step, its legal basis and our
+verdict</strong></p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Step</th>
+<th>Legal basis</th>
+<th>Who decides</th>
+<th>Votes or approvals</th>
+<th>Earliest realistic date</th>
+<th>Verdict</th>
+<th>Weakest link</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>FEMA written approval</td>
+<td>FEMA’s María guide, Sec. 1.D; LUMA contract keeps the AEE as FEMA
+applicant</td>
+<td>FEMA, COR3, AEE</td>
+<td>None in the Legislature</td>
+<td>First quarter 2027 to ask; answer uncertain</td>
+<td>Likely to get an answer; favorable answer without delay
+uncertain</td>
+<td>No precedent for a whole utility changing owners</td>
+</tr>
+<tr class="even">
+<td>Standby public operator</td>
+<td>Ordinary law amending Acts 17 of 2019 and 29 of 2009</td>
+<td>Legislature, governor; board review</td>
+<td>Simple majority</td>
+<td>First half 2027</td>
+<td>Feasible</td>
+<td>Board can call it inconsistent with the fiscal plan</td>
+</tr>
+<tr class="odd">
+<td>Protect money in motion</td>
+<td>Joint Resolution 85 of 2020 revolving fund; COR3 advances up to
+25%</td>
+<td>AAFAF, board, COR3, FEMA</td>
+<td>Joint resolution to extend past June 30, 2027</td>
+<td>Now</td>
+<td>Highly feasible</td>
+<td>Administrative will</td>
+</tr>
+<tr class="even">
+<td>LUMA exit under court</td>
+<td>2026 TSPR 118; contract Article 16; transition plan</td>
+<td>Trial court, P3 Authority, AEE</td>
+<td>None</td>
+<td>By Nov. 25, 2027</td>
+<td>Feasible, with litigation over money</td>
+<td>Cash to pay transition costs; LUMA’s $1.3 billion claim</td>
+</tr>
+<tr class="odd">
+<td>Trust law</td>
+<td>Puerto Rico Constitution; Acts 83, 120 and 17; PROMESA 204(a)</td>
+<td>Legislature, governor, board</td>
+<td>Simple majority; two thirds to override a veto</td>
+<td>Mid 2027</td>
+<td>Feasible; board protection has a 2005 precedent</td>
+<td>Board review; a challenge citing the 2026 federal ruling</td>
+</tr>
+<tr class="even">
+<td>Trust named in the plan</td>
+<td>PROMESA 301, 312 and 314; Bankruptcy Code 1123(a)(5)</td>
+<td>Oversight Board files; Title III court confirms</td>
+<td>Board consent; creditor votes or cramdown</td>
+<td>Uncertain; not before late 2027 on the record</td>
+<td>Possible but not likely on the clock</td>
+<td>Board must want it; settlement gap</td>
+</tr>
+<tr class="odd">
+<td>Constitutional lock (optional)</td>
+<td>Constitution, Art. VII</td>
+<td>Legislature, voters</td>
+<td>Two thirds of each chamber and a referendum</td>
+<td>November 2028 at the earliest with the general election</td>
+<td>Feasible but political</td>
+<td>Needs three quarters to share the general election ballot</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-puerto-rico-constitution">The Puerto Rico Constitution</h2>
+<h3 id="can-one-legislature-bind-the-next">Can one Legislature bind the
+next?</h3>
+<p><strong>Not by ordinary law. Settled in practice.</strong> Puerto
+Rico’s own record shows it. The rule requiring both public interest
+members of the P3 Authority board to approve a grid contract, which the
+Supreme Court enforced against LUMA’s extension, was removed by statute
+in 2017 and restored by statute in 2018 (<a
+href="https://dts.poderjudicial.pr/ts/2026/2026tspr118.pdf">2026 TSPR
+118, pp. 29 to 30 and 35 to 36</a>). The Children’s Trust and the
+Special Communities Trust call themselves “irrevocable y a perpetuidad”
+and have both been amended by later laws, as our trust note found. A
+clause in the trust’s law saying it cannot be amended would be read as a
+statement of intent, not a lock.</p>
+<p>What can bind a future Legislature is something outside its reach.
+There are three candidates.</p>
+<p><strong>A federal court order confirming the plan.</strong> Settled
+as to its force, open as to its limits. The COFINA confirmation order of
+Feb. 4, 2019 says confirmation “constitutes a judicial determination,
+pursuant to section 4 of PROMESA” that its terms “shall prevail over any
+general or specific provisions of territory law.” It held the
+Commonwealth’s promise “not to take any action that would” “impair
+COFINA’s right to receive the COFINA Revenues” to be among covenants
+that “constitute valid, binding, legal and enforceable obligations of
+COFINA, Reorganized COFINA, and the Commonwealth,” and the court kept
+jurisdiction “until the COFINA Bonds have been paid in full” (<a
+href="https://promesa.prd.uscourts.gov/sites/default/files/5048%20-%20Ord%20and%20Judgment%20Confirming%20the%203rd%20Amended%20Title%20III%20Plan%20of%20Adjustment%20of%20COFINA_0.pdf">COFINA
+order, paras. 1(A), 1(B)(ii) and 1(B)(xi)</a>). The Commonwealth order
+of Jan. 18, 2022 went further. It declared that laws enacted after the
+bankruptcy began, “to the extent they are inconsistent” with the plan,
+are “also unenforceable,” directed that no entity “shall enact, adopt,
+or implement any law” that “impedes, financially or otherwise,” the
+plan, and said “The Commonwealth government shall not repeal such debt
+authorization” until the plan’s bonds are paid (<a
+href="https://promesa.prd.uscourts.gov/sites/default/files/19813-main.pdf">Commonwealth
+order, paras. 3(B), 13 and 25(c)</a>). A plan that names the grid trust
+as owner, bars sale of the grid and conditions the transfer on the
+trust’s purpose could carry the same language.
+<strong>Inference:</strong> a later law that sold the grid or dissolved
+the trust would face a motion to enforce the confirmation order in
+federal court, which is a far higher bar than a simple majority.</p>
+<p><strong>Bond covenants.</strong> Settled as a doctrine, open as to
+how far it reaches. Puerto Rico’s Constitution says “No se aprobarán
+leyes que menoscaben las obligaciones contractuales” (Art. II, Sec. 7),
+and the First Circuit has applied the federal Contract Clause test to
+Puerto Rico laws, noting that “The defendants do not contest the
+Contract Clause’s applicability to Puerto Rico, even though it is not a
+state” (<a
+href="https://www.ca1.uscourts.gov/sites/ca1/files/opnfiles/10-1069P-01A.pdf">UAW
+v. Fortuño, 1st Cir., Jan. 27, 2011</a>). The leading case on bond
+covenants is <em>United States Trust Co. v. New Jersey</em> (1977),
+which held that New Jersey and New York could not retroactively repeal a
+covenant protecting bondholders, because the repeal “totally eliminated
+an important security provision” (<a
+href="https://www.law.cornell.edu/supremecourt/text/431/1">431 U.S.
+1</a>). The same opinion sets the limit: “the Contract Clause does not
+require a State to adhere to a contract that surrenders an essential
+attribute of its sovereignty,” while the Court’s syllabus describes a
+promise that is “purely a financial obligation” as “not necessarily a
+compromise of the States’ reserved powers.” <strong>Inference:</strong>
+a covenant in the trust’s new bonds that the grid will not be sold or
+pledged to anyone else is a financial security term, close to the one
+upheld in <em>U.S. Trust</em>, and is likely enforceable. A covenant
+that fixes the board’s seats is closer to a surrender of governmental
+power and is less certain. The strongest version ties the board design
+to the bonds’ security, for example by making a change to the board’s
+independence an event of default.</p>
+<p><strong>A constitutional amendment.</strong> Settled procedure.
+Article VII lets the Legislature propose an amendment by a concurrent
+resolution approved by two thirds of the total members of each chamber.
+It goes to voters in a special referendum, or with the next general
+election if three quarters of each chamber agree, with no more than
+three amendments per referendum, published at least three months before
+the vote, and ratified by a majority of those voting on it (Art. VII,
+Sec. 1). No amendment may alter the republican form of government or
+abolish the bill of rights, and every amendment must fit Public Law 600
+and the federal relations law (Art. VII, Sec. 3) (<a
+href="https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Derechos%20Civiles/CONST/CONST.pdf">Constitution
+of Puerto Rico, OGP text</a>). An amendment declaring the grid public
+property held in trust, never to be sold, is the only lock a future
+Legislature cannot pick alone. It does not bind Congress.</p>
+<h3 id="the-governors-appointment-and-removal-power">The governor’s
+appointment and removal power</h3>
+<p>This was the hardest constitutional question in the design. A 2005
+decision answers most of it, and a 2026 federal decision reopens part of
+it.</p>
+<p><strong>What is settled about appointment.</strong> The Constitution
+gives the governor the duty to “Nombrar, en la forma que se disponga por
+esta Constitución o por ley,” the officers the governor is authorized to
+appoint (Art. IV, Sec. 4). The phrase “o por ley” lets the Legislature
+shape how appointments are made, within limits. In 2021 the court struck
+the part of the Electoral Code that let the Supreme Court name the
+elections commission president if the governor and Legislature failed to
+agree, holding that it “es inconstitucional por infringir la separación
+de poderes” (<a
+href="https://www.metro.pr/noticias/2021/10/15/supremo-declara-inconstitucional-se-le-delegue-nombramiento-presidente-cee">Metro,
+Oct. 15, 2021</a>). As quoted by a 2023 law review article, the majority
+said even for independent agencies “corresponde al Primer Ejecutivo
+nombrar a sus funcionarios ejecutivos” (<a
+href="https://derecho.uprrp.edu/revistajuridica/wp-content/uploads/sites/4/2024/06/12-Normas-constitucionales-sobre-nombramientos-.pdf">Acevedo
+Vilá, Rev. Jur. UPR, 2023</a>). The lesson: the governor must keep the
+formal act of appointment.</p>
+<p><strong>What is settled about removal.</strong> <em>Guzmán v.
+Calderón</em>, 164 DPR 220, decided March 23, 2005, is the controlling
+case. The governor had removed the president of the board of the public
+broadcasting corporation, whose law allowed removal of its private
+members only for just cause. On a question certified by the federal
+district court, the Supreme Court held that the just cause requirement
+“no infringe las facultades constitucionales que tiene el(la)
+Gobernador(a) de remover funcionarios públicos” (p. 243). It set a case
+by case test: the court must identify whether the official’s functions
+are “puramente ejecutiva,” quasi legislative or quasi judicial (p. 238).
+For purely executive officials, the Legislature’s power to limit removal
+“es mínima.” For officials with quasi legislative or quasi judicial
+duties, the Legislature “puede garantizar un grado de independencia
+mayor,” and “cualquier restricción razonable al poder de destitución” is
+valid unless it impairs the governor’s constitutional powers (pp. 238 to
+239). The board qualified because it had the power to “aprobar, enmendar
+y derogar” regulations under the Uniform Administrative Procedure Act
+(p. 240). And the court gave a reason that reads as if written for the
+grid: because the members served “una corporación pública con existencia
+perpetua y personalidad jurídica independiente” whose resources must
+serve the public “y no para propósitos particulares, ni para propaganda
+político-partidista,” just cause “ayuda a garantizar la independencia e
+imparcialidad,” since it prevents “una sola administración
+gubernamental” from replacing the board “súbitamente” for partisan
+reasons (pp. 241 to 242). The governor keeps the power to remove members
+who misuse their posts or neglect their duties (p. 242) (<em>Guzmán v.
+Calderón</em>, 164 DPR 220 (2005), per curiam, read from a copy of the
+official reporter). Three months later, in <em>Santana v. Calderón</em>,
+the court applied the other side of the same test: an executive director
+whose work was purely executive could be removed at will, because
+“consustancial con la facultad constitucional de nombramiento del Primer
+Ejecutivo, está la de destituir a quien se nombra” (<a
+href="https://dts.poderjudicial.pr/opiniones/2005/2005TSPR86.pdf">2005
+TSPR 86, p. 22</a>).</p>
+<p><strong>What is open: the federal ground moved.</strong>
+<em>Guzmán</em> rests on a choice the framers made. The court said it
+followed “el mandato que nos dieron los miembros de la Asamblea
+Constituyente” to adopt “la interpretación que se le ha dado al asunto
+en la jurisdicción federal” (p. 238), and it built its test on
+<em>Humphrey’s Executor</em> and <em>Morrison v. Olson</em>. On June 29,
+2026, the U.S. Supreme Court held in <em>Trump v. Slaughter</em>, 6 to
+3, that the FTC’s for cause removal protection “is contrary to the
+separation of powers,” and said “If anything more is left of Humphrey’s,
+we overrule it” (<a
+href="https://constitutioncenter.org/blog/supreme-court-allows-trump-to-fire-ftc-member-but-not-fed-director">National
+Constitution Center</a>). <em>Slaughter</em> interprets Article II of
+the U.S. Constitution, not Puerto Rico’s, and <em>Guzmán</em> remains
+binding Puerto Rico law until Puerto Rico’s own court says otherwise.
+<strong>Inference:</strong> a governor who wanted to fire the trust’s
+board would argue that the framers’ instruction to follow federal law
+now points to <em>Slaughter</em>. The answer is that the framers adopted
+the federal reading as it stood in 1952, and a concurring opinion in
+<em>Guzmán</em> records that the convention considered both
+<em>Myers</em> and <em>Humphrey’s</em> when it wrote Article IV, Section
+4 (p. 277), and that <em>Guzmán</em> turned on the board’s functions and
+the corporation’s independent personality, not only on federal doctrine.
+That argument is good, not certain.</p>
+<p><strong>What Puerto Rico law already tolerates.</strong> The AEE’s
+own board already includes a customer representative chosen in an
+election run by the Ombudsman, and two of the governor’s own picks are
+the only members who serve at pleasure, as our trust note found from Act
+83. The partnership law gives two public interest members of the P3
+Authority board a veto that the Supreme Court enforced in 2026, calling
+it “un poder de veto” (<a
+href="https://dts.poderjudicial.pr/ts/2026/2026tspr118.pdf">2026 TSPR
+118, p. 36</a>).</p>
+<p><strong>A design built to fit <em>Guzmán</em>.</strong>
+<em>Inference.</em> Give the trust the same features the court relied
+on. Make it a public body with perpetual existence and its own legal
+personality, as the statutory trust form already provides. Give its
+board quasi legislative power: to adopt, amend and repeal the trust’s
+regulations on procurement, service connections and operator oversight
+under the Uniform Administrative Procedure Act, a power the board alone
+may exercise and may not delegate. Bar the use of its resources for
+private or partisan ends. Keep the governor as the formal appointing
+authority, and have the law tell the governor whom to appoint: the
+winners of the customer election, and professional members from a list
+produced by an independent search and nominating panel. Allow removal
+only for just cause, defined as misuse of the post or neglect of duty,
+after a hearing and with review in court. And put the board’s
+independence into the plan and the bond covenants, so that a governor
+who fires the board without cause faces the confirmation order and the
+bondholders, not only the trust’s own statute.</p>
+<h3 id="public-purpose-debt-and-takings">Public purpose, debt and
+takings</h3>
+<p><strong>Public purpose.</strong> Settled text. “Sólo se dispondrá de
+las propiedades y fondos públicos para fines públicos,” and in every
+case by authority of law (Art. VI, Sec. 9). A transfer of the grid from
+one public body to another, by law, for public service at cost, fits the
+clause. <strong>Inference:</strong> the clause also gives the sale ban a
+constitutional anchor, since a sale to a private owner would have to
+show a public purpose, though we found no case applying Section 9 to a
+utility.</p>
+<p><strong>Debt.</strong> Settled text. The 15% limit in Article VI,
+Section 2 covers the Commonwealth’s direct debt and the obligations it
+guarantees, and the priority of payment in Section 8 applies to “la
+deuda pública.” A trust that borrows only on grid revenue, with no
+Commonwealth guarantee, stays outside both. The trust’s law should say
+so expressly, as Act 271 of 2002 did for the Special Communities Trust.
+Bonds issued “by the Government of Puerto Rico, or by its authority” are
+exempt from federal, state and local tax (<a
+href="https://law.justia.com/codes/us/title-48/chapter-4/subchapter-i/sec-745/">48
+U.S.C. 745</a>), which a statutory public trust should qualify for. That
+last point is our inference and needs bond counsel.</p>
+<p><strong>Takings and contracts.</strong> The Constitution bars taking
+private property for public use “a no ser mediante el pago de una justa
+compensación” (Art. II, Sec. 9) and bars laws impairing contracts (Art.
+II, Sec. 7). The bondholders hold a lien on the AEE’s net revenues, as
+the First Circuit held on June 12, 2024 (<a
+href="https://chapman.com/media/publication/15136_Chapman-First-Circuit-PREPA-Bondholders-Secured-Claim-062024.pdf">Chapman
+and Cutler summary of the ruling</a>), and their 1974 trust agreement
+restricts any sale of the system and waives its coverage test for a
+public body only if that body assumes the bond obligations (Sec. 712(c))
+(<a
+href="https://energia.pr.gov/wp-content/uploads/sites/7/2026/02/20260123-SREAEEs-Legal-Brief-Exhibit-A-Trust-Agreement.pdf">Trust
+Agreement</a>). A Puerto Rico law that moved the grid without them would
+invite both claims, and under <em>U.S. Trust</em> the government would
+get less deference because its own interest is at stake.
+<strong>Inference:</strong> this is the strongest legal reason the
+transfer belongs in the plan, where the Bankruptcy Code supplies its own
+process for modifying liens.</p>
+<h2 id="promesa">PROMESA</h2>
+<h3 id="section-4-and-the-boards-veto-over-new-laws">Section 4 and the
+board’s veto over new laws</h3>
+<p><strong>Settled.</strong> PROMESA “shall prevail over any general or
+specific provisions of territory law” that are inconsistent with it (<a
+href="https://www.govinfo.gov/content/pkg/USCODE-2021-title48/pdf/USCODE-2021-title48-chap20.pdf">48
+U.S.C. 2103</a>). The governor and Legislature may not enact any law
+that would “impair or defeat the purposes” of PROMESA “as determined by
+the Oversight Board” (48 U.S.C. 2128(a)(2)).</p>
+<p>Section 204(a) sets the procedure the trust law would go through. The
+governor must send each new law to the board within seven business days.
+The board may certify that the law is “significantly inconsistent with
+the Fiscal Plan,” direct the government to “correct the law to eliminate
+the inconsistency,” and, if the government does not, take the actions it
+considers necessary, “including preventing the enforcement or
+application of the law” (48 U.S.C. 2144(a)). The board has used this
+power and won: the First Circuit affirmed its nullification of a 2022
+labor law on Aug. 10, 2023 (<a
+href="https://caselaw.findlaw.com/court/us-1st-circuit/114843442.html">First
+Circuit</a>).</p>
+<p>Section 204(a) also has a door that is rarely discussed. At the
+Legislature’s request, the board may give a preliminary review of a
+bill, though that review is “not binding on the Oversight Board” (48
+U.S.C. 2144(a)(6)). <strong>Recommendation:</strong> ask for it. A trust
+bill that the board has read and commented on before passage is far less
+likely to be voided after.</p>
+<p>The fiscal plan is the test. The board said on Nov. 26, 2026 that any
+next step must follow the certified fiscal plan and that the system
+“debe ser administrado por un operador privado” (<a
+href="https://www.elnuevodia.com/negocios/economia/notas/enorme-incertidumbre-junta-fiscal-lanza-advertencia-ante-la-cancelacion-del-contrato-de-luma/">El
+Nuevo Día</a>). A trust that owns the grid and hires a private operator
+meets that demand on its face. A standby public operator is harder,
+which is why it should be written as dormant, activated only if the
+contracted operator fails or no qualified bidder appears.</p>
+<h3 id="contracts-and-debt-while-the-board-exists">Contracts and debt
+while the board exists</h3>
+<p><strong>Settled.</strong> The board “may establish policies to
+require prior Oversight Board approval of certain contracts” (48 U.S.C.
+2144(b)(2)), so the next operator contract and any standby arrangement
+go through it. “For so long as the Oversight Board remains in
+operation,” no territorial government may “issue debt or guarantee” debt
+without the board’s prior approval (48 U.S.C. 2147). The trust cannot
+borrow until the board approves, which in practice means after the
+plan.</p>
+<h3 id="the-plan-of-adjustment">The plan of adjustment</h3>
+<p><strong>Settled: only the board can put the trust in the
+plan.</strong> “Only the Oversight Board, after the issuance of a
+certificate pursuant to section 2124(j) of this title, may file a plan
+of adjustment” (<a
+href="https://www.govinfo.gov/content/pkg/USCODE-2021-title48/pdf/USCODE-2021-title48-chap20.pdf">48
+U.S.C. 2172(a)</a>). The Legislature can pass the trust’s law. It cannot
+write the plan.</p>
+<p><strong>Settled: the plan has the tools.</strong> PROMESA’s list of
+Bankruptcy Code sections that apply in Title III includes 944,
+1123(a)(5), 1123(b), 1129(b)(1), 1129(b)(2)(A) and (B), 1142(b) and
+1145, and leaves out 363, the ordinary asset sale section (<a
+href="https://www.govinfo.gov/content/pkg/USCODE-2021-title48/pdf/USCODE-2021-title48-chap20.pdf">48
+U.S.C. 2161(a)</a>). Section 1123(a)(5) says a plan must “provide
+adequate means for the plan’s implementation, such as” the “transfer of
+all or any part of the property of the estate to one or more entities,”
+“whether organized before or after the confirmation of such plan,” the
+“sale of all or any part of the property of the estate, either subject
+to or free of any lien,” the “satisfaction or modification of any lien,”
+and the “cancellation or modification of any indenture or similar
+instrument” (<a
+href="https://www.govinfo.gov/content/pkg/USCODE-2024-title11/html/USCODE-2024-title11-chap11-subchapII-sec1123.htm">11
+U.S.C. 1123</a>). That is the grid trust in four clauses: a new entity,
+created by Puerto Rico law, receiving the grid free of the old lien,
+with the 1974 indenture cancelled or modified.</p>
+<p><strong>Settled: the plan must clear seven tests.</strong> The court
+shall confirm only if, among other things, “the debtor is not prohibited
+by law from taking any action necessary to carry out the plan”; “any
+legislative, regulatory, or electoral approval necessary under
+applicable law in order to carry out any provision of the plan has been
+obtained, or such provision is expressly conditioned on such approval”;
+the plan is “feasible and in the best interests of creditors,”
+considering whether remedies “under the non-bankruptcy laws and
+constitution of the territory would result in a greater recovery”; and
+the plan is “consistent with the applicable Fiscal Plan certified by the
+Oversight Board” (<a
+href="https://statecodesfiles.justia.com/us/2021/title-48/chapter-20/subchapter-iii/sec-2174/sec-2174.pdf">48
+U.S.C. 2174(b)</a>).</p>
+<p>Each test maps onto a task. The trust law must be passed before
+confirmation, or the plan’s transfer must be expressly conditioned on
+it. Act 120 of 2018 and Act 17 of 2019 must be amended so that no
+existing law prohibits the transfer. The settlement must beat what
+bondholders could get from a receiver under Puerto Rico law. And the
+board must certify a fiscal plan that includes the trust.</p>
+<p><strong>Precedent: a plan has carried a statute before.</strong> The
+Commonwealth plan rested on Act 53 of 2021, whose debt authorization had
+a pension condition. The confirmation order resolved that the
+authorization “is conditioned only on the Plan’s cancellation of the
+Monthly Benefit Modification,” found the condition satisfied, and
+ordered that the government “shall not repeal such debt authorization”
+(<a
+href="https://promesa.prd.uscourts.gov/sites/default/files/19813-main.pdf">Commonwealth
+order, para. 13</a>). The same order directed “the Governor and
+Legislature” “to take all acts necessary to carry out” the plan (para.
+26). The trust law could be built the same way: passed first, effective
+on the plan’s effective date, and protected by the order.</p>
+<h3 id="what-survives-the-board">What survives the board</h3>
+<p><strong>Settled.</strong> The board ends only when it certifies that
+the government has “adequate access” to credit markets “at reasonable
+interest rates” and has spent no more than its revenues “for at least 4
+consecutive fiscal years” (48 U.S.C. 2149). PROMESA itself, including
+Section 4, remains federal law after the board ends. The confirmation
+order remains a federal judgment; the COFINA order kept the court’s
+jurisdiction until the bonds are paid. <strong>Inference:</strong> what
+the plan writes into the trust survives the board, while what is only in
+Puerto Rico law depends on the Legislature.</p>
+<p><strong>Open: the board’s own makeup.</strong> Board members serve
+three year terms, are removable “only for cause,” and “may continue to
+serve until a successor has been appointed” (48 U.S.C. 2121(e)(5)). Five
+members were fired by White House email in August 2025 (<a
+href="https://noticel.com/noticias/20250805/miembros-de-junta-solo-pueden-ser-removidos-con-causa-pero-eso-no-ha-detenido-a-trump/">NotiCel,
+Aug. 5, 2025</a>), and El Nuevo Día reported on Aug. 1, 2026 that the
+federal government had asked the First Circuit, without opposition, to
+send the case over the firing of three members back to the district
+court in San Juan (<a
+href="https://www.elnuevodia.com/corresponsalias/washington-dc/notas/gobierno-de-donald-trump-pide-que-el-caso-de-los-despidos-de-la-junta-fiscal-regrese-al-tribunal-federal-en-san-juan/">El
+Nuevo Día</a>). After <em>Slaughter</em>, the for cause protection in
+PROMESA is weaker than it reads. A board replaced mid case could change
+its fiscal plan and its plan of adjustment. This cuts both ways for the
+trust: a new board could embrace it or bury it.</p>
+<h2 id="the-u.s.-constitution">The U.S. Constitution</h2>
+<p><strong>The Territorial Clause.</strong> Settled. Congress created
+the board “pursuant to its power under Article IV of the Constitution
+to”make all needful Rules and Regulations respecting the Territory . . .
+belonging to the United States,“” and the Supreme Court held in 2020
+that board members “are not”Officers of the United States”” because they
+have primarily local duties (<a
+href="https://www.supremecourt.gov/opinions/19pdf/18-1334_new_fd9g.pdf">FOMB
+v. Aurelius, June 1, 2020, pp. 2, 5 and 14</a>). The consequence for the
+trust is blunt: Congress can amend PROMESA at any time, and no plan,
+covenant or amendment to Puerto Rico’s Constitution binds it.
+Entrenchment protects the trust from San Juan, not from Washington.</p>
+<p><strong>No local bankruptcy.</strong> Settled. In 2016 the Supreme
+Court held that federal bankruptcy law preempts Puerto Rico’s Recovery
+Act (“Federal law, therefore, pre-empts the Recovery Act”), a law that
+had let public corporations restructure under local law (<a
+href="https://supreme.justia.com/cases/federal/us/579/15-233">Puerto
+Rico v. Franklin California Tax-Free Trust, June 13, 2016</a>). Puerto
+Rico cannot write its own process to move the grid free of the bonds.
+Title III is the only forum.</p>
+<p><strong>The Contract Clause and the Takings Clause.</strong> Settled
+as doctrine, applied above. The <em>U.S. Trust</em> test asks whether an
+impairment is “reasonable and necessary to serve an important public
+purpose,” with less deference when the state’s own interest is at stake,
+a point the First Circuit repeated in <em>Fortuño</em>. The bankruptcy
+power is the exception that lets a plan modify contracts the Contract
+Clause would otherwise protect, which is one more reason the transfer
+belongs in the plan.</p>
+<h2 id="puerto-rico-energy-law-that-has-to-change">Puerto Rico energy
+law that has to change</h2>
+<p><strong>Act 17 of 2019.</strong> Settled text. The government
+“mantendrá la titularidad sobre los activos relacionados a la
+transmisión y distribución,” and the AEE “delegará o transferirá la
+operación, administración y/o mantenimiento” by contract, keeping the
+role of provider of last resort (Art. 1.7). The AEE must perfect “uno o
+varios Contratos de Alianza, mediante los cuales se transfieren las
+funciones de transmisión, distribución” (Art. 1.8(b)) (<a
+href="https://energia.pr.gov/wp-content/uploads/sites/7/2019/05/17-2019.pdf">Act
+17 of 2019</a>). The board has argued in court that a return to the AEE
+would be illegal under this article. The text we read mandates
+partnership contracts for operation but does not expressly bar public
+operation. <strong>Changes needed:</strong> name the trust as the public
+titleholder, let the trust be the contracting owner, and make an express
+exception for the standby public operator.</p>
+<p><strong>Act 120 of 2018.</strong> Settled text, read with the 2026
+ruling. As the court read the law, a transaction over the AEE that does
+not sell its assets needs the Energy Bureau’s compliance certificate and
+the affirmative vote of both public interest members of the P3 Authority
+board, while a sale of its assets needs the Legislature’s approval; the
+court voided LUMA’s extension for lacking those votes (<a
+href="https://dts.poderjudicial.pr/ts/2026/2026tspr118.pdf">2026 TSPR
+118, pp. 35 and 66 to 68</a>). The law also declares the AEE’s assets
+“the property of the People of Puerto Rico” (<a
+href="https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2-ingles/120-2018.pdf">Act
+120 of 2018</a>). <strong>Changes needed:</strong> treat the transfer to
+the trust as a transfer of assets that needs the Legislature’s approval
+and follows these safeguards rather than bypassing them. Skipping them
+is exactly what sank the 2022 extension.</p>
+<p><strong>Act 83 of 1941.</strong> Settled text, narrower than we first
+wrote. We read Section 5(u) to require the Energy Bureau’s prior
+approval only for the AEE’s transactions with affiliates, not for every
+conveyance of property (<a
+href="https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2-ingles/83-1941.pdf">Act
+83</a>). <strong>Changes needed:</strong> the trust’s law should say
+which approvals the transfer needs, and the bond covenants should be
+handled in the plan.</p>
+<p><strong>Act 29 of 2009.</strong> Settled text, as the court read it.
+Extensions of partnership contracts “tendrá que ser aprobada mediante
+legislación” (<a
+href="https://dts.poderjudicial.pr/ts/2026/2026tspr118.pdf">2026 TSPR
+118, p. 31</a>), and the government runs the procurement for LUMA’s
+successor under that law (<a
+href="https://www.metro.pr/noticias/2026/11/26/josue-colon-asegura-que-3ppo-no-participara-en-proceso-de-transicion-de-luma">Metro,
+Nov. 25, 2026</a>). <strong>Changes needed:</strong> none for the next
+operator contract, but the trust’s law should make the trust the owner
+party in future contracts.</p>
+<p><strong>The Energy Bureau.</strong> Settled. The Supreme Court held
+on Dec. 1, 2025, that the bureau acted ultra vires when it granted LUMA
+a liability waiver, because agencies “solamente tienen los deberes y las
+facultades que le son delegadas por la Asamblea Legislativa” (<a
+href="https://dts.poderjudicial.pr/ts/2025/2025tspr126.pdf">DACO v.
+LUMA, 2025 TSPR 126</a>). <strong>Inference:</strong> every power the
+trust and the bureau need over each other must be written into the law;
+neither can assume it.</p>
+<h2 id="lumas-exit-its-workers-and-genera">LUMA’s exit, its workers and
+Genera</h2>
+<p><strong>Settled by the court.</strong> The Supreme Court voided only
+the 2022 extension letter. The main contract “expiró automáticamente,”
+Article 16 of the contract governs the handover, and “la transición debe
+ocurrir dentro de los doce (12) meses” under the supervision of the
+trial court (<a
+href="https://dts.poderjudicial.pr/ts/2026/2026tspr118.pdf">2026 TSPR
+118, pp. 80 to 85</a>). The governor said the next operator will be
+private and that “Hay compañías interesadas y luego de esta
+determinación habrán más” (<a
+href="https://noticel.com/en/noticias/20261125/gobernadora-anuncia-proceso-para-sustituir-a-luma-y-designara-comite-de-transicion">NotiCel,
+Nov. 25, 2026</a>).</p>
+<p><strong>The handover plan already exists.</strong> LUMA’s approved
+Back-End Transition Plan, version 1.1 of May 24, 2021, requires it to
+deliver computer programs, file lists, access codes, system information
+and customer databases (secs. 7.7.2 to 7.7.4), and to keep senior
+managers “for up to six (6) months” at the owner’s cost (sec. 7.5.2). It
+also says “Federal Funding shall not be used to pay the Back-End
+Transition Service Fee,” that the owner must keep an account funded for
+four and a half months of fees, and that LUMA “may cease the provision
+of Back-End Transition Services immediately” if the money runs short
+(sec. 6.5) (<a
+href="https://energia.pr.gov/wp-content/uploads/sites/7/2021/06/Back-End-Transition-Plan-NEPR-MI-2020-0008.pdf">Back-End
+Transition Plan</a>). <strong>The practical risk:</strong> the AEE is
+bankrupt, and the handover is only as reliable as its cash.</p>
+<p><strong>The workforce has a door.</strong> At the administrator’s
+election, LUMA’s management company must transfer “all the ownership
+interests in ServCo,” the company that employs the workers, together
+with its books, to the owner or its designee (sec. 7.11.3).
+<strong>Inference:</strong> the standby public operator, created by law
+in time, could be that designee. It would take over the employer, its
+people and its contracts as a going concern, rather than rehiring one by
+one. Severance for workers that neither the owner nor the successor
+hires is not LUMA’s cost (sec. 7.5.4). We have not read the contract’s
+own Article 16 text or its employment offer clauses, so the scope of
+that transfer needs a lawyer.</p>
+<p><strong>The federal files stay with the AEE.</strong> The contract
+says “Owner shall remain the applicant for any requests for
+reimbursement from FEMA, unless formally amended and approved by FEMA”
+(sec. 1.2(i)) (<a
+href="https://docs.pr.gov/files/P3-PublicaPrivadas/Projects/Projects/TD%20-%20LUMA/OM%20Agreement/executed-consolidated-om-agreement-td.pdf">LUMA
+contract</a>). The operator changes; the applicant does not. That is
+good news for continuity and a reminder that the AEE must stay alive and
+staffed as the federal applicant until the trust is approved.</p>
+<p><strong>The money fight.</strong> LUMA estimates that voiding its
+extension would cost about $1.3 billion, a figure no court has decided
+(<a
+href="https://www.sanjuandailystar.com/post/luma-argues-before-high-court-that-voiding-extension-would-cost-1-3-billion">San
+Juan Daily Star</a>). The trial court now hears those claims. The
+court’s reasoning that the main contract expired rather than being
+nullified may cut against a termination fee; that is our inference from
+the opinion and the court did not decide it.</p>
+<p><strong>Genera.</strong> Leave it alone this year. Genera runs the
+AEE’s plants under a separate contract, and replacing two operators at
+once would stack risk on risk. The trust’s first scope should be
+transmission and distribution, which is what LUMA runs and what the
+bonds’ collateral turns on. Generation can follow when its own contract
+comes up.</p>
+<h2 id="bondholders-and-the-receiver">Bondholders and the receiver</h2>
+<p><strong>Settled.</strong> The 1974 trust agreement requires the
+trustee, on the written request of holders of 25% of the bonds, to seek
+a receiver for the system after a default, and a bankruptcy filing is
+itself a default (Secs. 802 and 804) (<a
+href="https://energia.pr.gov/wp-content/uploads/sites/7/2026/02/20260123-SREAEEs-Legal-Brief-Exhibit-A-Trust-Agreement.pdf">Trust
+Agreement</a>). The First Circuit held in 2018 that PROMESA’s Section
+305 does not stop the Title III court from lifting the stay so
+bondholders can seek a receiver (<a
+href="https://www.ca1.uscourts.gov/sites/ca1/files/opnfiles/17-2079P-01A.pdf">First
+Circuit, 2018</a>). Bondholders renewed that request on March 30, 2026;
+we found no ruling (<a
+href="https://aafaf.pr.gov/aafafinthenews/fiscal-board-urges-judge-to-keep-prepa-bondholders-receiver-bid-on-hold">AAFAF
+digest</a>).</p>
+<p><strong>Inference.</strong> Two moments raise the receiver risk: a
+messy LUMA exit with no successor, and a dismissal of the bankruptcy.
+The first is why the standby operator and the ServCo door matter. The
+second is why talk of abolishing the board belongs after confirmation.
+The best interests test in Section 314(b)(6) works in the trust’s favor
+here: a plan that keeps the grid running and pays what rates can bear
+should beat a receiver’s recovery from a grid in decline.</p>
+<h2 id="federal-money-fema-hud-and-the-september-2027-clock">Federal
+money: FEMA, HUD and the September 2027 clock</h2>
+<p><strong>FEMA.</strong> Settled as to the rules, open as to the
+answer. FEMA’s María guide allows legal responsibility to pass between
+eligible public subrecipients by a written instrument under Puerto Rico
+law that shows an unbroken chain from the storm to closeout, and
+excludes private nonprofits (<a
+href="https://recovery.pr.gov/documents/PAAP_Guide_for_Permanent_Work_DR_4339_PR_V3_2_10_2020_FINAL_508.pdf">FEMA
+guide, Sec. 1.D</a>). In 2025 FEMA refused to move damaged projects from
+the Municipality of Ponce to the Ponce Port Authority because the
+property transfer was incomplete when María struck (<a
+href="https://www.fema.gov/appeal/legal-responsibility-59">FEMA
+appeal</a>). The trust must be a public instrumentality, and the request
+must go to FEMA before title moves.</p>
+<p><strong>HUD.</strong> Settled as to the rules we read. HUD’s grid
+money is run by the Puerto Rico Department of Housing. Its $500 million
+cost share program pays part of the local match on FEMA’s grid award,
+and “The eligible entity for the ER1 Program is PREPA and/or its
+authorized agents” (<a
+href="https://recuperacion.pr.gov/en/energy-grid-rehabilitation-and-reconstruction-cost-share-program/">PRDOH</a>).
+<strong>Changes needed:</strong> the trust must be added as an eligible
+entity or authorized agent by an amendment to the action plan and the
+subrecipient agreement, a step the earlier research did not flag.</p>
+<p><strong>The clock.</strong> Federal agencies have obligated about $14
+billion for the grid since 2017, and only about $2.7 billion of FEMA’s
+roughly $11.1 billion has been disbursed (<a
+href="https://www.gao.gov/assets/gao-26-107772-highlights.pdf">GAO
+highlights</a>). Potential FEMA mitigation money expires in September
+2027 if it is not obligated (<a
+href="https://files.gao.gov/reports/GAO-26-107772/index.html">GAO</a>).</p>
+<p><strong>The revolving fund already exists.</strong> This is the most
+useful new fact in this memo. In a letter of July 17, 2026, the board
+told AAFAF that the revolving fund created by Joint Resolution 85 of
+2020, extended through June 30, 2027 by Joint Resolution 42 of 2025, was
+“Initially capitalized with approximately $750 million” from Treasury
+funds “specifically reserved for this purpose,” should operate “as a
+reimbursable line of credit,” and that its money “should be prioritized
+for energy and grid recovery.” It also said “the Revolving Fund remains
+authorized but unavailable,” because AAFAF had not finished the program
+guidelines the board must approve (<a
+href="https://aldia.microjuris.com/wp-content/uploads/2026/07/FOMB-Letter-AAFAF-Revolving-Fund-July-17-2026.pdf">Oversight
+Board letter, July 17, 2026</a>). On top of it, COR3’s advance program
+lets a subrecipient draw an advance on large FEMA projects “in 5%
+increments up to a maximum of 25%,” reconciled within 180 days and at
+most 12 months (<a
+href="https://recovery.pr.gov/documents/CH7-Payment-and-Cash-Management-V6.0-June-2025-SIGNED_20250630T213834.636Z.pdf">COR3
+guide, ch. 7, v6.0, p. 4</a>); in 2022 COR3 “disbursed some $147.5
+million under the Working Capital Advance pilot program” for grid work
+(<a
+href="https://aafaf.pr.gov/aafafinthenews/cor3-disburses-147-5m-to-rebuild-puerto-ricos-power-grid">AAFAF</a>).
+<strong>Recommendation:</strong> finish the guidelines, extend the fund
+past June 30, 2027 by joint resolution, and make the trust its successor
+borrower. The revolving fund the report proposed does not need to be
+invented. It needs to be switched on.</p>
+<h2 id="votes-and-timeline">Votes and timeline</h2>
+<p><strong>The votes.</strong> Settled count, as of November 2026, per
+Ballotpedia. The Senate has 28 seats: 19 PNP, five PPD, two PIP and two
+independents. The House has 53: 36 PNP, 13 PPD, three PIP and one
+Proyecto Dignidad (<a
+href="https://ballotpedia.org/Puerto_Rico_State_Legislature">Ballotpedia</a>;
+<a
+href="https://www.primerahora.com/noticias/gobierno-politica/notas/juramentan-26-senadores-y-52-representantes-en-el-capitolio/">Primera
+Hora, Jan. 3, 2025</a>; <a
+href="https://www.metro.pr/noticias/2025/01/14/quienes-son-los-miembros-del-senado-y-la-camara-de-representantes-para-el-cuatrienio-del-2025-al-2029/">Metro,
+Jan. 14, 2025</a>). On our arithmetic, two thirds of the Senate is 19
+and two thirds of the House is 36, so the PNP alone holds exactly the
+two thirds needed to override a veto (Art. III, Sec. 19) or to propose a
+constitutional amendment, with no votes to spare. Three quarters, needed
+to put an amendment on the general election ballot, is 21 senators and
+40 representatives, which requires other parties.</p>
+<p>The law can pass with the PNP alone. It should not. A trust law
+passed by one party will be read by the next as that party’s law, and
+the rewrites of the AEE board in 2014, 2016 and 2019 show what happens
+next. Votes from more than one party are a political requirement, not a
+legal one, and they are also the only way to reach the three quarters
+that would let voters ratify a constitutional lock at the next general
+election, which falls in November 2028 on the four year cycle.</p>
+<p><strong>Table 2. A realistic calendar</strong></p>
+<div class="tablewrap"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>When</th>
+<th>What</th>
+<th>Who</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>About Dec. 5, 2026</td>
+<td>Deadline for LUMA’s motion for reconsideration, on our count of the
+court’s ten days</td>
+<td>LUMA, Supreme Court</td>
+</tr>
+<tr class="even">
+<td>First quarter 2027</td>
+<td>Written request to FEMA; revolving fund guidelines finished and
+approved; ask the board for a preliminary review of the trust bill</td>
+<td>Governor, COR3, AEE, AAFAF, board</td>
+</tr>
+<tr class="odd">
+<td>By March 31, 2027</td>
+<td>Standby public operator law, designed as dormant, able to take
+ServCo</td>
+<td>Legislature, governor</td>
+</tr>
+<tr class="even">
+<td>By June 30, 2027</td>
+<td>Extend the revolving fund; pass the trust law, effective on the
+plan’s effective date; HUD action plan amendment</td>
+<td>Legislature, governor, PRDOH</td>
+</tr>
+<tr class="odd">
+<td>September 2027</td>
+<td>FEMA mitigation deadline</td>
+<td>FEMA, COR3</td>
+</tr>
+<tr class="even">
+<td>By Nov. 25, 2027</td>
+<td>LUMA’s transition ends; a contracted operator, or the standby, takes
+over</td>
+<td>Trial court, P3 Authority, AEE</td>
+</tr>
+<tr class="odd">
+<td>Late 2027 at the earliest</td>
+<td>Plan of adjustment naming the trust, if the board files it and a
+settlement is reached</td>
+<td>Board, Title III court</td>
+</tr>
+<tr class="even">
+<td>November 2028</td>
+<td>Earliest general election ballot for a constitutional lock, if three
+quarters agree</td>
+<td>Legislature, voters</td>
+</tr>
+</tbody>
+</table></div>
+<p>The plan line is the one we trust least. The AEE has been in Title
+III since July 2, 2017, the board’s executive director said on May 21,
+2026, that a resolution this year was unlikely (<a
+href="https://www.elnuevodia.com/negocios/economia/notas/robert-mujica-poco-probable-resolver-este-ano-la-quiebra-de-la-aee/">El
+Nuevo Día</a>), and the First Circuit has not ruled on the bondholders’
+$3.7 billion appeal argued Sept. 15, 2026 (<a
+href="https://www.sanjuandailystar.com/post/first-circuit-hears-high-stakes-clash-over-prepa-bondholder-claims">San
+Juan Daily Star</a>). The sequence is built so that every step before
+the plan is worth doing even if the plan slips.</p>
+<h2 id="precedents-and-what-each-one-teaches">Precedents, and what each
+one teaches</h2>
+<p><strong>Long Island.</strong> New York created the Long Island Power
+Authority under a 1985 law, and it took over LILCO’s transmission system
+in May 1998 (<a
+href="https://en.wikipedia.org/wiki/Long_Island_Power_Authority">Wikipedia,
+secondary</a>). After a 2013 reform law, PSEG began operating the grid
+under contract on Jan. 1, 2014. The lesson is the one the report drew: a
+public owner with a private operator works only with a credible exit,
+and Long Island extended its operator in 2025 for lack of one (<a
+href="https://www.publicpower.org/periodical/article/lipa-board-approves-five-year-extension-pseg-long-island-agreement">APPA</a>).</p>
+<p><strong>California’s Golden State Energy.</strong> Authorized by a
+2020 law as a standby public successor in case PG&amp;E failed, subject
+to the state regulator (<a
+href="https://law.justia.com/codes/california/2020/code-puc/division-1-7/part-3/section-3430/">Public
+Utilities Code 3430</a>). <strong>Inference:</strong> a standby public
+operator is legally ordinary and cheap to hold in reserve.</p>
+<p><strong>Detroit’s art museum.</strong> A bankruptcy plan confirmed in
+2014 moved the collection into an independent charitable trust (<a
+href="https://detroithistorical.org/learn/encyclopedia-of-detroit/grand-bargain">Detroit
+Historical Society</a>). The lesson: a plan can move a public asset into
+a trust and take it off the table for creditors.</p>
+<p><strong>COFINA and the Commonwealth plan.</strong> Discussed above.
+The lesson: confirmation orders in Puerto Rico’s own cases have already
+declared government covenants binding and told the Legislature not to
+repeal.</p>
+<p><strong>The Children’s Trust.</strong> Puerto Rico’s own statutory
+public trust since 1999, run by the governor’s officials (<a
+href="https://bvirtualogp.pr.gov/ogp/Bvirtual/LeyesOrganicas/PDF/173-1999.pdf">Act
+173 of 1999</a>). The lesson: the legal form is available and proven,
+and a board the governor controls defeats it.</p>
+<p><strong>Boulder, Colorado.</strong> A cautionary case. Voters
+approved forming a city utility in 2011, the city spent $28.75 million
+over a decade, and voters ended the effort on Nov. 3, 2020 in exchange
+for a franchise deal with the incumbent (<a
+href="https://boulderbeat.news/2020/11/04/boulder-xcel-franchise-muni-history/">Boulder
+Beat</a>; <a
+href="https://www.cpr.org/2020/11/20/boulder-ends-decade-long-pursuit-of-city-owned-power-utility/">CPR</a>).
+The lesson: a takeover fought through litigation and valuation can
+outlast the political will that started it. Puerto Rico’s route through
+a bankruptcy plan avoids a valuation fight with a private owner, but not
+a fight over time.</p>
+<h2 id="the-weakest-links-named">The weakest links, named</h2>
+<p><strong>One. The Oversight Board must want the trust.</strong> Only
+the board files the plan and certifies the fiscal plan. Nothing else in
+this memo matters if it says no. The way to win it is to give it what it
+has asked for: private operation, no new public debt before
+confirmation, and a settlement the bill can carry.</p>
+<p><strong>Two. The plan may not come in time.</strong> If the plan
+slips past 2027, the trust law sits on the books with nothing to own.
+That is acceptable only if the standby operator, the revolving fund and
+the FEMA letter were done first, which is why they come first.</p>
+<p><strong>Three. FEMA may say a new owner restarts its
+reviews.</strong> Then the AEE keeps title until confirmation and only
+the operator changes. The trust waits; the money does not.</p>
+<p><strong>Four. The board’s protection could be challenged after
+<em>Slaughter</em>.</strong> <em>Guzmán</em> upholds just cause removal
+for a board like the trust’s, and it is binding Puerto Rico law. But it
+rests on federal doctrine the U.S. Supreme Court overruled in June 2026,
+and a governor could ask Puerto Rico’s court to follow. The design above
+is built to win under <em>Guzmán</em>’s own test.</p>
+<p><strong>Five. Congress is not bound.</strong> A future Congress can
+change PROMESA, and a future board can change the fiscal plan. No Puerto
+Rico instrument changes that.</p>
+<h2 id="what-would-change-our-verdict">What would change our
+verdict</h2>
+<p>If the board publicly endorses an owner trust with a contracted
+operator, the plan step moves from unlikely to likely. If FEMA confirms
+in writing that a public successor keeps obligated projects with scopes
+unchanged, the federal risk falls sharply. If the First Circuit reverses
+Judge Swain on the $3.7 billion claim, the settlement gap widens and the
+plan slips further. If the Supreme Court of Puerto Rico revisits
+<em>Guzmán</em> in light of <em>Slaughter</em>, the board design either
+firms up or must be rebuilt around appointment lists alone.</p>
+<h2 id="what-we-could-not-verify">What we could not verify</h2>
+<p>We read the LUMA contract only through Article 3; Article 16, the
+employment offer clauses and the assignment article are known to us
+through the Supreme Court’s summary and the transition plan. We read
+<em>Guzmán v. Calderón</em> (2005) in full from a copy the author
+supplied; its official reporter text should be cited by page in any
+brief. We read the Commonwealth confirmation order only through
+paragraph 40; its paragraphs titled “Legislation Authorizing Plan Debt
+Shall Not Be Repealed, Changed, Or Negated” and “Oversight Board
+Termination and Post-Confirmation Powers” are unread. We did not read
+the AEE’s current certified fiscal plan. We did not find whether the
+revolving fund’s guidelines were approved after July 17, 2026. Our Long
+Island facts come from a secondary source. A bankruptcy lawyer and a
+Puerto Rico constitutional lawyer should review the plan route and the
+board design before anyone relies on them.</p>
+</body>
+</html>

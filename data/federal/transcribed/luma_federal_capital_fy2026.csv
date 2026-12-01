@@ -1,0 +1,31 @@
+level,portfolio,program,fy26_budget,ytd_actual_q3,ytd_actual_fy
+portfolio,Customer Experience,,351.6,183.6,223.9
+portfolio,Distribution,,273.9,95.2,112.6
+portfolio,Transmission,,113.8,16.1,33.1
+portfolio,Substations,,119.0,67.8,112.1
+portfolio,Control Center & Buildings,,28.9,8.9,12.8
+portfolio,Enabling,,278.6,57.5,74.8
+portfolio,Support Services,,17.7,0.1,0.8
+portfolio,Priority Stabilization Plan,,0,22.0,11.7
+subtotal,Subtotal,,1183.5,451.2,581.9
+reserve,Reserve for Excess Expenditures,,23.7,0,0
+total,Total federally funded,,1207.2,451.2,581.9
+program,Customer Experience,Distribution Streetlighting,203.6,84.1,95.3
+program,Customer Experience,AMI Implementation,148.0,99.6,128.6
+program,Enabling,Vegetation Management and Capital Clearing,158.2,24.3,32.3
+program,Distribution,Distribution Line Rebuild,111.1,8.1,13.0
+program,Substations,Substation Rebuilds,89.0,48.9,73.6
+program,Distribution,Grid Automation,90.0,21.8,21.2
+program,Distribution,Distribution Pole & Conductor Repair,61.2,65.1,79.0
+program,Enabling,"Microgrid, PMU and BESS",70.0,2.6,2.5
+program,Transmission,Transmission Line Rebuild,66.7,10.2,19.3
+program,Enabling,Compliance & Studies,28.3,13.5,19.4
+program,Substations,Substation Reliability,25.8,14.7,34.0
+program,Transmission,OT Telecom Systems & Network,22.9,4.2,9.0
+program,Enabling,Asset Data Integrity,21.8,0,0
+program,Transmission,Transmission Priority Pole Replacements,21.3,1.7,4.7
+program,Support Services,IT OT Asset Management,17.4,0.0,0.1
+program,Control Center & Buildings,Critical Energy Management System Upgrades,12.2,7.7,11.0
+program,Control Center & Buildings,Facilities Development & Implementation,11.0,-0.1,-0.1
+program,Control Center & Buildings,Control Center Construction & Refurbishment,5.7,1.4,1.8
+program,Priority Stabilization Plan,Priority Stabilization Plan,0,22.0,11.7
