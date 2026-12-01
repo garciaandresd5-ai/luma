@@ -36,11 +36,26 @@ R = [
 ]
 
 
+
+from how_rows import SANT  # noqa: E402
+AUD2 = "Second audit Dec. 1, 2026: "
+PATCH2 = {
+ "02": dict(claim="Bondholders hold a lien on what the grid produces; their 1974 contract restricts sale of the grid; the author's reading is that outside the bankruptcy a public entity taking the grid would take the debt too.", fix="712(c) is a coverage waiver, not the only route; the conclusion is now marked as the author's reading."),
+ "11": dict(claim="An amendment needs two thirds of each chamber and a referendum; as of November 2026 (Ballotpedia) the PNP alone held exactly two thirds, 19 of 28 senators and 36 of 53 representatives; three quarters needed to go on the general election ballot.", fix="Count dated and attributed to Ballotpedia, November 2026."),
+ "13": dict(claim="PR Supreme Court said removal comes with appointment (Santana 2005, p. 22) and in 2021 struck a law letting the court itself name the elections commission's president; in Guzmán v. Calderón (2005) it upheld a just cause removal limit for the public broadcasting corporation's board because members adopt regulations and serve a perpetual corporation with its own personality barred from partisan use, and said it prevents one administration from suddenly replacing the board; the 2005 court said it followed the federal reading; in June 2026 the U.S. Supreme Court (Slaughter) recognized the president's power to fire an FTC commissioner; Guzmán remains PR law.", urls=CEE + ";" + SANT, fix="The 2021 law did not take an appointment from the governor: it let the court name the CEE president. The removal and appointment principle now cites Santana, not Metro. Slaughter narrowed to the FTC."),
+ "18": dict(claim="Potential FEMA mitigation money expires September 2027 if not obligated; LUMA transition ends late November 2027; revolving fund ends June; bankruptcy open since 2017; board offered $3,000 million, bondholders near $12,000 million.", fix="Was 'puede empezar a vencer'; GAO says it expires."),
+}
+
 def rows():
-    return [{"id": f"SUB2-{n}", "doc": DOC, "line": "", "claim": c, "numbers": nums, "doc_urls": urls,
+    out = []
+    for (n, c, nums, urls, st, k, b, loc, ev, fx, calc, exp) in R:
+        pt = PATCH2.get(n, {})
+        c = pt.get("claim", c); nums = pt.get("numbers", nums); urls = pt.get("urls", urls)
+        if "fix" in pt: fx = (fx + " " if fx else "") + AUD2 + pt["fix"]
+        out.append({"id": f"SUB2-{n}", "doc": DOC, "line": "", "claim": c, "numbers": nums, "doc_urls": urls,
              "status": st, "source_kind": k, "best_source": b, "locator": loc, "evidence_note": ev,
-             "fix": fx, "checked_on": D, "calc": calc, "expected": exp}
-            for (n, c, nums, urls, st, k, b, loc, ev, fx, calc, exp) in R]
+             "fix": fx, "checked_on": D, "calc": calc, "expected": exp})
+    return out
 
 
 if __name__ == "__main__":

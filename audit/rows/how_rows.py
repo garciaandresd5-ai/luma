@@ -130,12 +130,44 @@ R = [
 ("68", "Weakest links one to five and what would change the verdict are our judgment.", "", "", V, OPN, DOC, "Analysis", "", "", "", ""),
 ]
 
+# Second audit pass, Dec. 1, 2026.
+from after_luma_rows import CHAP  # noqa: E402
+AUD2 = "Second audit Dec. 1, 2026: "
+PATCH2 = {
+ "11": dict(claim="PR Constitution Art. II, Sec. 7 bars laws impairing contracts; in UAW v. Fortuño (Jan. 27, 2011, fn. 3) the First Circuit noted 'The defendants do not contest the Contract Clause's applicability to Puerto Rico, even though it is not a state.'", fix="The quote's opening words were wrong ('not contest' paraphrased as quote); now matches fn. 3."),
+ "12": dict(claim="U.S. Trust Co. v. New Jersey, 431 U.S. 1 (1977): barred retroactive repeal of a bondholder covenant that 'totally eliminated an important security provision' (opinion); 'the Contract Clause does not require a State to adhere to a contract that surrenders an essential attribute of its sovereignty' (opinion); 'purely a financial obligation' and 'not necessarily a compromise of the States' reserved powers' are syllabus text, labeled as such.", fix="'The Contract Clause prohibits the retroactive repeal' is syllabus text; paraphrased. Syllabus quotes labeled."),
+ "16": dict(claim="Santana v. Calderón (2005 TSPR 86, June 17, 2005): removal is consustantial with appointment for officials of essentially executive function (p. 22).", numbers="2005;86;22", fix="p. 26 could not be re-read; cite narrowed to p. 22."),
+ "24": dict(claim="Art. II, Sec. 9 just compensation; Sec. 7 contracts; bondholders hold a lien on net revenues (First Circuit, June 12, 2024, via Chapman and Cutler summary); 1974 trust agreement Sec. 712(c) restricts sale and waives its coverage test for a public body only if it assumes the bond obligations.", numbers="9;7;12;2024;1974;712", urls=CHAP + ";" + TA, best=CHAP, fix="Old link (No. 23-1737 P-01A) is a Jan. 22, 2024 ruling on notice, not the lien holding; replaced with the Chapman summary of the June 12, 2024 ruling (2024 WL 2952154). 712(c) wording narrowed."),
+ "30": dict(claim="2172(a): only the board, after a 2124(j) certificate that the plan is consistent with the certified fiscal plan, may file a plan.", urls=PRM, best=PRM, fix="Link pointed to the 2174 page; now the full PROMESA chapter."),
+ "34": dict(claim="2149: board ends on market access and expenditures not exceeding revenues for at least four consecutive years (statute writes 4).", fix="Statute does not say 'balanced'; text now says 'spent no more than its revenues'."),
+ "35": dict(claim="2121(e)(5): three year terms, removal only for cause, holdover until successor; five members fired by White House email in August 2025 (NotiCel Aug. 5, 2025); El Nuevo Día reported Aug. 1, 2026 that the government asked the First Circuit, without opposition, to send the case over three firings back to San Juan.", numbers="48;2121;5;2025;1;2026", fix="Dated as reported; month of the firings added."),
+ "37": dict(claim="Franklin, June 13, 2016: 'Federal law, therefore, pre-empts the Recovery Act' (opinion).", numbers="13;2016", fix="The earlier quote naming Section 903(1) is from the syllabus; replaced with the opinion's sentence."),
+ "39": dict(claim="Act 120 of 2018 as the court read it: transactions that do not sell the AEE's assets need the Bureau's compliance certificate and both public interest votes; asset sales need legislative approval (2026 TSPR 118 pp. 35 and 66 to 68); assets 'the property of the People of Puerto Rico'.", numbers="120;2018;2026;118;35;66;68", fix="The two vote rule applies to transactions that do not sell assets (op. p. 35, n. 12); memo now says so."),
+ "40": dict(claim="Act 83 of 1941 Sec. 5(u): Bureau prior approval covers transactions with affiliates (our reading), not every conveyance.", numbers="83;1941;5", fix="The memo had said any conveyance needs Bureau approval and that the AEE may not impair its bonds; narrowed, and the bond covenant clause (not re-verified) cut."),
+ "41": dict(claim="Act 29 of 2009: extensions need legislation (2026 TSPR 118 p. 31); the government runs the procurement for LUMA's successor under that law (Metro Nov. 25, 2026).", fix="Metro does not name the P3 Authority as running the procurement; text now says the government."),
+ "47": dict(claim="LUMA estimates voiding its extension would cost about $1.3 billion, not adjudicated; our inference that expiry may cut against a termination fee.", fix="Was 'exit costs'; matched to the source."),
+ "50": dict(claim="FEMA guide Sec. 1.D transfer between public subrecipients; in 2025 FEMA refused to move projects from the Municipality of Ponce to the Ponce Port Authority because the transfer was incomplete at María.", fix="Was 'denied the Ponce Port Authority'; corrected."),
+ "51": dict(claim="HUD ER1 $500 million pays part of the FEMA local match; eligible entity is PREPA and/or its authorized agents.", fix="ER1 covers only a portion of the match; 'part of' added."),
+ "52": dict(claim="GAO: about $14 billion obligated since 2017; about $2.7 billion of $11.1 billion FEMA disbursed; potential mitigation money expires September 2027 if not obligated.", fix="Was 'can begin to expire'; GAO says it expires."),
+ "54": dict(claim="COR3 ch. 7 v6.0 p. 4: advances in 5% increments up to 25%, reconciled within 180 days, at most 12 months; in 2022 COR3 'disbursed some $147.5 million under the Working Capital Advance pilot program'.", fix="Was 'advanced to the AEE for grid materials'; quote matched to AAFAF."),
+ "55": dict(loc="Ballotpedia, as of November 2026", fix="Text now dates the count to November 2026 and attributes it to Ballotpedia."),
+ "61": dict(claim="Mujica May 21, 2026: resolution this year unlikely; First Circuit heard $3.7 billion appeal Sept. 15, 2026; Title III since July 2, 2017.", numbers="21;2026;3.7;15;2;2017", fix="Article is dated May 21, 2026, not Nov. 12."),
+ "63": dict(claim="Golden State Energy authorized by a 2020 law as standby successor under PUC 3430; 'cheap to hold in reserve' is our inference.", fix="Was 'created in 2020'; the law authorizes it."),
+ "67": dict(claim="What we could not verify: contract read through Article 3; Article 16 unread; Commonwealth order read through para. 40; current certified fiscal plan; $3.7 billion appeal.", numbers="3;16;40;3.7", fix="Guzmán has since been read in full; Commonwealth order read through para. 40."),
+}
+
 
 def rows():
-    return [{"id": f"HOW-{n}", "doc": DOC, "line": "", "claim": c, "numbers": nums, "doc_urls": urls,
+    out = []
+    for (n, c, nums, urls, st, k, b, loc, ev, fx, calc, exp) in R:
+        pt = PATCH2.get(n, {})
+        c = pt.get("claim", c); nums = pt.get("numbers", nums); urls = pt.get("urls", urls)
+        b = pt.get("best", b); loc = pt.get("loc", loc)
+        if "fix" in pt: fx = (fx + " " if fx else "") + AUD2 + pt["fix"]
+        out.append({"id": f"HOW-{n}", "doc": DOC, "line": "", "claim": c, "numbers": nums, "doc_urls": urls,
              "status": st, "source_kind": k, "best_source": b, "locator": loc, "evidence_note": ev,
-             "fix": fx, "checked_on": D, "calc": calc, "expected": exp}
-            for (n, c, nums, urls, st, k, b, loc, ev, fx, calc, exp) in R]
+             "fix": fx, "checked_on": D, "calc": calc, "expected": exp})
+    return out
 
 
 if __name__ == "__main__":

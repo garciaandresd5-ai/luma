@@ -25,11 +25,28 @@ R = [
 ("17", "Maine voters rejected a customer owned utility in 2023 after opposing committees raised $39.9 million against $1.2 million in favor.", "2023;39.9;1.2", BALL, V, S, BALL, "Ballotpedia", "Same as OPED-47", "", "", ""),
 ]
 
+
+AUD2 = "Second audit Dec. 1, 2026: "
+PATCH2 = {
+ "05": dict(claim="Bond contract (1974) restricts sale of the system; our reading is that outside a plan a public entity could take it only by assuming PREPA's obligations to bondholders (712(c) waives the coverage test for such a transferee); holders of a quarter of the bonds can have the trustee seek a receiver.", fix="712(c) is a coverage waiver, not the only route; the piece now marks the conclusion as the author's reading."),
+ "10": dict(claim="Base rate unchanged from 1989 until a rate review began in 2015, and the difference was paid with debt; Legislature rewrote the board by law in 2014, 2016 and 2019; five of seven board members resigned together in 2018.", fix="'Renunciaron en pleno' was wrong: five of seven resigned (Telemundo body). 'Se congeló de 1989 a 2015' matched to the order's wording."),
+ "11": dict(claim="LUMA estimates that voiding its extension would cost about $1,300 million; in December 2025 the Oversight Board knew of no company seeking to replace LUMA; PREPA in bankruptcy since 2017.", fix="Was 'reclama $1,300 millones por irse'; the figure is LUMA's estimate of the cost of voiding the extension."),
+ "12": dict(claim="Puerto Rico's public trust fund form was used for the Children's Trust in 1999, run by the governor; Golden State Energy's law moves its board toward six customer elected seats of nine; in 2025 the president left the TVA board without a quorum.", urls=A173 + ";" + SB350 + ";" + WFAE, fix="Staggered terms, removal only for cause and terms longer than the governor's were not found in SB 350; the piece no longer attributes them to Golden State Energy. WBIR blocked; replaced with WFAE."),
+ "13": dict(claim="Long Island raised its operator's pay at risk from $10 million to $40 million a year after Isaias in 2020; California authorized a standby public successor (Golden State Energy) by law in 2020 in case PG&E failed; that Long Island lacked a ready one is the author's reading; it extended its operator five more years.", fix="'Creó' changed to 'autorizó por ley'; Long Island point labeled as the author's reading."),
+ "14": dict(claim="FEMA's María guide lets projects pass from one eligible public entity to another, not to a private nonprofit; FEMA judges responsibility by ownership at the time of the storm; in 2025 FEMA refused to move the Municipality of Ponce's damaged projects to the Ponce Port Authority because the transfer was incomplete when María hit.", fix="Was 'le negó fondos a la Autoridad de los Puertos' and 'solo dejan pasar a otro ente público'; corrected."),
+ "17": dict(claim="Maine voters rejected a customer owned utility by more than two to one in 2023 after opposing committees raised nearly $40 million against about $1.2 million in favor.", numbers="2023;40;1.2", st="verified_caveat", fix="Final totals could not be re-read (Ballotpedia blocked); softened."),
+}
+
 def rows():
-    return [{"id": f"SUB-{n}", "doc": DOC, "line": "", "claim": c, "numbers": nums, "doc_urls": urls,
+    out = []
+    for (n, c, nums, urls, st, k, b, loc, ev, fx, calc, exp) in R:
+        pt = PATCH2.get(n, {})
+        c = pt.get("claim", c); nums = pt.get("numbers", nums); urls = pt.get("urls", urls); st = pt.get("st", st)
+        if "fix" in pt: fx = (fx + " " if fx else "") + AUD2 + pt["fix"]
+        out.append({"id": f"SUB-{n}", "doc": DOC, "line": "", "claim": c, "numbers": nums, "doc_urls": urls,
              "status": st, "source_kind": k, "best_source": b, "locator": loc, "evidence_note": ev,
-             "fix": fx, "checked_on": D, "calc": calc, "expected": exp}
-            for (n, c, nums, urls, st, k, b, loc, ev, fx, calc, exp) in R]
+             "fix": fx, "checked_on": D, "calc": calc, "expected": exp})
+    return out
 
 if __name__ == "__main__":
     led = ROOT / "audit" / "claims.csv"
