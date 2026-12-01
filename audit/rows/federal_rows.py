@@ -55,6 +55,9 @@ R = [
 def rows():
     out = []
     for (n, claim, nums, urls, status, kind, best, loc, ev, fix, calc, exp) in R:
+        if n == "10":
+            claim = "PREPA manages 25 federally funded projects with cost estimates totaling about $3.87 billion; at Aug. 31, 2026 four show FEMA 'Approved', a fifth (Guajataca Dam) 'Phase I Approved', 19 awaited approval and one was denied."
+            fix = (fix + " " if fix else "") + "Third audit Dec. 1, 2026: 'approved five' overstated; row 15 reads 'Phase I Approved'. Text now says four plus the first phase of a fifth."
         out.append({"id": f"FED-{n}", "doc": DOC, "line": "", "claim": claim, "numbers": nums,
                     "doc_urls": urls, "status": status, "source_kind": kind, "best_source": best,
                     "locator": loc, "evidence_note": ev, "fix": fix, "checked_on": D, "calc": calc, "expected": exp})

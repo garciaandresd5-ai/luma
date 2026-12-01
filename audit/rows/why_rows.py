@@ -59,6 +59,9 @@ R = [
 def rows():
     out = []
     for (n, claim, nums, urls, status, kind, best, loc, ev, fix, calc, exp) in R:
+        if n == "03":
+            claim = "COR3 is the recipient and passes FEMA money to PREPA; PREPA remains applicant for FEMA reimbursement (contract Sec. 1.2(i)); GAO describes COR3's payments as reimbursements made after PREPA spends the money (paraphrase)."
+            fix = (fix + " " if fix else "") + "Third audit Dec. 1, 2026: GAO quotation removed because it could not be confirmed verbatim; paraphrase kept. See AL-122."
         out.append({"id": f"WHY-{n}", "doc": DOC, "line": "", "claim": claim, "numbers": nums,
                     "doc_urls": urls, "status": status, "source_kind": kind, "best_source": best,
                     "locator": loc, "evidence_note": ev, "fix": fix, "checked_on": D, "calc": calc, "expected": exp})

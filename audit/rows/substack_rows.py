@@ -37,12 +37,20 @@ PATCH2 = {
  "17": dict(claim="Maine voters rejected a customer owned utility by more than two to one in 2023 after opposing committees raised nearly $40 million against about $1.2 million in favor.", numbers="2023;40;1.2", st="verified_caveat", fix="Final totals could not be re-read (Ballotpedia blocked); softened."),
 }
 
+AUD3 = "Third audit Dec. 1, 2026: "
+PATCH3 = {
+ "04": dict(fix="'Puede vencer en septiembre de 2027' changed to 'vence en septiembre de 2027 si no se obliga antes', matching GAO and the report."),
+}
+
 def rows():
     out = []
     for (n, c, nums, urls, st, k, b, loc, ev, fx, calc, exp) in R:
         pt = PATCH2.get(n, {})
         c = pt.get("claim", c); nums = pt.get("numbers", nums); urls = pt.get("urls", urls); st = pt.get("st", st)
         if "fix" in pt: fx = (fx + " " if fx else "") + AUD2 + pt["fix"]
+        p3 = PATCH3.get(n, {})
+        c = p3.get("claim", c); nums = p3.get("numbers", nums); urls = p3.get("urls", urls)
+        if "fix" in p3: fx = (fx + " " if fx else "") + AUD3 + p3["fix"]
         out.append({"id": f"SUB-{n}", "doc": DOC, "line": "", "claim": c, "numbers": nums, "doc_urls": urls,
              "status": st, "source_kind": k, "best_source": b, "locator": loc, "evidence_note": ev,
              "fix": fx, "checked_on": D, "calc": calc, "expected": exp})

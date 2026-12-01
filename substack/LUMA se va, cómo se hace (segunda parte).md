@@ -38,7 +38,7 @@ Pero hay tres candados que una mayoría simple no abre.
 
 **El segundo son las promesas a los bonistas nuevos.** Nuestra Constitución prohíbe las leyes que menoscaben los contratos. Si los bonos que emita el fideicomiso prometen que la red no se vende, esa promesa protege a quien prestó el dinero, y los tribunales la toman en serio. Mi lectura es que una prohibición de venta así aguanta. Que la composición de la junta aguante igual es menos seguro.
 
-**El tercero es la Constitución.** Una enmienda que declare la red propiedad del pueblo en fideicomiso, que no se puede vender, necesita las dos terceras partes de cada cámara y luego el voto del pueblo. En noviembre de 2026, según Ballotpedia, el PNP tenía, solo, exactamente esas dos terceras partes, 19 de 28 senadores y 36 de 53 representantes ([Ballotpedia](https://ballotpedia.org/Puerto_Rico_State_Legislature)), ni un voto más. Para que la enmienda vaya en la papeleta de la elección general hacen falta tres cuartas partes, y eso exige votos de otros partidos.
+**El tercero es la Constitución.** Una enmienda que declare la red propiedad del pueblo en fideicomiso, que no se puede vender, necesita las dos terceras partes de cada cámara y luego el voto del pueblo. El PNP tiene, solo, exactamente los escaños que hacen falta para llegar a las dos terceras partes, 19 de 28 senadores y 36 de 53 representantes, según la composición que juramentó en enero de 2025 ([Claridad](https://claridadpuertorico.com/juramenta-la-asamblea-legislativa/); [Ballotpedia](https://ballotpedia.org/Puerto_Rico_State_Legislature)), ni un voto más. Basta una ausencia o un voto en contra para que no le alcance. Para que la enmienda vaya en la papeleta de la elección general hacen falta tres cuartas partes, y eso exige votos de otros partidos.
 
 Ninguno de los tres candados amarra al Congreso. El Congreso creó la Junta y puede cambiar la ley que la creó cuando quiera. Eso no tiene arreglo desde San Juan, y conviene decirlo.
 
@@ -64,7 +64,7 @@ No todo es cuesta arriba. Hay cosas que se pueden hacer ya, sin esperar el fidei
 
 ## El reloj
 
-El calendario no perdona. El dinero de mitigación de FEMA vence en septiembre de 2027 si no se obliga antes. La transición de LUMA termina a finales de noviembre de 2027. El fondo rotatorio vence en junio. Y la quiebra de la AEE lleva abierta desde 2017 sin un plan confirmado, con la Junta ofreciendo $3,000 millones y los bonistas reclamando cerca de $12,000 millones.
+El calendario no perdona. El dinero de mitigación de FEMA vence en septiembre de 2027 si no se obliga antes. La transición de LUMA termina a finales de noviembre de 2027. El fondo rotatorio vence el 30 de junio de 2027. Y la quiebra de la AEE lleva abierta desde 2017 sin un plan confirmado, con la Junta ofreciendo $3,000 millones y los bonistas reclamando cerca de $12,000 millones.
 
 Les digo lo que creo: un plan confirmado antes de septiembre de 2027 es posible, pero no probable. Por eso el orden importa tanto. Todo lo que va antes del plan, la carta a FEMA, el operador de reserva, el fondo encendido, la salida de LUMA atada a la entrega de los datos, vale la pena aunque el plan se atrase. Si el plan llega tarde, el fideicomiso espera. El dinero no puede esperar.
 
