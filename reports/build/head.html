@@ -16,6 +16,15 @@ th,td{border-bottom:1px solid var(--rule);padding:.4rem .5rem;text-align:left;ve
 th{background:var(--th);font-weight:600}
 tbody tr:nth-child(even){background:var(--zebra)}
 p strong:first-child{color:var(--accent)}
-@media print{body{max-width:none;font-size:11pt;padding:0}h2{break-after:avoid;page-break-after:avoid}table{font-size:8.5pt}tr{break-inside:avoid}a{color:inherit;text-decoration:none}}
+.part{margin:3.2rem 0 0;font:600 .85rem/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.part+h2{margin-top:.4rem}
+#toc ol{list-style:none;padding:0;margin:1rem 0}
+#toc li{margin:.15rem 0}
+#toc li.toc-part{margin:1.1rem 0 .3rem;font:600 .8rem/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+#toc a{display:flex;gap:.4rem;color:var(--fg);text-decoration:none}
+#toc .lead{flex:1;border-bottom:1px dotted var(--rule);margin-bottom:.35em}
+#toc .pg{min-width:1.6em;text-align:right;color:var(--muted)}
+@media screen{#toc .lead,#toc .pg{display:none}}
+@media print{.part{break-before:page}#toc a{color:var(--fg)}h2#executive-summary{break-before:page}h2#contents{break-before:page;border-top:0}#toc li{margin:.05rem 0}#toc li.toc-part{margin:.8rem 0 .2rem}body{max-width:none;font-size:11pt;padding:0}h2{break-after:avoid;page-break-after:avoid}table{font-size:8.5pt}tr{break-inside:avoid}a{color:inherit;text-decoration:none}}
 
 </style>
