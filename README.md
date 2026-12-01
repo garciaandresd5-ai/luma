@@ -12,6 +12,10 @@ Investigación y borradores sobre la salida de LUMA Energy de la red eléctrica 
 - `reports/LUMA se va ahora qué.md`, en inglés.
 - Nota: estos informes son anteriores a la verificación. Las correcciones están en `research_notes/Fideicomiso eléctrico y verificación/fact_check.md` y ya se aplicaron en el esquema v2. La cita de la disidente sí se corrigió en los tres informes.
 
+**Auditoría de afirmaciones:** `audit/claims.csv` tiene una fila por cada afirmación publicada, con su fuente, su estado y lo que hay que corregir. `python3 audit/check.py` falla si un número o un enlace de un texto auditado no tiene fila, y GitHub lo corre en cada push. `--strict` es la vara para publicar. Instrucciones en `audit/README.md`.
+
+**Comparación con el CNE:** `reports/Comparison with CNE.md`.
+
 **Otros archivos:**
 - `reports/Esquema LUMA se va ahora qué hacemos.md` es el primer esquema, sin verificar.
 - `reports/ledger.py` es el registro de cifras en dólares con fuentes. Úsalo con `python3 reports/ledger.py --metrics`.
