@@ -29,7 +29,7 @@ The report meets 12 of the 14 elements in full and two with caveats, and adds th
 
 After the federal money tracker, andres approved a rewrite that puts the federal record first. The executive summary now opens with LUMA's spending (48% of its federal budget in fiscal 2026, down from 57%) and the $1.1 billion for Guajataca that FEMA has approved but not obligated. A new section 6 sets the order of the transition: FEMA's written approval, a standby public operator, protecting the money already in motion, paying LUMA's exit for the handover, and only then the owner. Section 3 now says plainly that the cost model's middle case assumes no federal money is lost, and that on this record that looks optimistic. Table 9 grew from nine actions to 12. Rows AL-94 to AL-97 cover the new text.
 
-A shorter Spanish version for Substack, "LUMA se va: lo que dicen los números," has its own rows, SUB-01 to SUB-14, and passes the same strict check. A new script, `audit/style_check.py`, flags dashes, hyphens and single digits in prose for both documents.
+A short Spanish version of the op ed for Substack, "LUMA se va, ¿ahora qué hacemos?", keeps the op ed's argument and uses the federal record as support. It has its own rows, SUB-01 to SUB-18, and passes the same strict check. A new script, `audit/style_check.py`, flags dashes, hyphens and single digits in prose for both documents.
 
 ## What the audit caught and fixed
 
