@@ -38,7 +38,7 @@ Investigación y borradores sobre la salida de LUMA Energy de la red eléctrica 
 - `pr100_lipa_queremossol.md` cubre el informe final de PR100 con cifras en dólares, los informes de la comisión de LIPA (sin abrir; se usaron fuentes secundarias) y Queremos Sol (el sitio vivo es queremossolpr.org).
 
 **Quiebra de la AEE** (`research_notes/Quiebra de la AEE y el fideicomiso/`):
-- `title_iii_and_the_trust.md` explica cómo el Título III limita el fideicomiso y propone crearlo dentro del plan de ajuste, al 1 de diciembre de 2026.
+- `title_iii_and_the_trust.md` explica cómo el Título III limita el fideicomiso, lee PROMESA, la Ley 83, el Trust Agreement de 1974 y dos opiniones del Primer Circuito, calcula cuánto le sumaría a la factura cada acuerdo con los bonistas y propone crear el fideicomiso dentro del plan de ajuste. Al 1 de diciembre de 2026. Sus 40 afirmaciones están en `audit/claims.csv` como TIII-01 a TIII-40.
 
 ## Decisiones tomadas
 
