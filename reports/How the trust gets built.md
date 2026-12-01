@@ -2,7 +2,7 @@
 
 *A research memo on whether Puerto Rico can actually move its grid into a public trust, step by step, with what is settled law, what is an open question and what is our own inference.*
 
-Dec. 1, 2026. This memo is the legal and practical companion to part two of "LUMA se va, ¿ahora qué hacemos?". Part one and the full report, *After LUMA*, argued for a public trust as the grid's owner and set six steps in order. This memo asks whether each step can be done, under which law, by whom, with how many votes and by when, and where the plan is most likely to break. Every number and link has a row in `audit/claims.csv` under the prefix HOW. Primary sources opened for this memo are logged in `research_notes/Cómo se construye el fideicomiso/sources_log.md`. None of this is legal advice.
+Dec. 1, 2026. This memo is the legal and practical companion to part two of "LUMA se va, ¿ahora qué hacemos?". Part one and the full report, *After LUMA*, argued for a public trust as the grid's owner and set six steps in order. This memo asks whether each step can be done, under which law, by whom, with how many votes and by when, and where the plan is most likely to break. Every number and link has a row in `audit/claims.csv` under the prefix HOW. Primary sources opened for this memo are logged in `research/how-trust/sources_log.md`. None of this is legal advice.
 
 We label every conclusion one of three ways. **Settled** means a statute, a constitutional text or a binding court decision says it. **Open** means the law has not answered it and a court could go either way. **Inference** means it is our reading of the sources, which a lawyer should test.
 

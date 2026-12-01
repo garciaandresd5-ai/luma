@@ -5,7 +5,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from how_rows import (TA, FRK, END, CW, BALLOT, CEE, RF, BET, BB, CPR, SC, COF, NCC, OMA, FOMB, MET12, GAO, S2174, U1123, CONST)  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
-DOC = "oped/LUMA se va, cómo se hace (segunda parte).md"
+DOC = "substack/LUMA se va, cómo se hace (segunda parte).md"
 MEMO = "reports/How the trust gets built.md"
 D = "2026-12-01"
 V, VC = "verified", "verified_caveat"

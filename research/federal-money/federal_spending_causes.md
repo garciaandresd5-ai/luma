@@ -36,4 +36,4 @@ https://files.gao.gov/reports/GAO-26-107772/index.html, read verbatim through Ap
 - Energy Bureau order of July 13, 2026: ordered PREPA to transfer $39.154 million to LUMA for May and June 2026. https://energia.pr.gov/wp-content/uploads/sites/7/2026/07/20260713-MI20210004-Resolution-and-Order.pdf
 
 ## LUMA's pay
-- See `research_notes/LUMA se va ahora qué/performance_and_federal_funds.md` section 2 and the contract notes appended below when read.
+- See `research/first-round/performance_and_federal_funds.md` section 2 and the contract notes appended below when read.

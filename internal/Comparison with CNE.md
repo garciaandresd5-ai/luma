@@ -8,7 +8,7 @@ Checked Nov. 30, 2026. This compares our op ed and sourced outline with three re
 | [Connecting the Dots of the Puerto Rico Electric Power System](https://grupocne.org/wp-content/uploads/2024/10/2024.10-Connecting-the-Dots-of-the-Puerto-Rico-Electric-Power-System-3.pdf) | October 2024 | Policy brief, at least 19 pages | First 16 pages word for word; the rest only as a summary |
 | [PREPA Title III: Threading the Needle](https://grupocne.org/wp-content/uploads/2026/03/2026.03-PREPA-Title-III-Threading-the-Needle.pdf) | March 2026 | Policy brief, seven pages | In full |
 
-A fair comparison has to account for genre. Our op ed runs about 1,200 words for a general reader. CNE's pieces are policy papers for people who already follow the case. So I compare CNE mostly against our outline (`reports/Esquema LUMA se va ahora qué hacemos v2.md`) and research notes, and use the op ed only where the difference is about what reaches the reader.
+A fair comparison has to account for genre. Our op ed runs about 1,200 words for a general reader. CNE's pieces are policy papers for people who already follow the case. So I compare CNE mostly against our outline (`archive/Esquema LUMA se va ahora qué hacemos v2.md`) and research notes, and use the op ed only where the difference is about what reaches the reader.
 
 ## The short answer
 

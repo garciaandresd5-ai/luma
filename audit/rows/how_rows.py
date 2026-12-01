@@ -7,7 +7,7 @@ from after_luma_rows import SC, TA, CA18, CA24, OMA, END, A120, ACT83, A173, PUC
 ROOT = Path(__file__).resolve().parents[2]
 DOC = "reports/How the trust gets built.md"
 D = "2026-12-01"
-LOG = "research_notes/Cómo se construye el fideicomiso/sources_log.md"
+LOG = "research/how-trust/sources_log.md"
 V, VC, OP = "verified", "verified_caveat", "verified"
 P, S, O, OPN = "primary", "secondary", "own_calc", "opinion"
 
@@ -65,7 +65,7 @@ R = [
 ("05", "Entrenchment: COFINA (2019) and Commonwealth (2022) orders declared Commonwealth covenants valid, binding, legal and enforceable; 2022 order said the government shall not repeal the plan's debt authorization.", "2019;2022", "", V, P, COF + ";" + CW, "COFINA paras. 1(B)(xi); Commonwealth para. 13", LOG, "", "", ""),
 ("06", "Revolving fund of about $750 million exists, authorized but unavailable, authority ends June 30, 2027; LUMA's transition plan lets the government take over the company that employs LUMA's workforce.", "750;30;2027", "", VC, P, RF, "Board letter July 17, 2026; BET Plan 7.11.3", LOG, "Board letter read from a mirror on aldia.microjuris.com, not the board's site; status after July 17, 2026 unknown.", "", ""),
 ("07", "Table 1 rows: FEMA guide Sec. 1.D and LUMA contract keep AEE as applicant; standby operator amends Act 17 of 2019 and Act 29 of 2009; Joint Resolution 85 of 2020 fund; COR3 advances up to 25%; 2026 TSPR 118 and contract Article 16; LUMA's $1.3 billion claim; Acts 83, 120 and 17; PROMESA 204(a), 301, 312, 314; Code 1123(a)(5); Constitution Art. VII; November 2028 earliest ballot. Ratings are our judgment.", "1;17;2019;29;2009;85;2020;25;2026;118;16;1.3;83;120;204;301;312;314;1123;5;2028;30;2027", "", V, OPN, DOC, "Table 1", "Facts as in rows HOW-02 to HOW-06 and below; ratings are opinion", "", "", ""),
-("08", "Public interest vote rule removed by statute in 2017 and restored in 2018 (Act 95 of 2017, Act 120 of 2018), per 2026 TSPR 118 pp. 29 to 30 and 35 to 36; statutory trusts amended despite 'irrevocable y a perpetuidad'.", "2017;2018;2026;118;29;30;35;36", SC, V, P, SC, "Op. pp. 29 to 30, 35 to 36", "research_notes/Fideicomiso eléctrico y verificación/supreme_court_opinion.md; TRUST rows", "", "", ""),
+("08", "Public interest vote rule removed by statute in 2017 and restored in 2018 (Act 95 of 2017, Act 120 of 2018), per 2026 TSPR 118 pp. 29 to 30 and 35 to 36; statutory trusts amended despite 'irrevocable y a perpetuidad'.", "2017;2018;2026;118;29;30;35;36", SC, V, P, SC, "Op. pp. 29 to 30, 35 to 36", "research/verification/supreme_court_opinion.md; TRUST rows", "", "", ""),
 ("09", "COFINA order Feb. 4, 2019: confirmation is a section 4 determination prevailing over territory law; Commonwealth non impairment covenant valid, binding, legal and enforceable; jurisdiction kept until bonds paid (paras. 1(A), 1(B)(ii), 1(B)(xi)).", "4;2019;1", COF, V, P, COF, "ECF 5048, paras. 1(A), 1(B)(ii), 1(B)(xi), pp. 4 to 7", LOG, "", "", ""),
 ("10", "Commonwealth order Jan. 18, 2022: post petition inconsistent laws unenforceable; no entity shall enact a law impeding the plan; government shall not repeal the debt authorization (paras. 3(B), 13, 25(c)).", "18;2022;3;13;25", CW, V, P, CW, "ECF 19813, paras. 3(B), 13, 25(c)", LOG, "", "", ""),
 ("11", "PR Constitution Art. II, Sec. 7 bars laws impairing contracts; First Circuit in UAW v. Fortuño (Jan. 27, 2011) noted the government did not contest the Contract Clause's applicability to Puerto Rico.", "7;27;2011", CONST + ";" + UAW, V, P, UAW, "Const. Art. II Sec. 7; 633 F.3d 37", LOG, "", "", ""),

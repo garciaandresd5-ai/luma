@@ -2,7 +2,7 @@
 
 Status as of Dec. 1, 2026. This note answers one question: when we say the grid should pass from the AEE to a public trust, what exactly is that thing? It sets out the legal forms the phrase can mean, how each piece of a trust works in real cases, and what the enabling law for the grid trust would have to say. Every factual claim has a row in `audit/claims.csv` under the prefix TRUST. Recommendations are our judgment and are labeled as opinion in the ledger.
 
-It builds on settled work and does not redo it. The governance note chose a nonprofit public owner named in the plan of adjustment, a contracted operator with a standby public operator, a board mixing customer elected, professional and worker seats with removal only for cause, and a place for cooperatives and microgrids (`research_notes/Modelos de gobernanza/governance_frameworks.md`). The bankruptcy note explains why the transfer has to run through the plan (`research_notes/Quiebra de la AEE y el fideicomiso/title_iii_and_the_trust.md`). This note fills in the inside of the box.
+It builds on settled work and does not redo it. The governance note chose a nonprofit public owner named in the plan of adjustment, a contracted operator with a standby public operator, a board mixing customer elected, professional and worker seats with removal only for cause, and a place for cooperatives and microgrids (`research/governance/governance_frameworks.md`). The bankruptcy note explains why the transfer has to run through the plan (`research/aee-bankruptcy/title_iii_and_the_trust.md`). This note fills in the inside of the box.
 
 ## The short answer
 

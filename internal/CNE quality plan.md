@@ -4,7 +4,7 @@ Dec. 1, 2026. Working plan for turning the op ed "LUMA se va, ¿ahora qué hacem
 
 ## The reports we studied
 
-We read seven papers by the Center for a New Economy, all by Sergio M. Marxuach, its policy director. Three were read for the earlier comparison (`reports/Comparison with CNE.md`); four were added for this plan.
+We read seven papers by the Center for a New Economy, all by Sergio M. Marxuach, its policy director. Three were read for the earlier comparison (`internal/Comparison with CNE.md`); four were added for this plan.
 
 | Report | Date | Type | What it does best |
 |---|---|---|---|
@@ -101,4 +101,4 @@ After each section: run `audit/check.py`, fix coverage, then reread the section 
 
 ## Scorecard
 
-Filled in after the audit. See `reports/Audit summary.md`.
+Filled in after the audit. See `internal/Audit summary.md`.

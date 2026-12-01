@@ -2,7 +2,7 @@
 
 Status as of Dec. 1, 2026. This is research, not the op ed. It compares every serious way to own and govern the transmission and distribution grid after the Supreme Court's ruling in 2026 TSPR 118, and judges each against the constraints Puerto Rico actually faces. Every factual claim has a row in `audit/claims.csv` under the prefix GOV. Ratings and recommendations are our judgment and are labeled as opinion in the ledger.
 
-It builds on earlier notes and does not repeat them: `research_notes/LUMA se va ahora qué/governance_models.md` (Long Island, Jamaica, Kauai, Guam, performance regulation), `research_notes/Fideicomiso eléctrico y verificación/independent_public_models.md` (TVA, Welsh Water, SMUD, Nebraska, Transpower, Hydro Québec), `research_notes/Quiebra de la AEE y el fideicomiso/title_iii_and_the_trust.md` (bankruptcy) and `reports/Public trust cost model.md` (cost).
+It builds on earlier notes and does not repeat them: `research/first-round/governance_models.md` (Long Island, Jamaica, Kauai, Guam, performance regulation), `research/verification/independent_public_models.md` (TVA, Welsh Water, SMUD, Nebraska, Transpower, Hydro Québec), `research/aee-bankruptcy/title_iii_and_the_trust.md` (bankruptcy) and `reports/Public trust cost model.md` (cost).
 
 ## The verdict first
 

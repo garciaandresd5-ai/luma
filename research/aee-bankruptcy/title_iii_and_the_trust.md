@@ -1,6 +1,6 @@
 # How the AEE bankruptcy shapes the public trust proposal
 
-Status as of Dec. 1, 2026. This note tests the op ed's Fideicomiso Eléctrico de Puerto Rico against the AEE's Title III case. It reads the controlling documents directly where we could open them: PROMESA, the AEE's enabling act, the 1974 Trust Agreement, and two First Circuit opinions. It prices the settlement options on a household bill, and it says where we part ways with the Center for a New Economy's March 2026 brief on the case. Every number and link in this note has a row in `audit/claims.csv`. Our own arithmetic is labeled as ours and can be rerun from the ledger. The debt chronology behind this note is in `research_notes/LUMA se va ahora qué/debt_and_rates.md`.
+Status as of Dec. 1, 2026. This note tests the op ed's Fideicomiso Eléctrico de Puerto Rico against the AEE's Title III case. It reads the controlling documents directly where we could open them: PROMESA, the AEE's enabling act, the 1974 Trust Agreement, and two First Circuit opinions. It prices the settlement options on a household bill, and it says where we part ways with the Center for a New Economy's March 2026 brief on the case. Every number and link in this note has a row in `audit/claims.csv`. Our own arithmetic is labeled as ours and can be rerun from the ledger. The debt chronology behind this note is in `research/first-round/debt_and_rates.md`.
 
 ## Summary
 

@@ -116,7 +116,7 @@ Read: https://energia.pr.gov/wp-content/uploads/sites/7/2021/06/Back-End-Transit
 - p. 12, 7.7.2 to 7.7.4: deliver programs, file lists, access codes, System Information and Customer Databases.
 - pp. 14 to 15, 7.11.3: at the Administrator's election, ManagementCo transfers "all the ownership interests in ServCo" and its books to Owner or its designee.
 - p. 16, 7.13.6: Handover Checklist.
-Also from our earlier read of 2026 TSPR 118 (research_notes/Fideicomiso eléctrico y verificación/supreme_court_opinion.md): Art. 16 governs; Sec. 16.3 possible retention of LUMA employees; transition within 12 months; trial court (SJ2025CV11093) supervises.
+Also from our earlier read of 2026 TSPR 118 (research/verification/supreme_court_opinion.md): Art. 16 governs; Sec. 16.3 possible retention of LUMA employees; transition within 12 months; trial court (SJ2025CV11093) supervises.
 
 ## PROMESA 312 and 314 (48 U.S.C. 2172, 2174)
 Read: https://statecodesfiles.justia.com/us/2021/title-48/chapter-20/subchapter-iii/sec-2174/sec-2174.pdf

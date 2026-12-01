@@ -1,6 +1,6 @@
 # Why the money sits
 
-*Why LUMA and PREPA leave approved federal grid money unspent. Dec. 1, 2026. Companion to `reports/Federal money tracker.md`. Every figure has a row in `audit/claims.csv` (rows WHY-01 to WHY-30); evidence notes are in `research_notes/federal_spending_causes.md`.*
+*Why LUMA and PREPA leave approved federal grid money unspent. Dec. 1, 2026. Companion to `reports/Federal money tracker.md`. Every figure has a row in `audit/claims.csv` (rows WHY-01 to WHY-30); evidence notes are in `research/federal-money/federal_spending_causes.md`.*
 
 ## The short answer
 

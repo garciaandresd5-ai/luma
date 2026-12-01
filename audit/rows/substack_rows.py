@@ -5,8 +5,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from after_luma_rows import *  # noqa: F401,F403  URL constants and status names
 NEJM = "https://www.nejm.org/doi/full/10.1056/NEJMsa1803972"
 ROOT = Path(__file__).resolve().parents[2]
-DOC = "oped/LUMA se va ahora qué hacemos (versión corta).md"
-OLD = "oped/LUMA se va lo que dicen los números (Substack).md"
+DOC = "substack/LUMA se va ahora qué hacemos (versión corta).md"
+OLD = "substack/LUMA se va lo que dicen los números (Substack).md"
 D = "2026-12-01"
 R = [
 ("01", "Speech framing (LUMA leaves, what now; three doors already walked; a fourth door): the problem is who decides, not the contractor's name; three groups each did what suited them; the answer is a public trust with a protected board, a short private contract and a standby public operator; order matters; a closing paragraph anticipates the question of how and promises the answers in part two. Framing, analogies and the 'what to do' list are the author's opinion. The numbers 1 to 6 are the list markers of the ordered steps.", "1;2;4;5;6", "", V, OP, DOC, "Structure", "Same as OPED-55, AL-94, AL-96", "", "", ""),

@@ -1,6 +1,6 @@
 # Audit summary: the After LUMA report against CNE's best
 
-Dec. 1, 2026. Scores `reports/After LUMA report.md` against the 14 elements in `reports/CNE quality plan.md`, drawn from seven CNE papers. This is a working file, not a published document, and is not covered by the claims ledger.
+Dec. 1, 2026. Scores `reports/After LUMA report.md` against the 14 elements in `internal/CNE quality plan.md`, drawn from seven CNE papers. This is a working file, not a published document, and is not covered by the claims ledger.
 
 ## The short answer
 
@@ -54,7 +54,7 @@ Rereading the draft against the sources, and the two documents andres supplied f
 
 ## Data used for the first time in this report
 
-All pulled on Dec. 1, 2026 and logged in `research_notes/Informe CNE/data_pulls.md`:
+All pulled on Dec. 1, 2026 and logged in `research/cne-report/data_pulls.md`:
 
 EIA's 2025 reliability tables for the U.S. and states; EIA's Aug. 10, 2026 report on Puerto Rico's 2025 outages; the Energy Bureau's April 2 and Sept. 8, 2026 orders on how LUMA measures reliability; LUMA's July 20, 2026 filing; LUMA's fiscal 2025 annual report on federal spending; the Census Bureau's median household income; ACEEE's energy burden thresholds; the AP report of the October 2026 rate; Guam Power Authority's governance, customers and credit ratings; and the definitions and term of LUMA's contract.
 

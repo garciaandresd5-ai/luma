@@ -13,7 +13,7 @@ python3 reports/build/toc.py "reports/After LUMA report.html" "reports/After LUM
 node reports/build/pdf.js "reports/After LUMA report.html" "reports/After LUMA report.pdf"
 
 # Substack version, Spanish, shorter.
-SUB="oped/LUMA se va ahora qué hacemos (versión corta)"
+SUB="substack/LUMA se va ahora qué hacemos (versión corta)"
 pandoc "$SUB.md" -f markdown -t html5 -s -V lang=es \
   --metadata title="LUMA se va, ¿ahora qué hacemos?" --metadata pagetitle="LUMA se va" \
   -H reports/build/head.html -o "$SUB.html"
@@ -29,7 +29,7 @@ python3 reports/build/inline.py "$MEMO.html"
 node reports/build/pdf.js "$MEMO.html" "$MEMO.pdf" "How the trust gets built. Dec. 1, 2026"
 
 # Part two Substack, Spanish.
-SUB2="oped/LUMA se va, cómo se hace (segunda parte)"
+SUB2="substack/LUMA se va, cómo se hace (segunda parte)"
 pandoc "$SUB2.md" -f markdown -t html5 -s -V lang=es \
   --metadata title="LUMA se va. ¿Cómo se hace lo que hay que hacer?" --metadata pagetitle="LUMA se va, segunda parte" \
   -H reports/build/head.html -o "$SUB2.html"
