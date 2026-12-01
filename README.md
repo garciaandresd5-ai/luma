@@ -16,6 +16,10 @@ Investigación y borradores sobre la salida de LUMA Energy de la red eléctrica 
 
 **Modelo de costos del fideicomiso:** `reports/Public trust cost model.md`, generado por `model/trust_cost_model.py`. Cada insumo tiene su fila en el registro de auditoría.
 
+**Artículo de opinión:** `oped/LUMA se va ahora qué hacemos (Substack).md` y su versión HTML se reescribieron el 1 de diciembre de 2026 alrededor del fideicomiso: nace en el plan de ajuste de la AEE, contrata un operador con un contrato más estrecho y más corto que el de LUMA, tiene un operador público de reserva, una junta con asientos elegidos por los clientes y uno para los trabajadores, y deja las microrredes a cooperativas y municipios. Lo vende por gobernanza y por el dinero federal, no por la factura. La pregunta de FEMA queda abierta en el texto. Sus afirmaciones son OPED-01 a OPED-48, y `--strict` pasa.
+
+**Corrección pendiente en los informes viejos:** la afirmación de que la jueza Swain advirtió que los términos de la Junta vencen en septiembre de 2027 no aparece en las fuentes que pudimos abrir (fila TIII-36). Se quitó de la nota de quiebra, pero sigue en `reports/LUMA se va ahora qué.md`, en sus dos versiones en español y en el esquema v2.
+
 **Comparación con el CNE:** `reports/Comparison with CNE.md`.
 
 **Otros archivos:**
