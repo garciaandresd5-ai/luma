@@ -168,3 +168,13 @@ Read: https://promesa.prd.uscourts.gov/sites/default/files/19813-main.pdf (verba
 - para. 25(c), pp. 22 to 23: under PROMESA 108(a)(2), no entity "shall enact, adopt, or implement any law" that "impedes, financially or otherwise, consummation and implementation" of the plan.
 - para. 26, p. 23: under 305, "the Governor and Legislature are directed to take all acts necessary to carry out" the plan.
 - para. 17: Debt Management Policy changes need the board's written approval.
+
+## Guzmán v. Calderón, 164 DPR 220 (March 23, 2005)
+Read: full text supplied by andres on Dec. 1, 2026 (copy of the official reporter, CT-2003-002, per curiam). Rivera Pérez concurrence joined by Rebollo López and Corrada del Río; Fiol Matta dissented without opinion from Parts III, IV(A)(B) and V(A)(B); Rodríguez Rodríguez recused.
+- p. 238: "cónsono con el mandato que nos dieron los miembros de la Asamblea Constituyente ... de adoptar la interpretación que se le ha dado al asunto en la jurisdicción federal"; analysis "caso a caso"; purely executive vs quasi legislative or quasi judicial; for purely executive officials the legislative power to limit removal "es mínima".
+- pp. 238 to 239: for quasi legislative and quasi judicial officials, "cualquier restricción razonable al poder de destitución del(la) Gobernador(a) sería válida", unless it impairs constitutional powers.
+- p. 240: the board had the quasi legislative power to "aprobar, enmendar y derogar aquellos reglamentos" under the LPAU.
+- pp. 241 to 242: "una corporación pública con existencia perpetua y personalidad jurídica independiente"; just cause "ayuda a garantizar la independencia e imparcialidad"; prevents "una sola administración gubernamental" from replacing the board "súbitamente".
+- p. 242: governor keeps authority to remove members who misuse posts or neglect duties.
+- p. 243: just cause requirement "no infringe las facultades constitucionales que tiene el(la) Gobernador(a) de remover funcionarios públicos."
+- p. 277 (concurrence): the Constitutional Convention considered Myers and Humphrey's Executor when drafting Art. IV, Sec. 4.
