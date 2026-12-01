@@ -76,3 +76,7 @@ Pero la lógica no cambia. La red la pagamos nosotros. La sufrimos nosotros. Y c
 Tenemos un año. Podemos usarlo para buscar otro nombre para la factura, o para cambiar, por fin, quién manda.
 
 LUMA se va. Si lo único que cambia es el nombre en la factura, y en el cambio se nos escapa el dinero federal, la próxima vez que se vaya la luz no será culpa de un contratista. Será culpa nuestra.
+
+---
+
+*Este ensayo resume un informe más largo, en inglés, con cada número, cada fuente y cada cálculo auditados: [After LUMA, el informe completo (PDF)](PEGAR_AQUI_EL_ENLACE_AL_PDF).*
