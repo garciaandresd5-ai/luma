@@ -4,7 +4,7 @@ Dec. 1, 2026. Scores `reports/After LUMA report.md` against the 14 elements in `
 
 ## The short answer
 
-The report meets 12 of the 14 elements in full and two with caveats, and adds the two things no CNE paper we read has: a methods section and a claim by claim audit. The strict check passes: 89 ledger rows cover every number and link in the report, and every row is verified or verified with a caveat. The two weak spots are the contract reading, where we could not reopen Article 14 of LUMA's agreement this round, and the peer benchmark, which compares Puerto Rico with states rather than with individual utilities because the EIA utility files could not be downloaded here.
+The report meets 12 of the 14 elements in full and two with caveats, and adds the two things no CNE paper we read has: a methods section and a claim by claim audit. The strict check passes: 97 ledger rows cover every number and link in the report, and every row is verified, verified with a caveat or labeled as an assumption. The two weak spots are the contract reading, where we could not reopen Article 14 of LUMA's agreement this round, and the peer benchmark, which compares Puerto Rico with states rather than with individual utilities because the EIA utility files could not be downloaded here.
 
 ## Scorecard
 
@@ -12,25 +12,31 @@ The report meets 12 of the 14 elements in full and two with caveats, and adds th
 |---|---|---|---|---|
 | 1 | Verdict first | Executive summary | Problem, proposal, cost, main risk and first actions on page one | Met. Eight bold findings in about 590 words, each with its number |
 | 2 | Clear question and clock | Section 1 | Decision and dates in the first two paragraphs | Met. The decision, Nov. 25, 2027, September 2027 and Title III all in the first two paragraphs |
-| 3 | Long memory | Section 3 | At least five dated events from 1941 to 2026 | Met. 1941, 1989 to 2015, 2013, 2014, 2016, 2017, 2018, 2019, 2021, 2023, 2024 |
+| 3 | Long memory | Section 4 | At least five dated events from 1941 to 2026 | Met. 1941, 1989 to 2015, 2013, 2014, 2016, 2017, 2018, 2019, 2021, 2023, 2024 |
 | 4 | Data profile in tables | Section 2 | At least five numbered tables with sources | Met. Nine numbered tables in the report, three of them in section 2, each with a source line |
-| 5 | Peer benchmarks | Table 2; section 6 | A reliability benchmark and a peer governance comparison | Met with a caveat. Reliability is benchmarked against the U.S. and five states, not against individual utilities; Guam, Long Island and Golden State Energy serve as governance peers |
-| 6 | Close reading of governing documents | Sections 3, 4, 8 and 9 | Each clause cited by section with a ledger row | Met with a caveat. The bond contract's rate, sale and receiver clauses and FEMA's guide are quoted by section and page. In LUMA's contract, the term, both fee definitions and the owner fee were confirmed on Dec. 1; the annex multiplier, the fee triggers and the Title III terms rest on our earlier reading and CNE's 2022 brief, and the text says so |
-| 7 | Named options against criteria | Section 5, Table 4 | One scorecard, labeled as judgment | Met. Five options, seven constraints |
-| 8 | Priced on the bill | Tables 1, 6, 7, 8; sections 7 and 8 | Every figure that matters to the choice translated to the bill | Met. Cents per kWh and dollars a month on 800 kWh throughout, plus share of median income |
-| 9 | Financing stated | Section 7 | Financing terms stated | Met. Rates, bonds at 4% to 7% and appropriation; Guam's ratings as a peer for a public owner's credit |
+| 5 | Peer benchmarks | Table 2; section 8 | A reliability benchmark and a peer governance comparison | Met with a caveat. Reliability is benchmarked against the U.S. and five states, not against individual utilities; Guam, Long Island and Golden State Energy serve as governance peers |
+| 6 | Close reading of governing documents | Sections 3, 5, 6 and 10 | Each clause cited by section with a ledger row | Met with a caveat. The bond contract's rate, sale and receiver clauses and FEMA's guide are quoted by section and page. In LUMA's contract, the term, both fee definitions and the owner fee were confirmed on Dec. 1; the annex multiplier, the fee triggers and the Title III terms rest on our earlier reading and CNE's 2022 brief, and the text says so |
+| 7 | Named options against criteria | Section 7, Table 4 | One scorecard, labeled as judgment | Met. Five options, seven constraints |
+| 8 | Priced on the bill | Tables 1, 6, 7, 8; sections 3, 9 and 10 | Every figure that matters to the choice translated to the bill | Met. Cents per kWh and dollars a month on 800 kWh throughout, plus share of median income |
+| 9 | Financing stated | Section 9 | Financing terms stated | Met. Rates, bonds at 4% to 7% and appropriation; Guam's ratings as a peer for a public owner's credit |
 | 10 | Reproducible arithmetic | Ledger `calc` column; model | Strict check passes; model tables match code | Met. 13 own calculations rerun by the check; cost model tables generated by code |
-| 11 | Tradeoffs and the other side | Section 10 | At least five objections, two conceded in part | Met. Five objections; the small savings and PREPA's lower cost conceded |
-| 12 | Limits and gaps named | Section 12 | Each gap names who could close it | Met. Six gaps, each with the document, agency or expert that would settle it |
-| 13 | Recommendations with owners | Section 11, Table 9 | Every recommendation has an actor and a date | Met. Nine actions, each with actors and a deadline; CNE's papers give no dates |
+| 11 | Tradeoffs and the other side | Section 11 | At least five objections, two conceded in part | Met. Five objections; the small savings and PREPA's lower cost conceded |
+| 12 | Limits and gaps named | Section 13 | Each gap names who could close it | Met. Six gaps, each with the document, agency or expert that would settle it |
+| 13 | Recommendations with owners | Section 12, Table 9 | Every recommendation has an actor and a date | Met. Twelve actions, each with actors and a deadline, led by the federal money steps; CNE's papers give no dates |
 | 14 | Pincites to primary sources | Throughout | No number or link without a ledger row; primary preferred | Met. 68 links, most to primary documents; page or section in the ledger's locator column |
+
+## The revision of Dec. 1, 2026
+
+After the federal money tracker, andres approved a rewrite that puts the federal record first. The executive summary now opens with LUMA's spending (48% of its federal budget in fiscal 2026, down from 57%) and the $1.1 billion for Guajataca that FEMA has approved but not obligated. A new section 6 sets the order of the transition: FEMA's written approval, a standby public operator, protecting the money already in motion, paying LUMA's exit for the handover, and only then the owner. Section 3 now says plainly that the cost model's middle case assumes no federal money is lost, and that on this record that looks optimistic. Table 9 grew from nine actions to 12. Rows AL-94 to AL-97 cover the new text.
+
+A shorter Spanish version for Substack, "LUMA se va: lo que dicen los números," has its own rows, SUB-01 to SUB-14, and passes the same strict check. A new script, `audit/style_check.py`, flags dashes, hyphens and single digits in prose for both documents.
 
 ## What the audit caught and fixed
 
 Rereading the draft against the sources, and the two documents andres supplied from the library, changed eight things before the strict check passed.
 
 1. **The free power claim was too narrow.** The source counts free power and other payments in lieu of taxes together at $261 million in 2013. The text now says so.
-2. **The reliability comparison overstated EIA's presentation.** Puerto Rico is not in EIA's state tables; its figures come from a separate EIA report. The text now says the numbers "can be set beside" the states', and section 12 says the two may be built on different bases.
+2. **The reliability comparison overstated EIA's presentation.** Puerto Rico is not in EIA's state tables; its figures come from a separate EIA report. The text now says the numbers "can be set beside" the states', and section 13 says the two may be built on different bases.
 3. **The headline compared the wrong thing.** "18 times the outages" mixed duration and frequency. It now says 18 times as long without power, and gives frequency, about 15 times, separately.
 4. **Contract terms we could not reopen are labeled.** The fetch of LUMA's agreement stopped before Article 14, so the text attributes the multiplier and the fee triggers to our earlier reading, and the ledger rows carry the caveat.
 5. **The bond relief sentence was softened.** "Roughly double" became "nearly double," matching the model's first year figures, about 1.8 times.
