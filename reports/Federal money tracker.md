@@ -2,7 +2,7 @@
 
 *Federal recovery money tracker, first edition, Dec. 1, 2026. Data and code: `data/federal/`. Every figure below has a row in `audit/claims.csv` (rows FED-01 to FED-30).*
 
-## What we found
+## What I found
 
 **LUMA spent less than half of its federal budget in fiscal 2026, and less than it did the year before.** LUMA planned to spend $1,207.2 million of federal recovery money on the grid in the year that ended June 30, 2026. It spent $581.9 million, or 48% ([LUMA, fourth quarter report, Aug. 14, 2026](https://energia.pr.gov/wp-content/uploads/sites/7/2026/08/20260814-MI20200019-Motion-to-Submit-Quarterly-Report-for-the-Fourth-Quarterly-of-Fiscal-Year-2026.pdf)). In fiscal 2025 it had the same budget, to the decimal, and spent $684.1 million, or 57% ([LUMA annual report, fiscal 2025](https://energia.pr.gov/wp-content/uploads/sites/7/2025/10/20251028-MI20210004-Motion-Subm-Luma-Annual-Report.pdf)). Over the two years LUMA budgeted $2,414.4 million and spent $1,266.0 million. The figures for fiscal 2026 are LUMA's own and are preliminary and unaudited.
 
@@ -10,7 +10,7 @@
 
 **PREPA's own federal projects barely move.** PREPA still manages 25 federally funded projects of its own, mostly dams, reservoirs, irrigation canals and hydroelectric plants, with cost estimates totaling about $3.87 billion. As of Aug. 31, 2026, FEMA had approved four of them and the first phase of a fifth, the Guajataca Dam, 19 were still waiting for FEMA approval and one had been denied. PREPA's table dates the approval of 18 of the 19 waiting projects to 2021. PREPA had been reimbursed $88.0 million, about 2.3% of the projects' estimated cost. In the six months from Feb. 27 to Aug. 31, 2026, PREPA pushed back the expected completion date of 17 of the 21 projects that carry a date in both reports, by 14 months on average ([PREPA reports for February](https://energia.pr.gov/wp-content/uploads/sites/7/2026/03/20260303-MI20210004-Federal-Funding-and-Grid-Modernization-Report-Feb-2026.pdf) and [August 2026](https://energia.pr.gov/wp-content/uploads/sites/7/2026/09/20260901-MI20210004-Motion-PREPAs-Federal-Funding-Report-for-August-2026.pdf)).
 
-**At least $1.1 billion in mitigation money is approved but not yet obligated.** PREPA reports $1,111,422,980.66 in mitigation costs for the Guajataca Dam that FEMA, PREPA and COR3 have approved but FEMA has not yet obligated. FEMA's hazard mitigation money for the grid can expire in September 2027 ([GAO-26-107772](https://files.gao.gov/reports/GAO-26-107772/index.html)). Our reading is that this money falls under that deadline; PREPA's report does not say so, and only FEMA can confirm it.
+**At least $1.1 billion in mitigation money is approved but not yet obligated.** PREPA reports $1,111,422,980.66 in mitigation costs for the Guajataca Dam that FEMA, PREPA and COR3 have approved but FEMA has not yet obligated. FEMA's hazard mitigation money for the grid can expire in September 2027 ([GAO-26-107772](https://files.gao.gov/reports/GAO-26-107772/index.html)). My reading is that this money falls under that deadline; PREPA's report does not say so, and only FEMA can confirm it.
 
 ## Why this matters for who owns the grid
 
@@ -31,7 +31,7 @@ The money is not the constraint. FEMA has obligated billions for the grid. The c
 | Support services | 17.7 | 0.6 | 3% | 0.8 | 5% |
 | **Total, including a reserve of $23.7 million** | **1,207.2** | **684.1** | **57%** | **581.9** | **48%** |
 
-Sources: LUMA annual report for fiscal 2025, federally funded capital table; LUMA fourth quarter report for fiscal 2026, federally funded capital table. Fiscal 2026 also includes $11.7 million for LUMA's priority stabilization plan, which had no federal budget line. Shares are our arithmetic.
+Sources: LUMA annual report for fiscal 2025, federally funded capital table; LUMA fourth quarter report for fiscal 2026, federally funded capital table. Fiscal 2026 also includes $11.7 million for LUMA's priority stabilization plan, which had no federal budget line. Shares are my arithmetic.
 
 ![Share of fiscal 2026 federal budget spent, LUMA programs of $50 million or more](figures/fed_luma_programs.png)
 
@@ -53,11 +53,11 @@ LUMA's separate quarterly reports on federal funding show the pipeline of fixed 
 | New obligations during the quarter | 14 | 20 | 11 |
 | Estimated value of new obligations | $240.65 million | $461.73 million | $131.5 million |
 
-Obligations are coming, about 15 projects a quarter over these three quarters. At June 30, 2026, 43 scopes of work worth an estimated $1.7 billion were with FEMA awaiting obligation, and the Energy Bureau had authorized 101 more projects worth about $1.5 billion on June 18, 2026. LUMA's quarterly reports give estimated project values, not money spent, and several of their printed totals do not add up; we note each case in `data/federal/README.md`.
+Obligations are coming, about 15 projects a quarter over these three quarters. At June 30, 2026, 43 scopes of work worth an estimated $1.7 billion were with FEMA awaiting obligation, and the Energy Bureau had authorized 101 more projects worth about $1.5 billion on June 18, 2026. LUMA's quarterly reports give estimated project values, not money spent, and several of their printed totals do not add up; I note each case in `data/federal/README.md`.
 
 ## PREPA: project by project
 
-PREPA's monthly reports to the Energy Bureau list its federally funded projects one by one. We transcribed the reports for Feb. 27 and Aug. 31, 2026 and matched each project across the two. The full table is `data/federal/prepa_projects.csv`.
+PREPA's monthly reports to the Energy Bureau list its federally funded projects one by one. I transcribed the reports for Feb. 27 and Aug. 31, 2026 and matched each project across the two. The full table is `data/federal/prepa_projects.csv`.
 
 **Table 3. PREPA's federally funded projects, Aug. 31, 2026**
 
@@ -71,7 +71,7 @@ PREPA's monthly reports to the Energy Bureau list its federally funded projects 
 | Denied: hydroelectric turbine retrofits | 1 | $320.8 million | none | none |
 | **Total** | **25** | **$3.87 billion** | **$2.47 billion** | **$88.0 million** |
 
-Source: PREPA, Federal Funding and Grid Modernization Report for August 2026. Groupings and sums are ours; PREPA's printed totals match ours within $2.
+Source: PREPA, Federal Funding and Grid Modernization Report for August 2026. Groupings and sums are mine; PREPA's printed totals match mine within $2.
 
 ![Months added to expected completion dates of PREPA projects between February and August 2026](figures/fed_prepa_slip.png)
 
@@ -81,11 +81,11 @@ PREPA's notes explain the delays in plain terms: land appraisals that pause desi
 
 ## What is measured and what is estimated
 
-The spending figures for LUMA and the reimbursement figures for PREPA are measured: they are what each company reported to the Energy Bureau. The cost estimates and the values of LUMA's obligated projects are estimates by the companies. The links between each delay and the September 2027 deadline are our reading. The project names, stages and dates come from tables we transcribed from PDF filings; for each PREPA table the column sums match the totals PREPA printed, which is our check that the transcription is right.
+The spending figures for LUMA and the reimbursement figures for PREPA are measured: they are what each company reported to the Energy Bureau. The cost estimates and the values of LUMA's obligated projects are estimates by the companies. The links between each delay and the September 2027 deadline are my reading. The project names, stages and dates come from tables I transcribed from PDF filings; for each PREPA table the column sums match the totals PREPA printed, which is my check that the transcription is right.
 
-## What we could not get
+## What I could not get
 
-FEMA's public database of project obligations (OpenFEMA) and the COR3 transparency portal refused our requests, so we could not match LUMA's 262 obligated projects to FEMA's own obligation and payment records. LUMA's reports give spending by program, not by FEMA project. HUD's grant reporting system for the energy money it gave Puerto Rico was not reached either. Each gap could be closed with a public records request to COR3 for disbursements by FEMA project number.
+FEMA's public database of project obligations (OpenFEMA) and the COR3 transparency portal refused my requests, so I could not match LUMA's 262 obligated projects to FEMA's own obligation and payment records. LUMA's reports give spending by program, not by FEMA project. HUD's grant reporting system for the energy money it gave Puerto Rico was not reached either. Each gap could be closed with a public records request to COR3 for disbursements by FEMA project number.
 
 ## What should change
 

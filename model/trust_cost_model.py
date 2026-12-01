@@ -234,7 +234,7 @@ def report() -> str:
 
     # Table 1: derived inputs
     om29 = v("gridco_om_fy27") * factor(FIRST_OP_YEAR)
-    parts.append("**Table 1. Derived inputs** (our arithmetic from the sourced inputs)\n")
+    parts.append("**Table 1. Derived inputs** (my arithmetic from the sourced inputs)\n")
     parts.append(table(["Item", "Value"], [
         ["Yearly escalation (PREB fee, fiscal 2027 to 2028)", f"{ESC:.2%}"],
         ["Fee indexation since 2020 (fiscal 2027 fee over $115 million)", f"{INDEX_2020_TO_FY27:.4f}"],

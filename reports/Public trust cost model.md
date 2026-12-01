@@ -4,7 +4,7 @@
 
 ## Summary
 
-**The trust saves money, but not much.** In the middle case, a public trust that runs the grid itself costs about $892.5 million less than a new private operator over the 10 fiscal years from 2029 to 2038. That is about 0.58 cents per kilowatt hour, or $4.60 a month on an 800 kilowatt hour bill, about 1.7% of today's residential rate. Long Island's own study of the same switch found savings of 1% to 2% and called them modest ([New York State Comptroller](https://www.nylipa.gov/storage/20230512_comptroller_recommendation.pdf)). Our result lands in the same place.
+**The trust saves money, but not much.** In the middle case, a public trust that runs the grid itself costs about $892.5 million less than a new private operator over the 10 fiscal years from 2029 to 2038. That is about 0.58 cents per kilowatt hour, or $4.60 a month on an 800 kilowatt hour bill, about 1.7% of today's residential rate. Long Island's own study of the same switch found savings of 1% to 2% and called them modest ([New York State Comptroller](https://www.nylipa.gov/storage/20230512_comptroller_recommendation.pdf)). My result lands in the same place.
 
 **Almost all of the savings come from one line: the operator fee.** LUMA's fixed fee for fiscal 2027 is $143.2 million, about 0.92 cents per kilowatt hour and 14.6% of what the grid costs to run. An owner that operates the grid itself still needs managers, so the model assumes it keeps 40% of that cost and saves the rest.
 
@@ -14,7 +14,7 @@
 
 **The real money is elsewhere.** Fuel and purchased power make up 64.5% of PREPA's operating budget. Each $1 billion of federal grid money lost in a messy transition would add about 0.41 cents per kilowatt hour for 30 years, which wipes out about 70% of the trust's savings. Getting the transition right matters more than choosing the owner.
 
-## What we modeled
+## What I modeled
 
 The model compares only the costs that change from one option to another. It leaves out fuel, purchased power, generation, pensions and legacy debt, which are the same under all three. What is left is who gets paid to run the grid, what the owner's own governance costs, the one time cost of the switch and how it is financed, and any efficiency gain or loss on the grid's operating budget.
 
@@ -32,12 +32,12 @@ The private operator is paid LUMA's current fee. That is a deliberate choice: it
 
 Every option pays the same one time transition cost in the middle case, $117.8 million, which is LUMA's own sworn estimate of what it would cost to bring in a replacement ([San Juan Daily Star](https://www.sanjuandailystar.com/post/luma-argues-before-high-court-that-voiding-extension-would-cost-1-3-billion)). Any new operator, public or private, has to take over the same workforce, systems and federal project files. The trust pays $15 million more for its charter, board and credit rating, and carries a working capital reserve of 45 days of operating costs.
 
-Three assumptions drive the result, and each is labeled as ours. The first is how much of the fee an in house operator still needs as management cost. Long Island's commission estimated savings of $48 million to $78 million a year on a fee of about $80 million, which means a public operator would keep between 2.5% and 40% of the fee as its own overhead ([APPA](https://www.publicpower.org/periodical/article/ny-legislative-commission-delivers-draft-report-transitioning-lipa-owner-operator-grid); [DPS](https://www.lipower.org/wp-content/uploads/2021/11/Recommendation-from-DPS-on-OSA.pdf)). We use the conservative end, 40%, as the middle case and test 70% for the possibility that Puerto Rico does worse. The second is the trust's governance cost, $5 million a year for the board, the customer seat election, an inspector and open data. The customer election alone costs about $1 million ([El Vocero](https://www.elvocero.com/gobierno/pendiente-nombramiento-de-representantes-de-consumidores-en-la-aaa-y-aee/article_5c1530ea-40a3-40a2-b068-de1c3275ba9b.html)). The third is whether public operation runs the grid more or less efficiently. The middle case assumes no difference. The low and high cases use 2.5% either way, the only percentage in Kwoka's study of 543 U.S. utilities, which found a net saving of that size for public ownership ([Kwoka, 2005, p. 635](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.0008-4085.2005.00296.x)). Puerto Rico's sales sit right at the size where Kwoka's public advantage fades, so we do not count on it.
+Three assumptions drive the result, and each is labeled as mine. The first is how much of the fee an in house operator still needs as management cost. Long Island's commission estimated savings of $48 million to $78 million a year on a fee of about $80 million, which means a public operator would keep between 2.5% and 40% of the fee as its own overhead ([APPA](https://www.publicpower.org/periodical/article/ny-legislative-commission-delivers-draft-report-transitioning-lipa-owner-operator-grid); [DPS](https://www.lipower.org/wp-content/uploads/2021/11/Recommendation-from-DPS-on-OSA.pdf)). I use the conservative end, 40%, as the middle case and test 70% for the possibility that Puerto Rico does worse. The second is the trust's governance cost, $5 million a year for the board, the customer seat election, an inspector and open data. The customer election alone costs about $1 million ([El Vocero](https://www.elvocero.com/gobierno/pendiente-nombramiento-de-representantes-de-consumidores-en-la-aaa-y-aee/article_5c1530ea-40a3-40a2-b068-de1c3275ba9b.html)). The third is whether public operation runs the grid more or less efficiently. The middle case assumes no difference. The low and high cases use 2.5% either way, the only percentage in Kwoka's study of 543 U.S. utilities, which found a net saving of that size for public ownership ([Kwoka, 2005, p. 635](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.0008-4085.2005.00296.x)). Puerto Rico's sales sit right at the size where Kwoka's public advantage fades, so I do not count on it.
 
 ## Results
 
 <!-- model:begin -->
-**Table 1. Derived inputs** (our arithmetic from the sourced inputs)
+**Table 1. Derived inputs** (my arithmetic from the sourced inputs)
 
 | Item | Value |
 |---|---|
@@ -121,7 +121,7 @@ Generated by `model/trust_cost_model.py`. Base residential rate for the share co
 
 ## How the trust could pay for its setup
 
-Bonds issued by Puerto Rico public entities are exempt from federal, state and local tax ([48 U.S.C. 745](https://www.law.cornell.edu/uscode/text/48/745)), so a trust with a clean balance sheet could borrow cheaply. We borrow CNE's own assumption for Puerto Rico tax exempt debt, 4.5% to 5% ([CNE, March 2026](https://grupocne.org/wp-content/uploads/2026/03/2026.03-PREPA-Title-III-Threading-the-Needle.pdf)), and test 7% for a new issuer with no rating. Financing changes when ratepayers pay more than how much they save (Table 4). Bonds nearly double the trust's savings in its first year but leave about $108.5 million still owed after fiscal 2038. A legislative appropriation saves ratepayers the most but moves the cost to taxpayers.
+Bonds issued by Puerto Rico public entities are exempt from federal, state and local tax ([48 U.S.C. 745](https://www.law.cornell.edu/uscode/text/48/745)), so a trust with a clean balance sheet could borrow cheaply. I borrow CNE's own assumption for Puerto Rico tax exempt debt, 4.5% to 5% ([CNE, March 2026](https://grupocne.org/wp-content/uploads/2026/03/2026.03-PREPA-Title-III-Threading-the-Needle.pdf)), and test 7% for a new issuer with no rating. Financing changes when ratepayers pay more than how much they save (Table 4). Bonds nearly double the trust's savings in its first year but leave about $108.5 million still owed after fiscal 2038. A legislative appropriation saves ratepayers the most but moves the cost to taxpayers.
 
 ## Risks bigger than the fee
 
@@ -129,7 +129,7 @@ Two risks outside the base case are larger than anything the choice of owner doe
 
 ## What this model does not show
 
-It does not value reliability. Fewer and shorter outages are the main reason to change how the grid is run, and their value to households and businesses likely exceeds every number here, but we have no sourced estimate of that value for Puerto Rico. It does not price labor terms, pensions for new employees, or the cost of litigation with PREPA's bondholders over whether a trust can take the grid out of PREPA during bankruptcy. That legal question could decide whether the trust is possible at all, and it needs a bankruptcy lawyer, not a spreadsheet. And it uses LUMA's fee and LUMA's transition estimate because they are the only Puerto Rico prices available. A competitive bid could come in lower, and the sensitivity table shows what a fee of $103.7 million does to the answer.
+It does not value reliability. Fewer and shorter outages are the main reason to change how the grid is run, and their value to households and businesses likely exceeds every number here, but I have no sourced estimate of that value for Puerto Rico. It does not price labor terms, pensions for new employees, or the cost of litigation with PREPA's bondholders over whether a trust can take the grid out of PREPA during bankruptcy. That legal question could decide whether the trust is possible at all, and it needs a bankruptcy lawyer, not a spreadsheet. And it uses LUMA's fee and LUMA's transition estimate because they are the only Puerto Rico prices available. A competitive bid could come in lower, and the sensitivity table shows what a fee of $103.7 million does to the answer.
 
 ## Method and sources
 
