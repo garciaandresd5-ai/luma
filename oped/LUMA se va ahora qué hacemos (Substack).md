@@ -16,7 +16,7 @@ Pero los relevos de carga que dejaron sin luz a 205,778 clientes en junio vienen
 
 Cada vez que entregamos la red, entregamos también a la gente, los sistemas y el conocimiento, como pasó con LUMA en 2021 y con Genera en 2023. Así cada operador se vuelve demasiado caro de despedir. Por eso hoy discutimos una factura de salida de $1,300 millones que reclama LUMA ([San Juan Daily Star](https://www.sanjuandailystar.com/post/luma-argues-before-high-court-that-voiding-extension-would-cost-1-3-billion)) por un arreglo que el Supremo declaró nulo.
 
-Y antes de que alguien diga "pues que vuelva la AEE": la AEE nació en 1941 para ser independiente, y la política se la comió. Las tarifas se congelaron de 1989 a 2015 mientras los costos subían, y la diferencia se pagó con deuda ([NEPR](https://energia.pr.gov/wp-content/uploads/sites/7/2023/06/20230630-AP20230003-Resolution-and-Order.pdf)). La Legislatura reescribió la junta por ley simple en 2016 y en 2019. La junta independiente renunció en pleno el 12 de julio de 2018, denunciando que los intereses políticos se ponían por encima de la ciudadanía ([Telemundo PR](https://www.telemundopr.com/noticias/destacados/Renuncian-todos-los-miembros-de-la-Junta-de-Gobierno-de-la-AEE--488020941.html)). Y el asiento que eligen los consumidores está vacío desde marzo de 2024 porque no se aprobó el dinero para la elección.
+Y antes de que alguien diga "pues que vuelva la AEE": la AEE nació por ley en 1941 como corporación pública, y la política se la comió. Las tarifas se congelaron de 1989 a 2015 mientras los costos subían, y la diferencia se pagó con deuda ([NEPR](https://energia.pr.gov/wp-content/uploads/sites/7/2023/06/20230630-AP20230003-Resolution-and-Order.pdf)). La Legislatura reescribió la junta por ley simple en 2016 y en 2019. La junta independiente renunció en pleno el 12 de julio de 2018, denunciando que los intereses políticos se ponían por encima de la ciudadanía ([Telemundo PR](https://www.telemundopr.com/noticias/destacados/Renuncian-todos-los-miembros-de-la-Junta-de-Gobierno-de-la-AEE--488020941.html)). Y el asiento que eligen los consumidores está vacío desde marzo de 2024 porque no se aprobó el dinero suficiente para la elección ([El Vocero](https://www.elvocero.com/noticia_rotary/article_89bba39a-782e-4a48-91af-a378171d7ef3.html)).
 
 Ni privatizar otra vez ni volver a lo de antes. Hace falta otra cosa.
 
@@ -50,11 +50,11 @@ La independencia también tiene precedente. Nuestro Supremo acaba de anular un c
 
 **Aprobar el fideicomiso con votos de más de un partido.** Si lo aprueba uno solo, el próximo lo deshace.
 
-**Separar el combustible de quien opera las plantas.** New Fortress opera las plantas a través de Genera y a la vez les vende el gas, y este año reestructuró $6,500 millones en deuda ([NFE](https://ir.newfortressenergy.com/news-releases/news-release-details/new-fortress-energy-signs-restructuring-support-agreement)). No hay que botar a Genera el mismo año que a LUMA y arriesgarnos a otro apagón general. Pero hay que tener el plan listo, y no cambiar una dependencia del gas importado por otra.
+**Separar el combustible de quien opera las plantas.** New Fortress opera las plantas a través de Genera y a la vez les vende el gas, y este año llevó a una corte de Londres un plan para reestructurar $6,500 millones en deuda ([Bloomberg](https://www.bloomberg.com/news/articles/2026-05-14/new-fortress-energy-takes-6-5-billion-debt-plan-to-london-court)). No hay que botar a Genera el mismo año que a LUMA y arriesgarnos a otro apagón general. Pero hay que tener el plan listo, y no cambiar una dependencia del gas importado por otra.
 
 ## Lo que todavía no sé
 
-Una ley ordinaria no amarra a la próxima Legislatura: la supermayoría que el Supremo hizo valer se eliminó en 2017 y volvió en 2018, ambas veces por ley simple. Blindar el fideicomiso puede requerir meter sus protecciones en los contratos de sus bonos, o enmendar la Constitución. Lo estoy consultando con constitucionalistas, y les invito a corregirme.
+Una ley ordinaria no amarra a la próxima Legislatura: el voto obligatorio de los miembros de interés público, que el Supremo hizo valer, se eliminó en 2017 y volvió en 2018, ambas veces por ley simple. Blindar el fideicomiso puede requerir meter sus protecciones en los contratos de sus bonos, o enmendar la Constitución. Lo estoy consultando con constitucionalistas, y les invito a corregirme.
 
 ## Por qué importa
 

@@ -14,7 +14,5 @@ jobs:
           python-version: "3.12"
       - name: Every number and link has a ledger row
         run: python3 audit/check.py --report
-      - name: Published model and report pass the strict gate
-        run: |
-          python3 audit/check.py --strict --doc "model/trust_cost_model.py"
-          python3 audit/check.py --strict --doc "reports/Public trust cost model.md"
+      - name: Every audited claim is verified (publish gate)
+        run: python3 audit/check.py --strict
