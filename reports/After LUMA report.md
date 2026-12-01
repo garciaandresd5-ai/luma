@@ -16,7 +16,7 @@ Dec. 1, 2026. This report expands the op ed "LUMA se va, ¿ahora qué hacemos?".
 
 **The trust is a governance reform, not a rate cut.** On our model it saves about $892.5 million over 10 years against a new private operator, about $4.60 a month on an 800 kilowatt hour bill, or 1.7% of the rate. A return to PREPA looks about $136 million cheaper on paper because it skips the trust's board and elections. The case for the trust is that it is harder to capture and safer for federal money.
 
-**Federal money is the bigger risk.** FEMA has paid out about $2.7 billion of the $11.1 billion it obligated for the grid, and most of $7.6 billion in mitigation money can expire in September 2027. Each $1 billion lost and refinanced through rates would cost about $3.26 a month on an 800 kilowatt hour bill for 30 years. A transition that stalls federal projects costs more than any choice of owner can save.
+**Federal money is the bigger risk.** FEMA has paid out about $2.7 billion of the $11.1 billion it obligated for the grid, and most of $7.6 billion in mitigation money can expire in September 2027. Each $1 billion lost and refinanced through rates would cost about $3.26 a month on an 800 kilowatt hour bill for 30 years. LUMA spent 48% of its federal budget in fiscal 2026, down from 57% the year before, and $1.1 billion in approved mitigation money for one dam still awaits FEMA's obligation. A transition that stalls federal projects costs more than any choice of owner can save.
 
 **The bankruptcy decides the order of everything.** The bond contract lets a public body take over system property only if it also takes on PREPA's bond obligations, and lets holders of a quarter of the bonds demand a receiver. A bankruptcy plan can move the grid free of the old debt; an ordinary law cannot. The Oversight Board's $3 billion offer would add about 1.1 to 1.3 cents per kilowatt hour if paid entirely from rates, and the bondholders' $12 billion figure about 4.5 to 5.1 cents. The trust only works with a settlement near the low end.
 
@@ -103,10 +103,12 @@ Puerto Ricans have built a second power system on their own roofs. At the end of
 | Of which obligated as of December 2025 | $661 million | 8.7% | GAO; share is our arithmetic |
 | LUMA's federally funded spending budget, fiscal 2025 | $1,207.2 million | | LUMA annual report |
 | Of which spent | $684.1 million | 56.7% | LUMA annual report; share is our arithmetic |
+| LUMA's federally funded spending budget, fiscal 2026 | $1,207.2 million | | LUMA fourth quarter report |
+| Of which spent, preliminary | $581.9 million | 48.2% | LUMA fourth quarter report; share is our arithmetic |
 
-Sources: [GAO-26-107772](https://files.gao.gov/reports/GAO-26-107772/index.html); [GAO highlights](https://www.gao.gov/assets/gao-26-107772-highlights.pdf); [LUMA fiscal 2025 annual report, financial performance](https://energia.pr.gov/wp-content/uploads/sites/7/2025/10/20251028-MI20210004-Motion-Subm-Luma-Annual-Report.pdf).
+Sources: [GAO-26-107772](https://files.gao.gov/reports/GAO-26-107772/index.html); [GAO highlights](https://www.gao.gov/assets/gao-26-107772-highlights.pdf); [LUMA fiscal 2025 annual report, financial performance](https://energia.pr.gov/wp-content/uploads/sites/7/2025/10/20251028-MI20210004-Motion-Subm-Luma-Annual-Report.pdf); [LUMA fourth quarter report for fiscal 2026](https://energia.pr.gov/wp-content/uploads/sites/7/2026/08/20260814-MI20200019-Motion-to-Submit-Quarterly-Report-for-the-Fourth-Quarterly-of-Fiscal-Year-2026.pdf).
 
-These are the most important numbers in this report. The money exists. Spending it is the bottleneck, and the mitigation money has a deadline. A transition that disrupts the teams, files and approvals behind these projects would cost Puerto Rico far more than any operator fee.
+These are the most important numbers in this report. LUMA's federal budget for fiscal 2026 repeated fiscal 2025's to the decimal, and it spent less of it. The money exists. Spending it is the bottleneck, and the mitigation money has a deadline. A transition that disrupts the teams, files and approvals behind these projects would cost Puerto Rico far more than any operator fee.
 
 ## 3. Why the grid keeps failing: three sets of hands
 
@@ -277,6 +279,16 @@ The risk of doing it wrong is real. In May 2025 FEMA denied funds to the Ponce P
 
 Our reading: if the trust is a public body and the transfer is papered correctly, the risk of losing obligated money is low. The risk of delay is high, and delay is what costs money. So the transfer should take effect only when FEMA and COR3 approve it in writing, with every approved scope of work unchanged, and the request should go in now, not in the months before the September 2027 deadline.
 
+### Where the money is stuck
+
+We built a project by project record of the federal money LUMA and PREPA manage, from their own filings with the Energy Bureau; the data and a fuller note are in `reports/Federal money tracker.md`. Three findings matter for the transition.
+
+**The shortfall is in the work that would change reliability most.** In fiscal 2026 LUMA spent 12% of its federal budget for rebuilding distribution lines, 20% for clearing vegetation, 24% for grid automation and 4% for microgrids and batteries: $69.0 million of $429.3 million. Repairs to existing poles, conductors and substations ran over budget. LUMA's own filings blame waiting for FEMA to obligate money and slow procurement for federally funded work.
+
+**PREPA's own federal projects barely move.** Of 25 federally funded dam, reservoir, canal and hydroelectric projects PREPA manages, worth about $3.87 billion, FEMA had approved five by Aug. 31, 2026. PREPA had been reimbursed $88.0 million. In six months it pushed back the expected completion of 17 of 21 dated projects, by 14 months on average ([PREPA, August 2026](https://energia.pr.gov/wp-content/uploads/sites/7/2026/09/20260901-MI20210004-Motion-PREPAs-Federal-Funding-Report-for-August-2026.pdf)).
+
+**Some of the money has a clock.** PREPA reports $1,111,422,980.66 in mitigation costs for the Guajataca Dam that FEMA, PREPA and COR3 have approved and FEMA has not yet obligated. Our reading is that this falls under the September 2027 deadline for hazard mitigation money. Obligating it is the single largest federal task for the transition, and it should be done before the handover, not during it.
+
 ## 9. The bankruptcy route
 
 A law that simply hands the grid to a trust would be attacked as stripping the bondholders' collateral, since their lien follows whoever owns or operates the system and their contract binds PREPA's successors. The contract is explicit. While any bonds are outstanding, PREPA may not "sell, lease or otherwise dispose of or encumber the System or any part thereof" except as the agreement allows (Section 712(a)). The one route it allows for a transfer of system property to a "public corporation or other governmental entity" requires the new owner to "assume the Authority's obligations under this Agreement" (Section 712(c)) ([Trust Agreement, pp. 97 to 100](https://energia.pr.gov/wp-content/uploads/sites/7/2026/02/20260123-SREAEEs-Legal-Brief-Exhibit-A-Trust-Agreement.pdf)). Outside a plan, in other words, a public trust could take the grid only by taking the debt with it. PREPA's own charter adds that it may not take any action that impairs its bonds. The clean route is the plan of adjustment. A confirmed plan can move assets and release liens, as Detroit's 2014 plan moved its art museum into an independent charitable trust funded by $816 million from foundations, donors and the state ([Detroit Historical Society](https://detroithistorical.org/learn/encyclopedia-of-detroit/grand-bargain)). PROMESA does not import the Bankruptcy Code's ordinary asset sale section, which makes the plan the natural vehicle ([48 U.S.C. 2161](https://statecodesfiles.justia.com/us/2021/title-48/chapter-20/subchapter-iii/sec-2161/sec-2161.pdf)).
@@ -335,7 +347,7 @@ On the eighth item: New Fortress Energy took a plan to restructure $6.5 billion 
 
 ## Methods and sources
 
-**Data.** Prices and bills come from the Energy Bureau's orders and press reports of them; reliability from EIA's Electric Power Annual and its Puerto Rico reports; income from the Census Bureau's Puerto Rico Community Survey; federal money from GAO and LUMA's annual report; peers from their own filings. Each figure's exact page is in the ledger.
+**Data.** Prices and bills come from the Energy Bureau's orders and press reports of them; reliability from EIA's Electric Power Annual and its Puerto Rico reports; income from the Census Bureau's Puerto Rico Community Survey; federal money from GAO, LUMA's annual and quarterly reports and PREPA's monthly federal funding reports, transcribed into `data/federal/` and checked against their printed totals; peers from their own filings. Each figure's exact page is in the ledger.
 
 **Our arithmetic.** Every ratio, conversion and total we computed is in the ledger's `calc` column, and the check reruns it. The cost model's tables are generated by code, and the check fails if any input stops matching its ledger row.
 
