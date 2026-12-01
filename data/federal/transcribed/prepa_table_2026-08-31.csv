@@ -1,0 +1,27 @@
+row,fema_id,title,fund,cost_share,formulation_stage,cost_estimate,notes,amount_net_cost_share,approval_date,approval_amount,reimbursed_expenses,reimbursement_net,stage,substage,commencement,anticipated_completion,pct_design
+1,435769,FAASt South Coast Irrigation District - Canals,428,90%,Developing Detailed SOW,"116,339,107",A; I,"32,140,000",9/8/2021,Pending Approval,"1,284,468","1,156,022",Planning & Design,30% Designs,Jul-22,Feb-27,62%
+2,436467,FAASt Isabela Irrigation District - Canals & USDA Funding,428,90%,Developing Detailed SOW,"32,000,000",A; L; I,"15,000,000",9/8/2021,To be submitted,"209,930","188,937",Planning & Design,30% Designs,Jul-22,TBD,TBD
+3,436462,FAASt Lajas Irrigation Canals,428,90%,Developing Detailed SOW,"42,573,272",A; P; I,"15,000,000",9/8/2021,Pending Approval,"418,247","376,422",Planning & Design,30% Designs,Jul-22,Aug-27,25%
+4,334803,FAASt Loco Reservoir Dredging,428,90%,Developing Detailed SOW,"13,830,000",B; S; T; I,"2,730,000",8/20/2021,To be submitted,"512,316","461,084",Planning & Design,60% Designs,Mar-24,Jan-28,60%
+5,335207,FAASt Guineo Reservoir – Dredging,428,90%,Developing Detailed SOW,"9,343,743",B; D; S; I,"1,250,000",8/20/2021,To be submitted,"317,222","285,500",Planning & Design,60% Designs,Mar-24,May-28,60%
+6,334798,FAASt Guerrero Reservoir – Dredging,428,90%,Pending COR3 Review,"4,918,073",B; T; U; O; I,"19,000",8/20/2021,To be submitted,"341,036","306,932",Planning & Design,30% Designs - Complete,Mar-24,Dec-27,30%
+7,334813,FAASt Guayo Reservoir Dredging,428,90%,Developing Detailed SOW,"23,060,000",B; S; I,"21,010,000",8/20/2021,To be submitted,"495,257","445,731",Planning & Design,60% Designs,Mar-24,Jun-28,40%
+8,334811,FAASt Dos Bocas Reservoir Dredging,428,90%,Pending FEMA Approval,"123,379,971",B; R; T; V; O; I,"58,250,000",8/20/2021,To be submitted,"778,601","700,741",Planning & Design,30% Designs - Complete,Mar-24,Mar-28,37%
+9,178722,FAASt Caonillas (Dredging),428,90%,Pending FEMA Approval,"87,072,982",B; D; R; T; V; O; I,"41,740,000",4/28/2021,To be submitted,"767,015","690,313",Planning & Design,30% Designs - Complete,Mar-24,Feb-28,37%
+10,335206,FAASt Matrullas Reservoir–Dredging,428,90%,Developing Detailed SOW,"14,245,082",B; S; I,"3,080,000",8/20/2021,To be submitted,"322,359","290,123",Planning & Design,60% Designs,Mar-24,Mar-28,45%
+11,334773,FAASt Lucchetti Reservoir – Dredging,428,90%,Developing Detailed SOW,"65,610,000",B; S; I,"35,810,000",8/20/2021,To be submitted,"639,016","575,114",Planning & Design,60% Designs,Mar-24,Jun-28,42%
+12,334772,FAASt Guayabal Reservoir – Dredging,428,90%,Developing Detailed SOW,"36,146,934",B; S; I,"7,750,000",8/20/2021,To be submitted,"324,436","291,992",Planning & Design,30% Designs - Complete,Mar-24,Aug-28,35%
+13,334771,FAASt Guajataca Reservoir – Dredging,428,90%,Developing Detailed SOW,"42,161,570",B; T; O; I,"18,990,000",8/20/2021,To be submitted,"485,535","436,982",Planning & Design,60% Designs,Mar-24,Mar-29,35%
+14,334769,FAASt Garzas Reservoir – Dredging,428,90%,Developing Detailed SOW,"15,127,770",B; T; U; J; O; I,"1,530,000",6/8/2021,To be submitted,"401,546","361,392",Planning & Design,30% Designs - Complete,Mar-24,Apr-28,30%
+15,334770,FAASt Guajataca Dam – Permanent Repairs,428,90%,Phase I Approved,"1,800,999,999",F; I,"566,000,000",8/20/2021,"1,800,999,999","14,553,810","13,098,429",Planning & Design,Design Contracting,Jan-24,Dec-28,14%
+16,436621,FAASt Dams Minor Repairs,428,90%,Developing Detailed SOW,"13,559,029",J; D,"3,560,000",9/28/2021,Pending Approval,-,-,Planning & Design,30% Designs,Feb-24,Dec-26,30%
+17,721184,FAASt - Guayabal Seismic Retrofit,428,90%,Developing Detailed SOW,"319,770,241",M,"299,278,101",5/18/2023,Pending Approval,-,-,Planning & Design,30% Designs,Jul-24,Dec-30,10%
+18,4339-0011,Patillas Dams,404/CDBG,100%,Approved,"567,024,315",G,"558,530,000",8/20/2021,"558,000,000.00","2,635,000","2,635,000",Planning & Design,60% Designs - Complete,Jan-24,Jun-27,83%
+19,4339-0012,Early Warning System,404,100%,Approved,"99,976,487",H,"100,000,000",8/20/2021,"100,000,000.00","58,244,276","58,244,276",Construction,Construction,Mar-24,Mar-25,100%
+20,728260,FAAST Caonillas Hydroelectric Power Plant I,428,90%,Developing Detailed SOW,"3,611,152",K; D; I,"1,650,000",4/28/2021,Pending Approval,"323,215","290,893",Planning & Design,30% Designs,Feb-24,Dec-28,30%
+21,436468,FAASt Toro Negro Hydroelectric System Connection,428,90%,Developing Detailed SOW,"57,244,062",Q; I,"15,220,000",9/8/2021,Pending Approval,"555,305","499,774",Planning & Design,60% Designs,Jul-21,Oct-29,35%
+22,180723,FAASt - Rio Blanco Hydroelectric System,428,90%,Developing Detailed SOW,"49,005,576",Q; I,"48,120,000",4/28/2021,Pending Approval,"378,812","340,931",Planning & Design,30% Designs,Jul-21,Sep-29,30%
+23,404-TBD-1,Retrofit projects on hydroelectric turbines (15 Projects),DOE,75%,Project Denied,"320,790,000",C,"320,790,000",9/28/2023,Pending Approval,-,-,Technical Specifications,Appeal Pending,NA,NA,
+24,725535,FAASt- System Upgrade for Generation Plants (IT/OT),428,90%,Approved,"11,423,825",N,"11,423,825",6/22/2023,"11,423,825.00","4,034,053","3,916,243",Construction,Construction,Feb-24,Jun-25,100%
+25,746897,BONUS Nuclear Plant,428,90%,Approved,"1,579,615",E,"1,670,081",4/4/2024,"1,579,615.43",-,-,Construction,Construction,Apr-25,Sep-27,100%
+TOTAL,,,,,,"3,870,792,803",,"2,180,541,007",,"2,472,003,439.38","88,021,453","85,592,831",,,,,
