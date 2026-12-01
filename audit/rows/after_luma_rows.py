@@ -311,11 +311,20 @@ EXTRA2 = [
 ("124", "Section 8 table sources: board release of March 16, 2026 on the $3.7 billion ruling and the $2.6 billion for all creditors.", "16;2026", FOMB37, V, P, FOMB37, "Oversight Board, March 16, 2026", "Second audit addition", "", "", ""),
 ]
 
+AUD3 = "Third audit Dec. 1, 2026: "
+CLAR = "https://claridadpuertorico.com/juramenta-la-asamblea-legislativa/"
+PATCH3 = {
+ "122": dict(claim="GAO describes COR3's payments as reimbursements made after PREPA has spent the money and requested reimbursement (paraphrase, no quotation); the operator fronts the money.", fix="Neither GAO quote could be confirmed verbatim this pass: a fetch of the GAO HTML and PDF did not find 'meaning funds are disbursed once PREPA has expended the money' in the parts read word for word, and a summary of the unread middle pointed to the first audit's 'initial funding' wording instead. Quotation removed; paraphrase kept, which both wordings support. Reopen the full GAO PDF to restore a quote."),
+ "92": dict(claim="Section 8: PREPA manages 25 federally funded projects worth about $3.87 billion; four show FEMA 'Approved' status and a fifth, Guajataca Dam, 'Phase I Approved' by Aug. 31, 2026; reimbursed $88.0 million; 17 of 21 dated projects pushed back 14 months on average in six months.", fix="'FEMA had approved five' overstated: only rows 18, 19, 24 and 25 read 'Approved'; row 15 (Guajataca) reads 'Phase I Approved'. Text now says four, plus the first phase of a fifth."),
+ "85": dict(fix="Executive summary now says four of 25 show full approval and a fifth an approved first phase."),
+ "115": dict(claim="Amendment needs two thirds of each chamber and voters, three quarters to share the general ballot; as sworn in January 2025, Senate 28 (PNP 19, PPD 5, PIP 2, Proyecto Dignidad 1, independent 1) and House 53, including one PIP seat added under the minority clause (PNP 36, PPD 13, PIP 3, Proyecto Dignidad 1); no change found through November 2026; two thirds is 19 and 36, so the governing party has exactly the votes needed, none to spare; three quarters 21 and 40; earliest general ballot November 2028; Congress not bound (Aurelius).", urls=CLAR + ";" + BALLOTPR + ";" + "https://www.supremecourt.gov/opinions/19pdf/18-1334_new_fd9g.pdf;https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Derechos%20Civiles/CONST/CONST.pdf", best=CLAR, loc="Claridad, Jan. 8, 2025 (House 36 PNP, 13 PPD, 1 PD, 3 PIP; Senate 19 PNP, 5 PPD, 2 PIP, 1 PD, independent Eliezer Molina); Periódico Visión, Jan. 2, 2025 (minority clause seat); House roster on Wikipedia citing camara.pr.gov as of April 26, 2026", fix="'Exactly two thirds' was arithmetically loose (36 of 53 is 67.9%); now 'exactly the number of seats two thirds requires.' The first audit's 35 was wrong; 36 confirmed by two January 2025 press reports and the April 2026 roster. Changes after April 2026 not independently confirmed, so the text adds that one defection or absence leaves the party short, which is true either way. Claridad added as a source."),
+}
+
 def rows():
     out = []
     for (n, claim, nums, urls, status, kind, best, loc, ev, fix, calc, exp) in R + EXTRA + EXTRA2:
         if n in DROP2: continue
-        for pt, tag in ((PATCH.get(n, {}), AUD), (PATCH2.get(n, {}), AUD2)):
+        for pt, tag in ((PATCH.get(n, {}), AUD), (PATCH2.get(n, {}), AUD2), (PATCH3.get(n, {}), AUD3)):
             claim = pt.get("claim", claim); nums = pt.get("numbers", nums); urls = pt.get("urls", urls)
             best = pt.get("best", best); loc = pt.get("loc", loc); status = pt.get("status", status)
             if "fix" in pt: fix = (fix + " " if fix else "") + tag + pt["fix"]

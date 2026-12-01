@@ -163,39 +163,8 @@
     }
     .display.math{display: block; text-align: center; margin: 0.5rem auto;}
   </style>
-  <style>
-  :root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5b5b57;--rule:#d9d5cc;--accent:#1f5f5b;--th:#efebe3;--zebra:#f5f2ec}
-  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161615;--fg:#e8e6e1;--muted:#a9a69e;--rule:#3a3935;--accent:#7fc4bd;--th:#24231f;--zebra:#1c1b19}}
-  :root[data-theme="dark"]{--bg:#161615;--fg:#e8e6e1;--muted:#a9a69e;--rule:#3a3935;--accent:#7fc4bd;--th:#24231f;--zebra:#1c1b19}
-  html{background:var(--bg);color:var(--fg)}
-  body{margin:0 auto;max-width:46rem;padding:3rem 1rem 4rem;font:17px/1.6 Georgia,"Iowan Old Style","Times New Roman",serif;hyphens:none;overflow-wrap:break-word;background:var(--bg)}
-  h1{font-size:2.1rem;line-height:1.2;margin:0 0 .6rem}
-  h2{font-size:1.4rem;margin:2.6rem 0 .6rem;padding-top:.6rem;border-top:2px solid var(--accent)}
-  h3{font-size:1.1rem;margin:1.8rem 0 .4rem}
-  h1+p em{color:var(--muted)}
-  a{color:var(--accent)}
-  code{font-size:.85em;background:var(--th);padding:0 .25em;border-radius:3px}
-  .tablewrap{overflow-x:auto;margin:1.2rem 0}
-  table{border-collapse:collapse;width:100%;font:14px/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
-  th,td{border-bottom:1px solid var(--rule);padding:.4rem .5rem;text-align:left;vertical-align:top}
-  th{background:var(--th);font-weight:600}
-  tbody tr:nth-child(even){background:var(--zebra)}
-  p strong:first-child{color:var(--accent)}
-  .part{margin:3.2rem 0 0;font:600 .85rem/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
-  .part+h2{margin-top:.4rem}
-  #toc ol{list-style:none;padding:0;margin:1rem 0}
-  #toc li{margin:.15rem 0}
-  #toc li.toc-part{margin:1.1rem 0 .3rem;font:600 .8rem/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
-  #toc a{display:flex;gap:.4rem;color:var(--fg);text-decoration:none}
-  #toc .lead{flex:1;border-bottom:1px dotted var(--rule);margin-bottom:.35em}
-  #toc .pg{min-width:1.6em;text-align:right;color:var(--muted)}
-  @media screen{#toc .lead,#toc .pg{display:none}}
-  @media print{.part{break-before:page}#toc a{color:var(--fg)}h2#executive-summary{break-before:page}h2#contents{break-before:page;border-top:0}#toc li{margin:.05rem 0}#toc li.toc-part{margin:.8rem 0 .2rem}body{max-width:none;font-size:11pt;padding:0}h2{break-after:avoid;page-break-after:avoid}table{font-size:8.5pt}tr{break-inside:avoid}a{color:inherit;text-decoration:none}}
-
-  </style>
 </head>
 <body>
-
 <h1 id="luma-se-va-ahora-qué-hacemos">LUMA se va, ¿ahora qué
 hacemos?</h1>
 <p><em>Cambiar un contratista por otro no va a prender la luz. Lo que
@@ -461,7 +430,8 @@ los Puertos de Ponce porque el traspaso de los activos del puerto no
 estaba completo cuando pasó María (<a
 href="https://www.fema.gov/appeal/legal-responsibility-59">FEMA</a>).
 Cambiar de operador, en cambio, no ha parado el dinero: LUMA opera la
-red desde 2021 mientras la AEE sigue siendo la dueña ante FEMA (<a
+red desde 2021 mientras la AEE sigue siendo la dueña de la red y la que
+recibe el dinero de FEMA (<a
 href="https://www.gao.gov/assets/gao-26-107772.pdf">GAO</a>).</p>
 <p>La conclusión es sencilla. El traspaso de la red debe tomar efecto
 solo cuando FEMA y la oficina de reconstrucción, COR3, lo aprueben por
@@ -499,17 +469,19 @@ Chance</a>). No hay que botar a Genera el mismo año que a LUMA y
 arriesgarnos a otro apagón general, pero hay que tener el plan
 listo.</p>
 <h2 id="lo-que-todavía-no-sé">Lo que todavía no sé</h2>
-<p>No he podido leer la guía general de FEMA que aplica a María, y no he
-encontrado un solo caso de una compañía eléctrica que cambiara de dueño
-con proyectos de FEMA abiertos. Si FEMA dice que no, el orden cambia: la
-AEE se queda con el título hasta que cierre la quiebra, y por ahora solo
-cambia el operador. Tampoco he podido leer las cláusulas del contrato de
-los bonos de 1974 sobre vender la red, y un abogado de quiebras tiene
-que revisar esta ruta antes de que nadie la dé por hecha. Y una ley no
-amarra a la próxima Legislatura: el voto obligatorio de los miembros de
-interés público que el Supremo hizo valer se eliminó en 2017 y volvió en
-2018, las dos veces por ley simple. Si usted sabe de esto, sobre todo si
-ha trabajado con FEMA o con COR3, quiero oírle.</p>
+<p>Leí la guía general de FEMA que aplica a María, y no tiene una regla
+para pasar una compañía eléctrica entera a un dueño nuevo con obras
+abiertas. Tampoco he encontrado un solo caso de una compañía eléctrica
+que cambiara de dueño con proyectos de FEMA abiertos. Si FEMA dice que
+no, el orden cambia: la AEE se queda con el título hasta que cierre la
+quiebra, y por ahora solo cambia el operador. Leí las cláusulas del
+contrato de los bonos de 1974 sobre vender la red, pero mi lectura no es
+la de un juez, y un abogado de quiebras tiene que revisar esta ruta
+antes de que nadie la dé por hecha. Y una ley no amarra a la próxima
+Legislatura: el voto obligatorio de los miembros de interés público que
+el Supremo hizo valer se eliminó en 2017 y volvió en 2018, las dos veces
+por ley simple. Si usted sabe de esto, sobre todo si ha trabajado con
+FEMA o con COR3, quiero oírle.</p>
 <h2 id="por-qué-importa">Por qué importa</h2>
 <p>Esto va a tener oposición, y con dinero. En Maine, en 2023, los
 votantes rechazaron por más de dos a uno una compañía eléctrica de los

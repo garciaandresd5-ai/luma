@@ -46,12 +46,22 @@ PATCH2 = {
  "18": dict(claim="Potential FEMA mitigation money expires September 2027 if not obligated; LUMA transition ends late November 2027; revolving fund ends June; bankruptcy open since 2017; board offered $3,000 million, bondholders near $12,000 million.", fix="Was 'puede empezar a vencer'; GAO says it expires."),
 }
 
+AUD3 = "Third audit Dec. 1, 2026: "
+CLAR = "https://claridadpuertorico.com/juramenta-la-asamblea-legislativa/"
+PATCH3 = {
+ "11": dict(numbers="19;28;36;53;2025", claim="An amendment needs two thirds of each chamber and a referendum; the PNP alone has exactly the seats two thirds requires, 19 of 28 senators and 36 of 53 representatives, as sworn in January 2025 (no change found through November 2026); one absence or defection leaves it short; three quarters needed to go on the general election ballot.", urls=CLAR + ";" + BALLOT, fix="'Exactamente esas dos terceras partes' was arithmetically loose and dated to Ballotpedia only; now 'exactamente los escaños que hacen falta', dated to the January 2025 swearing in, with Claridad added and a sentence that one absence leaves the party short, true either way."),
+ "18": dict(numbers="2027;2017;3,000;12,000;30", fix="'El fondo rotatorio vence en junio' now gives the date, June 30, 2027."),
+}
+
 def rows():
     out = []
     for (n, c, nums, urls, st, k, b, loc, ev, fx, calc, exp) in R:
         pt = PATCH2.get(n, {})
         c = pt.get("claim", c); nums = pt.get("numbers", nums); urls = pt.get("urls", urls)
         if "fix" in pt: fx = (fx + " " if fx else "") + AUD2 + pt["fix"]
+        p3 = PATCH3.get(n, {})
+        c = p3.get("claim", c); nums = p3.get("numbers", nums); urls = p3.get("urls", urls)
+        if "fix" in p3: fx = (fx + " " if fx else "") + AUD3 + p3["fix"]
         out.append({"id": f"SUB2-{n}", "doc": DOC, "line": "", "claim": c, "numbers": nums, "doc_urls": urls,
              "status": st, "source_kind": k, "best_source": b, "locator": loc, "evidence_note": ev,
              "fix": fx, "checked_on": D, "calc": calc, "expected": exp})

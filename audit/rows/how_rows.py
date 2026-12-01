@@ -157,6 +157,12 @@ PATCH2 = {
 }
 
 
+AUD3 = "Third audit Dec. 1, 2026: "
+CLAR = "https://claridadpuertorico.com/juramenta-la-asamblea-legislativa/"
+PATCH3 = {
+ "55": dict(claim="As sworn in January 2025, with no change found through November 2026: Senate 28: PNP 19, PPD five, PIP two, Proyecto Dignidad one, one independent; House 53 including one PIP minority clause seat: PNP 36, PPD 13, PIP three, Dignidad one; PNP has exactly the seats two thirds requires (19 and 36), none to spare; Primera Hora Jan. 3, 2025; Metro Jan. 14, 2025.", numbers="2025;2026;28;19;53;36;13;3;14;8", urls=CLAR + ";" + BALLOT + ";" + PH25 + ";" + MET25, best=CLAR, loc="Claridad, Jan. 8, 2025; House roster as of April 26, 2026", fix="Senate was given as 'two independents'; it is one Proyecto Dignidad and one independent (Eliezer Molina). 'Exactly the two thirds' reworded; one defection or absence leaves the party short."),
+}
+
 def rows():
     out = []
     for (n, c, nums, urls, st, k, b, loc, ev, fx, calc, exp) in R:
@@ -164,6 +170,9 @@ def rows():
         c = pt.get("claim", c); nums = pt.get("numbers", nums); urls = pt.get("urls", urls)
         b = pt.get("best", b); loc = pt.get("loc", loc)
         if "fix" in pt: fx = (fx + " " if fx else "") + AUD2 + pt["fix"]
+        p3 = PATCH3.get(n, {})
+        c = p3.get("claim", c); nums = p3.get("numbers", nums); urls = p3.get("urls", urls); b = p3.get("best", b); loc = p3.get("loc", loc)
+        if "fix" in p3: fx = (fx + " " if fx else "") + AUD3 + p3["fix"]
         out.append({"id": f"HOW-{n}", "doc": DOC, "line": "", "claim": c, "numbers": nums, "doc_urls": urls,
              "status": st, "source_kind": k, "best_source": b, "locator": loc, "evidence_note": ev,
              "fix": fx, "checked_on": D, "calc": calc, "expected": exp})
