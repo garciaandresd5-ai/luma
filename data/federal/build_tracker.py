@@ -259,12 +259,37 @@ def charts(prepa_rows: list[dict], luma_rows: list[dict]) -> None:
     plt.close(fig)
 
 
+def causes(luma_rows: list[dict]) -> dict:
+    """Group LUMA's fiscal 2026 unspent federal budget by the cause LUMA gives for each program."""
+    with open(SRC / "luma_program_causes.csv", newline="") as f:
+        cause = {r["program"]: r for r in csv.DictReader(f)}
+    groups: dict[str, dict] = {}
+    for r in luma_rows:
+        c = cause.get(r["program"])
+        if not c or r["unspent_musd"] <= 0:
+            continue
+        g = groups.setdefault(c["cause_group"], {"cause_group": c["cause_group"], "unspent_musd": 0.0, "programs": []})
+        g["unspent_musd"] = round(g["unspent_musd"] + r["unspent_musd"], 1)
+        g["programs"].append(r["program"])
+    rows = sorted(groups.values(), key=lambda g: -g["unspent_musd"])
+    for g in rows:
+        g["programs"] = "; ".join(g["programs"])
+    write(OUT / "luma_underspend_by_cause.csv", rows)
+    gross = sum(g["unspent_musd"] for g in rows)
+    out = {"cause_gross_unspent": round(gross, 1)}
+    for g in rows:
+        key = g["cause_group"].replace(" ", "_")
+        out[f"cause_{key}"] = g["unspent_musd"]
+        out[f"cause_{key}_pct"] = round(100 * g["unspent_musd"] / gross, 1)
+    return out
+
+
 def main() -> None:
     p_rows, p_sum = prepa()
     l_rows, l_sum = luma()
     write(OUT / "prepa_projects.csv", p_rows)
     write(OUT / "luma_programs.csv", l_rows)
-    summary = {**p_sum, **l_sum}
+    summary = {**p_sum, **l_sum, **causes(l_rows)}
     (OUT / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")
     charts(p_rows, l_rows)
     for k, v in summary.items():

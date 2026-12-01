@@ -28,5 +28,16 @@
   "luma_big_programs": 9,
   "luma_big_under25": 4,
   "luma_big_under25_budget": 429.29999999999995,
-  "luma_big_under25_spent": 69.0
+  "luma_big_under25_spent": 69.0,
+  "cause_gross_unspent": 645.5,
+  "cause_waiting_for_FEMA_obligation": 339.0,
+  "cause_waiting_for_FEMA_obligation_pct": 52.5,
+  "cause_project_list_cut_and_reprioritized": 253.1,
+  "cause_project_list_cut_and_reprioritized_pct": 39.2,
+  "cause_no_longer_eligible": 21.8,
+  "cause_no_longer_eligible_pct": 3.4,
+  "cause_execution": 16.6,
+  "cause_execution_pct": 2.6,
+  "cause_historic_preservation_dispute": 15.0,
+  "cause_historic_preservation_dispute_pct": 2.3
 }
