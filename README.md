@@ -33,6 +33,9 @@ Investigación y borradores sobre la salida de LUMA Energy de la red eléctrica 
 - `supreme_court_opinion.md` es la lectura completa de 2026 TSPR 118, con citas exactas.
 - `pr100_lipa_queremossol.md` cubre el informe final de PR100 con cifras en dólares, los informes de la comisión de LIPA (sin abrir; se usaron fuentes secundarias) y Queremos Sol (el sitio vivo es queremossolpr.org).
 
+**Quiebra de la AEE** (`research_notes/Quiebra de la AEE y el fideicomiso/`):
+- `title_iii_and_the_trust.md` explica cómo el Título III limita el fideicomiso y propone crearlo dentro del plan de ajuste, al 1 de diciembre de 2026.
+
 ## Decisiones tomadas
 
 - El argumento central es un Fideicomiso Eléctrico: público, sin fines de lucro y fuera del Gobierno, "como una Reserva Federal para la red".
@@ -55,4 +58,5 @@ Investigación y borradores sobre la salida de LUMA Energy de la red eléctrica 
   - "la declaración de nulidad no es un evento de terminación";
   - la cita corregida de la disidente;
   - la cita oficial, 2026 TSPR 118.
+- Pregunta para un abogado de quiebras: ¿qué dicen las cláusulas del Trust Agreement de 1974 sobre vender o traspasar el sistema, y puede el plan de ajuste nombrar al fideicomiso dueño de la red libre del gravamen?
 - La lista de búsquedas para la biblioteca de BC está en el chat. La versión resumida está en "Lo que te toca buscar a ti" del esquema v2.
