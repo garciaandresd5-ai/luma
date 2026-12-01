@@ -1,0 +1,344 @@
+# After LUMA: who should own Puerto Rico's grid, and what it would cost
+
+*A policy report on the transition ordered by the Supreme Court of Puerto Rico, the case for a public trust as the grid's owner, and the steps and dates that decide whether it works.*
+
+Dec. 1, 2026. This report expands the op ed "LUMA se va, ¿ahora qué hacemos?". Every number and link in this report has a row in the public claims ledger, `audit/claims.csv`, and the report passes the ledger's strict check. Our own arithmetic is labeled as ours and can be rerun.
+
+## Executive summary
+
+**The court bought time, not a solution.** On Nov. 25, 2026, the Supreme Court of Puerto Rico voided the 2022 extension of LUMA's contract and gave the parties one year to make the transition. No successor is lined up, and the Oversight Board said a year earlier that it knew of no company seeking to replace LUMA.
+
+**Puerto Ricans pay nearly twice the U.S. rate and spend about 18 times as long without power.** The residential rate for October to December 2026 is 33.86 cents per kilowatt hour against a U.S. average of 18.3. In 2025 the average customer lost power for 36 hours outside major events, against about two hours on the mainland. An 800 kilowatt hour bill now takes about 13% of the median household's income, more than twice the 6% that energy researchers call a high burden.
+
+**The failures follow incentives, not names.** Three groups have run the grid, and each did what it was rewarded for. Politicians froze the base rate from 1989 to 2015 and paid the difference with debt. Contractors gained leverage every time they absorbed the workforce, systems and records, which is why LUMA now claims about $1.3 billion to leave. Bondholders hold a lien on the grid's net revenues and can ask for a receiver to run it for them. Changing contractors changes none of this.
+
+**We propose a public trust as the grid's owner, created in the bankruptcy plan.** The Puerto Rico Electric Trust would hold title to the transmission and distribution system for present and future customers, with a board the governor cannot control, a short and narrow contract with a private operator, a standby public operator ready to take over, and the Energy Bureau still setting rates. It must be a public body, not a private charity, to keep FEMA money flowing.
+
+**The trust is a governance reform, not a rate cut.** On our model it saves about $892.5 million over 10 years against a new private operator, about $4.60 a month on an 800 kilowatt hour bill, or 1.7% of the rate. A return to PREPA looks about $136 million cheaper on paper because it skips the trust's board and elections. The case for the trust is that it is harder to capture and safer for federal money.
+
+**Federal money is the bigger risk.** FEMA has paid out about $2.7 billion of the $11.1 billion it obligated for the grid, and most of $7.6 billion in mitigation money can expire in September 2027. Each $1 billion lost and refinanced through rates would cost about $3.26 a month on an 800 kilowatt hour bill for 30 years. A transition that stalls federal projects costs more than any choice of owner can save.
+
+**The bankruptcy decides the order of everything.** The bond contract lets a public body take over system property only if it also takes on PREPA's bond obligations, and lets holders of a quarter of the bonds demand a receiver. A bankruptcy plan can move the grid free of the old debt; an ordinary law cannot. The Oversight Board's $3 billion offer would add about 1.1 to 1.3 cents per kilowatt hour if paid entirely from rates, and the bondholders' $12 billion figure about 4.5 to 5.1 cents. The trust only works with a settlement near the low end.
+
+**Five actions cannot wait.** Ask FEMA and the island's recovery office, COR3, for written approval of a transfer now. Negotiate LUMA's exit under the court's supervision, with pay tied to handing over data and systems. Pass the trust's law with votes from more than one party, effective when the bankruptcy plan takes effect. Confirm a plan the bill can carry before September 2027. And start separating the fuel supplier from the plant operator.
+
+## 1. The decision and the clock
+
+The question in front of Puerto Rico is narrow and urgent: who will own and run the transmission and distribution grid when LUMA leaves, and how to get there without losing federal money or handing the grid to creditors.
+
+Three dates frame the answer. The court's one year transition runs to about Nov. 25, 2027 ([Supreme Court of Puerto Rico, 2026 TSPR 118](https://dts.poderjudicial.pr/ts/2026/2026tspr118.pdf)). FEMA's hazard mitigation money for the grid can begin to expire in September 2027 ([GAO-26-107772](https://files.gao.gov/reports/GAO-26-107772/index.html)). And PREPA's bankruptcy, open since July 2, 2017, has no confirmed plan; the Oversight Board's executive director said on Nov. 12, 2026 that a resolution this year was unlikely ([El Nuevo Día](https://www.elnuevodia.com/negocios/economia/notas/robert-mujica-poco-probable-resolver-este-ano-la-quiebra-de-la-aee/)).
+
+The court's reasons matter for what comes next. It voided the extension in part because it lacked the vote of the independent members of PREPA's board, whom it described as holding a veto, and it said the voiding "no es un evento de terminación" under the contract. The first point shows that independent governance can be enforced in court. The second leaves open how much, if anything, Puerto Rico owes LUMA on the way out.
+
+This report does not take a position on generation in detail, on pensions, or on how to restructure the debt itself. It asks what kind of owner the grid needs, what that owner would cost, and in what order the steps have to happen.
+
+## 2. The system in numbers
+
+### What customers pay
+
+The rate set for October to December 2026 is 33.86 cents per kilowatt hour, a record, after the Energy Bureau approved an increase of 5.28 cents driven by fuel costs ([AP via Fortune, Oct. 2, 2026](https://fortune.com/2026/10/02/puerto-rico-electric-bills-record-high/)). More than 17 cents of the rate is the fuel charge, and about three of those cents recover fuel costs that were not billed earlier ([Energy Bureau order, Sept. 30, 2026](https://energia.pr.gov/wp-content/uploads/sites/7/2026/09/20260930-MI20200001-Resolucion-y-Orden.pdf)). In other words, about half of every kilowatt hour pays for imported fuel, a cost no grid operator controls.
+
+**Table 1. What an 800 kilowatt hour bill costs and what it takes from a household**
+
+| Measure | Value | Source |
+|---|---|---|
+| Residential rate, October to December 2026 | 33.86 cents per kWh | AP, citing the Energy Bureau |
+| U.S. residential average | 18.3 cents per kWh | AP, citing EIA |
+| Puerto Rico rate as a multiple of the U.S. average | 1.85 | Our arithmetic |
+| Fuel charge within the rate | more than 17 cents | Energy Bureau, Sept. 30, 2026 |
+| 800 kWh monthly bill, October to December 2026 | $270.86 | Primera Hora |
+| Same bill over a year | $3,250.32 | Our arithmetic |
+| Median household income, 2019 to 2023 | $25,096 | Census Bureau |
+| Yearly bill as a share of median income | 12.95% | Our arithmetic |
+| Share of income that researchers call a high energy burden | more than 6% | ACEEE |
+| Median U.S. household spending on all home energy | 3.1% of income | ACEEE |
+
+Sources: [AP via Fortune](https://fortune.com/2026/10/02/puerto-rico-electric-bills-record-high/); [Energy Bureau](https://energia.pr.gov/wp-content/uploads/sites/7/2026/09/20260930-MI20200001-Resolucion-y-Orden.pdf); [Primera Hora](https://www.primerahora.com/noticias/puerto-rico/notas/de-cuanto-es-el-aumento-de-la-factura-de-la-luz-a-partir-de-este-jueves/); [Census Bureau, May 28, 2025](https://www.census.gov/library/stories/2025/05/puerto-rico-community-survey.html); [ACEEE, September 2020, pp. ii and iii](https://www.energy.gov/sites/default/files/2023-05/Attachment%20J%20-%20ACEEE%2C%20How%20High%20are%20Household%20Energy%20Burdens.pdf).
+
+Two cautions apply. The 800 kilowatt hour bill is the reference the press and the Energy Bureau use, not the average household's use, and many homes use less. And the income figure is a five year survey average in 2023 dollars, set against a 2026 bill. Even so, the gap is wide. A household at the median that used 800 kilowatt hours would spend about twice the share that defines a high burden, and about four times what the median U.S. household spends on all of its home energy. More than 40% of Puerto Ricans live in poverty, according to the same AP report.
+
+### What customers get
+
+The Energy Information Administration now reports Puerto Rico's reliability numbers, and they can be set beside the states'. They are not close.
+
+**Table 2. Hours without power per customer, 2025**
+
+| Place | Outage minutes, not counting major events | Interruptions per customer, not counting major events | Outage minutes, all events |
+|---|---|---|---|
+| Puerto Rico | about 2,160 | almost 16 | about 3,540 |
+| United States | 120.8 | 1.053 | 262.6 |
+| Florida | 63.4 | 0.777 | 70.5 |
+| Hawaii | 187.5 | 1.636 | 282.1 |
+| Maine | 191.7 | 1.834 | 363.4 |
+| Louisiana | 218.9 | 2.02 | 269.5 |
+| West Virginia | 498.1 | 2.463 | 1,013.2 |
+
+Sources: [EIA, Aug. 10, 2026](https://www.eia.gov/todayinenergy/detail.php?id=67926) for Puerto Rico, reported as 36 hours outside major events and 23 more from major events, converted to minutes by us; [EIA Electric Power Annual, Table 11.1](https://www.eia.gov/electricity/annual/html/epa_11_01.html) and [Table 11.3](https://www.eia.gov/electricity/annual/html/epa_11_03.html) for the states.
+
+On these numbers, the average Puerto Rico customer spent about 18 times as long in the dark as the average U.S. customer in 2025, outside major events, and lost power about 15 times as often. Puerto Rico's hours rose 19% from 2024, and the frequency of interruptions outside major events has doubled since 2021 ([EIA](https://www.eia.gov/todayinenergy/detail.php?id=67926)). West Virginia, the worst state in the table, lost about a quarter of Puerto Rico's hours.
+
+How the regulator measures reliability matters for what any new contract pays for. The reliability numbers LUMA reports to the Energy Bureau follow the industry standard but leave out major event days and 12 kinds of outage, including every kind of load shedding caused by a shortage of generation ([Energy Bureau order, April 2, 2026, pp. 5 and 6](https://energia.pr.gov/wp-content/uploads/sites/7/2026/04/20260402-MI20190007-Resolution-and-Order.pdf)). The Bureau ordered LUMA in April to also report generation, unadjusted and all in measures. LUMA has resisted the new ones, arguing that generation "is the sole responsibility of individual generators and not LUMA's" ([LUMA filing, July 20, 2026, p. 4](https://energia.pr.gov/wp-content/uploads/sites/7/2026/07/20260720-MI20190007-Motion-Submitting-the-Quarterly-Report-on-System-Data-for-April-Through-June-2026.pdf)). In September the Bureau demanded four years of data on one consistent basis, "both before and after all exclusions" ([Energy Bureau order, Sept. 8, 2026](https://energia.pr.gov/wp-content/uploads/sites/7/2026/09/20260908-MI20190007-Resolution-and-Order-LUMA.pdf)). Any successor contract should pay on what customers actually experience, with the operator's share separated from the plants' share, not on a figure that excludes most of the outages people talk about.
+
+### Where the outages come from
+
+Not all of this is the grid operator's fault, and a fair diagnosis has to say so. The Energy Bureau calculates that Puerto Rico will fall short of generation 32.5 days a year, against an industry standard of 0.1 ([Energy Bureau rate order, April 15, 2026](https://energia.pr.gov/wp-content/uploads/sites/7/2026/04/20260415-AP20230003-Final-Resolution-and-Order.pdf)). That shortfall is the plants, run by Genera since 2023. In June 2026 load shedding cut service to 205,778 customers ([La Perla del Sur](https://www.periodicolaperla.com/actualidad/relevos-de-carga-dejaron-a-mas-de-200-mil-clientes-sin-servicio/)).
+
+The islandwide blackout of April 16, 2025 was different. The Energy Bureau's final report of Sept. 21, 2026, most of it still confidential, traced it to a tree on a line and a breaker that failed to clear the fault because rodents had damaged its control cable ([NotiCel](https://noticel.com/en/ultima-hora/20261015/el-apagon-de-semana-santa-fue-provocado-por-fallas-en-el-mantenimiento-de-luma/)). That is maintenance, and maintenance is the operator's job.
+
+The lesson for the choice of owner is that the grid's owner cannot fix the plants, and a new grid operator will not end load shedding. What the owner can fix is whether maintenance gets done, whether federal money gets spent and whether someone answers for it.
+
+### Rooftops already carry part of the load
+
+Puerto Ricans have built a second power system on their own roofs. At the end of 2025 there were 1,456 megawatts of rooftop solar on 191,929 systems, about 20% of the island's generating capacity and more than all of its natural gas capacity, and 171,372 customers had batteries with 2,864 megawatt hours of storage ([EIA, April 2, 2026](https://www.eia.gov/todayinenergy/detail.php?id=67406)). A new owner inherits a grid whose customers are also its suppliers, which changes what a good board looks like.
+
+### Federal money is arriving slowly
+
+**Table 3. Federal grid money obligated and spent**
+
+| Measure | Amount | Share | Source |
+|---|---|---|---|
+| FEMA money obligated for the grid | $11.1 billion | | GAO |
+| Of which disbursed | about $2.7 billion | 24% | GAO; share is our arithmetic |
+| FEMA hazard mitigation money for the grid | $7.6 billion | | GAO |
+| Of which obligated as of December 2025 | $661 million | 8.7% | GAO; share is our arithmetic |
+| LUMA's federally funded spending budget, fiscal 2025 | $1,207.2 million | | LUMA annual report |
+| Of which spent | $684.1 million | 56.7% | LUMA annual report; share is our arithmetic |
+
+Sources: [GAO-26-107772](https://files.gao.gov/reports/GAO-26-107772/index.html); [GAO highlights](https://www.gao.gov/assets/gao-26-107772-highlights.pdf); [LUMA fiscal 2025 annual report, financial performance](https://energia.pr.gov/wp-content/uploads/sites/7/2025/10/20251028-MI20210004-Motion-Subm-Luma-Annual-Report.pdf).
+
+These are the most important numbers in this report. The money exists. Spending it is the bottleneck, and the mitigation money has a deadline. A transition that disrupts the teams, files and approvals behind these projects would cost Puerto Rico far more than any operator fee.
+
+## 3. Why the grid keeps failing: three sets of hands
+
+An economist looks at incentives before faces. Three groups have held the grid, and each did what its position rewarded.
+
+### The parties
+
+For a politician, raising the electric rate before an election is self defeating, so it was not raised. The base rate stayed frozen from 1989 to 2015 while costs rose, and the difference was paid with borrowed money ([Energy Bureau, June 30, 2023](https://energia.pr.gov/wp-content/uploads/sites/7/2023/06/20230630-AP20230003-Resolution-and-Order.pdf)). That debt is what the island is now fighting over in bankruptcy court. Free power and other payments in lieu of taxes to municipalities cost PREPA $261 million in 2013 alone ([Tribuna PR](https://www.tribunapr.com/2015/02/03/bajo-lupa-senatorial-contribucion-en-lugar-de-impuestos-de-aee-municipios.html)).
+
+The law tried to prevent this. PREPA's own charter, from 1941, makes it a corporation separate and independent from the government ([Act 83, English text](https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2-ingles/83-1941.pdf)). It did not hold. The Legislature rewrote PREPA's board by ordinary law in 2014, 2016 and 2019 ([the 2019 reform](https://www.lexjuris.com/lexlex/leyes2019/lexl2019017.htm)). The independent board resigned en bloc on July 12, 2018, saying political interests were being put above the public's ([Telemundo PR](https://www.telemundopr.com/noticias/destacados/Renuncian-todos-los-miembros-de-la-Junta-de-Gobierno-de-la-AEE--488020941.html)). The required vote of the public interest members, the same rule the Supreme Court enforced in November, was repealed in 2017 and restored in 2018, both times by simple statute. Even the board seat that customers elect has been empty since March 2024, because PREPA asked for $1.06 million to run the election and the Energy Bureau approved $212,447 ([El Vocero](https://www.elvocero.com/gobierno/pendiente-nombramiento-de-representantes-de-consumidores-en-la-aaa-y-aee/article_5c1530ea-40a3-40a2-b068-de1c3275ba9b.html)).
+
+The pattern is not unique to Puerto Rico. The Tennessee Valley Authority's board had no protection against removal, and in 2025 the president's dismissals left it without a quorum ([WBIR](https://www.wbir.com/article/news/local/tva-without-quorum-needed-to-do-business-following-latest-firing-board-chairman/51-6cb7381a-92e1-4b3d-af43-209ef238a2ae)). Independence written in one law can be unwritten in the next.
+
+### The contractors
+
+Every time Puerto Rico handed over the grid, it also handed over the workforce, the systems and the knowledge, to LUMA in 2021 and to Genera for the plants in 2023. The more the contractor knows and the less the owner knows, the more it costs to replace the contractor. Economists call this a holdup problem. It is why LUMA now claims about $1.3 billion to leave ([San Juan Daily Star](https://www.sanjuandailystar.com/post/luma-argues-before-high-court-that-voiding-extension-would-cost-1-3-billion)), even though the government says about 70% of that figure has nothing to do with the transition ([San Juan Daily Star](https://www.sanjuandailystar.com/post/gov-t-rejects-luma-s-1-3-billion-cost-estimate-says-70-is-unrelated-to-transition)). On Dec. 26, 2025, the Oversight Board said it knew of no company seeking to replace LUMA ([San Juan Daily Star](https://www.sanjuandailystar.com/post/fiscal-board-no-known-candidates-to-replace-luma)). When there is one candidate, the candidate sets the price.
+
+### The creditors
+
+PREPA's bondholders hold a lien on the grid's net revenues ([First Circuit, 2024](https://www.ca1.uscourts.gov/sites/ca1/files/opnfiles/23-1737P-01A.pdf)), and their 1974 trust agreement defines revenues as money PREPA receives from its "ownership or operation of the System" and binds PREPA's successors ([Trust Agreement](https://energia.pr.gov/wp-content/uploads/sites/7/2026/02/20260123-SREAEEs-Legal-Brief-Exhibit-A-Trust-Agreement.pdf)). They want to be paid as much as possible, which is natural, and the contract gives them the tools. PREPA promised to set rates high enough to cover operating costs plus 120% of the next year's debt service, and holders of 10% of the bonds can direct the trustee to sue to force a rate increase (Section 502). A proceeding to adjust PREPA's debts under federal law is itself an event of default (Section 802), and on the written request of holders of 25% of the bonds the trustee is required to seek a receiver for the system (Section 804). The bankruptcy stay holds these remedies back for now. If the bankruptcy collapses without a plan, that door opens; the First Circuit held in 2018 that the bankruptcy court may let bondholders go through it ([First Circuit, 2018](https://www.ca1.uscourts.gov/sites/ca1/files/opnfiles/17-2079P-01A.pdf)). A receiver would run the grid to pay them. A grid run for a creditor is not a grid run for its customers.
+
+The conclusion of this section is the core of the report. Neither another contractor nor the old PREPA solves the problem, because both leave control with someone who does not bear the consequences.
+
+## 4. What LUMA's exit costs: reading the contract
+
+The 2020 operation and maintenance agreement is public ([LUMA contract, docs.pr.gov](https://docs.pr.gov/files/P3-PublicaPrivadas/Projects/Projects/TD%20-%20LUMA/OM%20Agreement/executed-consolidated-om-agreement-td.pdf)). Its exit terms are lopsided, and any successor contract should be written to avoid repeating them.
+
+**The term.** The agreement runs to the 15th anniversary of the date LUMA began service, unless extended or terminated earlier (Section 2.3(a)).
+
+**What PREPA owes LUMA on certain exits.** The operator termination fee equals one year's fixed fee plus the maximum incentive fee, in 2020 dollars, times a multiplier set in Annex XIII. Our earlier reading of the annex found the multiplier at 1.00 in contract years one through six, falling 0.05 a year to 0.50. The fee is owed only in listed cases, among them a Puerto Rico law that annuls or cancels the contract, confirmed by final judgment, and a sale of the grid (Section 14.6(c)). While PREPA is in Title III, the fee equals one year of the interim fee, $115 million in 2020 dollars, and is treated as an administrative expense of PREPA, which ranks ahead of bondholders (supplemental agreement, Section 3.3).
+
+**What LUMA owes PREPA if it fails.** The owner termination fee is $20 million in 2020 dollars in contract years one through five and $10 million after, adjusted for inflation, payable only if PREPA terminates for missed minimum performance thresholds or budget overruns (definition and Section 14.6(c)).
+
+**What the asymmetry means.** On our arithmetic, outside Title III in contract years four to six, the operator's fee for a cancellation by law would be about $125 million in 2020 dollars, $105 million in fixed fee plus $20 million in maximum incentive, before inflation. The operator's fee for failing would be $10 million to $20 million. A contract that charges the owner at least six times more for changing its mind than it charges the operator for failing does not discipline the operator. It disciplines the owner.
+
+**What the court left open.** The Supreme Court said the voiding of the extension "no es un evento de terminación." Whether any termination fee is owed, and whether LUMA's $143.3 million figure is right, is for the trial court. LUMA's figure is close to the $143.2 million interim fee the Energy Bureau approved for fiscal 2027 ([Energy Bureau rate order, ch. 6](https://energia.pr.gov/wp-content/uploads/sites/7/2026/04/20260415-AP20230003-Final-Resolution-and-Order.pdf)), which suggests LUMA is claiming one year of the interim fee adjusted for inflation. That is our inference.
+
+**What a successor contract should do differently.** Put a larger share of pay at risk; Long Island raised its operator's yearly compensation at risk from $10 million to $40 million after Tropical Storm Isaias in 2020 ([APPA](https://www.publicpower.org/periodical/article/lipa-pseg-long-island-reach-agreement-contract-reforms-response-tropical-storm-failures)). Make the owner's exit cost no higher than the operator's failure cost. Tie the last payments to the handover of data, systems and federal project files. And keep the term short, because, as José Gómez-Ibáñez argues, a contract that cannot be written completely loses its advantages quickly, and a grid in reconstruction is the hardest case to write completely (*Regulating Infrastructure*, Harvard University Press, 2003, pp. 13 and 36).
+
+## 5. The options
+
+We tested 10 ways to own and run the grid against seven constraints Puerto Rico actually faces: the bankruptcy, the Oversight Board and current law, federal money, politics, rates, reliability and the clock. The five that matter most are below. The ratings are our judgment from the evidence in this report and in our governance research.
+
+**Table 4. Five options scored against seven constraints**
+
+| Option | Bankruptcy | Board and law | Federal money | Politics | Rates | Reliability | Clock |
+|---|---|---|---|---|---|---|---|
+| New private operator under PREPA | Strong | Strong | Mixed | Mixed | Weak | Mixed | Weak |
+| Return to PREPA | Mixed | Weak | Mixed | Weak | Strong | Weak | Mixed |
+| Sale to an investor owned utility | Weak | Weak | Weak | Mixed | Weak | Mixed | Weak |
+| Islandwide cooperative or municipal utilities | Weak | Weak | Weak | Mixed | Mixed | Mixed | Weak |
+| Public trust as owner, with contracted and standby operators | Strong | Mixed | Mixed | Strong | Mixed | Mixed | Mixed |
+
+**A new private operator under PREPA** is what the Oversight Board's fiscal plan calls for, and it fits current law. On Nov. 26, 2026, the board said the system "debe ser administrado por un operador privado" ([El Nuevo Día](https://www.elnuevodia.com/negocios/economia/notas/enorme-incertidumbre-junta-fiscal-lanza-advertencia-ante-la-cancelacion-del-contrato-de-luma/)). But it repeats the holdup problem, and with no known bidders it is the slowest to deliver.
+
+**A return to PREPA** is cheapest on paper and the Oversight Board has called it "an unacceptable outcome and contrary to law and policy" ([San Juan Daily Star](https://www.sanjuandailystar.com/post/fiscal-board-no-known-candidates-to-replace-luma)). Its record is the reason: the frozen rates, the rewritten boards and the free power described above. PREPA also has no access to capital markets while its bankruptcy continues, and any savings it produces raise the net revenues on which bondholders hold a lien.
+
+**A sale** would need a new law, because the 2018 law that opened the system to private partners lets the grid be handled only through partnership contracts and declares PREPA's assets "the property of the People of Puerto Rico" ([Act 120 of 2018](https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2-ingles/120-2018.pdf)). It would also put an investor's return in the rate and fight the bondholders over the price. Ontario's budget watchdog found that selling 53% of Hydro One raised about C$9.2 billion but would "cost the Province $1.8 billion on a discounted cash flow basis" ([Financial Accountability Office of Ontario](https://fao-on.org/en/report/hydro-one-update/)).
+
+**An islandwide cooperative or a split into municipal utilities** has the strongest claim on participation and the weakest on time. Kauai's customers bought their utility in 2002 and have since cut the gap with Oahu's rates and passed 50% renewable power, but a cooperative of 1.5 million members and a purchase price set against the bondholders cannot be built in a year.
+
+**A public trust as owner** fits the bankruptcy best if it is created in the plan, and fits politics best if its board is designed against capture. It does not pass the Oversight Board test on its face, which is why the design below keeps private operation in the first term.
+
+## 6. The proposal: a public trust for the grid
+
+If the problem is that those who decide are not those who pay, the answer is an owner whose only duty runs to those who pay. That is what a trust is: an owner that cannot keep anything for itself, that must manage the asset for present and future beneficiaries, and that can be taken to court if it does not.
+
+### What a public trust is, in Puerto Rico law
+
+Puerto Rico already has the legal form. The *fondo público en fideicomiso* was used for the Children's Trust in 1999 and the Special Communities Trust in 2002 ([Act 173 of 1999](https://bvirtualogp.pr.gov/ogp/Bvirtual/LeyesOrganicas/PDF/173-1999.pdf); [Act 271 of 2002](https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Fideicomisos/271-2002.pdf)): a public body with its own legal personality, nonprofit, irrevocable and permanent. The island's trust law adds that a public purpose trust cannot be revoked, that a court redirects its assets if the purpose fails, and that people with a special interest can sue to enforce it ([Act 219 of 2012](https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Fideicomisos/219-2012.pdf)).
+
+But those two trusts carry a warning. Both were run by the governor's officials and appointees, and their money was tied to the Government Development Bank, whose debts were restructured under court approval in 2018. The legal form protected nothing once the board answered to the governor. The grid trust has to be designed against each of the three incentives in section 3.
+
+### The design, piece by piece
+
+**Table 5. The Puerto Rico Electric Trust in brief**
+
+| Part | Design | Why | Precedent |
+|---|---|---|---|
+| Owner | Public trust fund with its own legal personality, nonprofit and perpetual, holding title to the grid | A public body keeps the FEMA transfer path open; a private charity would not | Acts 173 of 1999 and 271 of 2002 |
+| Beneficiaries | Present and future customers; sole purpose safe, reliable, clean and affordable service at cost | Naming future customers forbids running down the grid to keep today's bill low | Vector's community trust in Auckland |
+| Board | Customer elected seats as the largest bloc, professional members from a published list, one worker seat; staggered terms longer than the governor's; removal only for cause after a hearing; pay set by formula | Against the parties | Golden State Energy, Guam, Maine's Pine Tree Power proposal |
+| Operator | Private operator chosen competitively under a contract narrower and shorter than LUMA's, with pay at risk | Fits the fiscal plan; limits holdup | Long Island after Isaias |
+| Standby | A public operator created in the same law, ready to take staff and systems if the contract fails or no one bids | Gives the owner a credible exit | California's Golden State Energy; Britain's DfT Operator |
+| Edge | A right for cooperatives and municipalities to own and run microgrids under Energy Bureau rules | Participation where it works best | Cooperativa Hidroeléctrica de la Montaña, Castañer |
+| Regulator | Energy Bureau keeps setting rates, approving borrowing and setting performance standards | Separation of owner and regulator | Every working trust in our review |
+| Daylight | Live streamed meetings, contracts posted within 10 days, monthly financials, Comptroller audits | Already required of PREPA | PREPA's charter |
+| Entrenchment | Purpose, sale ban and board design written into the bankruptcy plan and bond covenants | So a simple majority cannot undo them | Detroit's 2014 plan |
+
+The board is the heart of it. California's law for Golden State Energy, the dormant public successor it created in 2020 in case Pacific Gas and Electric lost its license, moves its board toward six customer elected seats out of nine ([California SB 350](https://legiscan.com/CA/text/SB350/2019); [Public Utilities Code 3430](https://law.justia.com/codes/california/2020/code-puc/division-1-7/part-3/section-3430/)). Guam Power Authority, an island public utility with 53,696 customers, is governed by "five elected commissioners" and regulated by a separate public utilities commission, and it holds investment grade ratings of BBB from S&P and Fitch and Baa2 from Moody's ([Guam Power Authority](https://www.guampowerauthority.com/corporate/about-us)). A public grid owner with an elected board can borrow on its own credit.
+
+The standby operator is what makes the owner credible. Long Island, which also owns its grid and hires a private operator, studied running the grid itself but had no ready public operator, and on Sept. 25, 2025 it extended its operator for five more years ([APPA](https://www.publicpower.org/periodical/article/lipa-board-approves-five-year-extension-pseg-long-island-agreement)). Without a credible exit, an owner does not negotiate. It pleads.
+
+The goal must be clear. Reliability first, measured by a number. Then the lowest reasonable cost. Always within the law's path to 100% renewable power by 2050. Paul Tucker, who studied why independent central banks work, warns that an agency given several goals of equal weight cannot be held to any of them (*Unelected Power*, Princeton University Press, 2018, pp. 346 and 347).
+
+### Why this is not just PREPA with a new name
+
+PREPA's charter also said it was independent. Three things differ. The trust's board design and purpose would be written into the bankruptcy plan and the bond contracts, not only into ordinary law, so the next Legislature could not undo them with a simple majority. Its largest bloc of seats would be elected by customers, not filled by the governor. And it would not run the grid itself at first: it would hold the assets, the data and the federal files, and hire an operator it can replace.
+
+## 7. What it costs and how to pay for it
+
+### The cost model
+
+We modeled three ways to run the grid over the 10 fiscal years from 2029 to 2038: a new private operator paid like LUMA, a public trust that runs the grid with its own staff, and a return to PREPA. The model counts only costs that differ between options: the operator fee, the owner's governance, the one time cost of the switch and its financing, and any change in efficiency. Fuel, purchased power, generation, pensions and legacy debt are the same under all three and are left out. Every input is in the ledger; the full model is `model/trust_cost_model.py` and the full write up is `reports/Public trust cost model.md`.
+
+The starting point is PREPA's certified budget for fiscal 2027: a grid operating budget of $982.692 million and an operator fee of $143.2 million, about 0.92 cents per kilowatt hour and 14.6% of what the grid costs to run ([certified budget, Appendix A](https://energia.pr.gov/wp-content/uploads/sites/7/2026/07/20260709-MI20210004-Exhibit-I-LUMAs-Motion-to-Inform-Variance-Between-Gridco-Fiscal-Year-2027-Certified-Budget-and-Budget-Approved-in-Final-Rate-Order-and-Request-for-Remedies.pdf)). The key assumption is how much of that fee an owner that runs the grid itself still spends on its own management. Long Island's estimates imply between 2.5% and 40%; we use the cautious end, 40%, as the middle case.
+
+**Table 6. Ten year cost against a new private operator, fiscal 2029 to 2038.** Negative numbers are savings.
+
+| Case | Option | 10 year total | Cents per kWh | 800 kWh bill, $ a month | Share of today's rate |
+|---|---|---|---|---|---|
+| Low cost for the trust | Public trust | -$1.69 billion | -1.087 | -8.70 | -3.2% |
+| Middle | Public trust | -$892.5 million | -0.575 | -4.60 | -1.7% |
+| Middle | Return to PREPA | -$1.03 billion | -0.662 | -5.30 | -2.0% |
+| High cost for the trust | Public trust | $128.6 million | +0.083 | +0.66 | +0.2% |
+
+Source: our cost model, `reports/Public trust cost model.md`, Table 2.
+
+The trust saves money in all but the worst case, and not much. When Long Island studied the same switch, its commission estimated savings of 1% to 2%, which the state comptroller called modest ([New York State Comptroller](https://www.nylipa.gov/storage/20230512_comptroller_recommendation.pdf)). The research says the same. Michael Pollitt found no evidence that private ownership lowers the cost of transmission and distribution (*Ownership and Performance in Electric Utilities*, Oxford University Press, 1995, p. 189). John Kwoka found lower distribution costs under public ownership across more than 500 U.S. utilities, but with 1989 data and an advantage that fades in systems Puerto Rico's size ([Kwoka, 2005](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.0008-4085.2005.00296.x)).
+
+PREPA comes out about $136 million cheaper than the trust over the decade, because it skips the trust's board, elections and reserve. That gap, about $14 million a year, is the price of the protections in section 6. Whether they are worth it is answered by PREPA's record, not by this model.
+
+### What moves the answer
+
+**Table 7. Sensitivity of the trust's savings, 10 year total against a private operator**
+
+| Change from the middle case | 10 year total | 800 kWh bill, $ a month |
+|---|---|---|
+| Middle case | -$892.5 million | -4.60 |
+| Private fee at the Energy Bureau's level outside Title III, $103.7 million | -$419.8 million | -2.16 |
+| Trust keeps 70% of the fee as management cost | -$378.4 million | -1.95 |
+| Trust keeps 20% of the fee as management cost | -$1.24 billion | -6.36 |
+| Public operation 2.5% costlier on grid operations | -$598.5 million | -3.08 |
+| Borrowing at 7% | -$863.7 million | -4.45 |
+
+Source: our cost model, `reports/Public trust cost model.md`, Table 5.
+
+Two inputs matter most: the fee a private operator would earn and how lean the trust's own management is. Financing barely matters.
+
+### How the trust pays for its setup
+
+Bonds issued by Puerto Rico public entities are exempt from federal, state and local tax ([48 U.S.C. 745](https://www.law.cornell.edu/uscode/text/48/745)), so a trust with a clean balance sheet could borrow cheaply once the bankruptcy ends. We test 4% to 7%, using CNE's own assumption of 4.5% to 5% for Puerto Rico tax exempt debt as the middle ([CNE, March 2026](https://grupocne.org/wp-content/uploads/2026/03/2026.03-PREPA-Title-III-Threading-the-Needle.pdf)). Bonds nearly double the trust's savings in its first year but leave about $108.5 million owed after fiscal 2038. Paying the setup from rates over two years leaves nothing owed. Until the plan is confirmed, the trust cannot borrow at all without the Oversight Board's approval ([PROMESA, Sec. 207](https://www.congress.gov/114/plaws/publ187/PLAW-114publ187.htm)).
+
+### What the bankruptcy settlement adds to the bill
+
+The trust's savings are small next to the debt. The table below applies a level payment over 35 years at 5% to each settlement size and spreads it across two sales forecasts from the federal PR100 study, 16,282 gigawatt hours, actual sales in fiscal 2022, and 14,240, its mid case for fiscal 2030 ([PR100 final report](https://www.osti.gov/biblio/2335361)). It assumes the whole settlement is paid from rates, which no current proposal does in full. It is our arithmetic.
+
+**Table 8. What each settlement would add if paid from rates**
+
+| Settlement | Yearly debt service | Cents per kWh | 800 kWh bill, $ a month |
+|---|---|---|---|
+| $2.6 billion, Fifth Amended Plan bonds | $158.8 million | 0.98 to 1.12 | 7.80 to 8.92 |
+| $3 billion, June 2026 offer | $183.2 million | 1.13 to 1.29 | 9.00 to 10.29 |
+| $8.5 billion, principal | $519.1 million | 3.19 to 3.65 | 25.51 to 29.16 |
+| $12 billion, bondholders' figure | $732.9 million | 4.50 to 5.15 | 36.01 to 41.17 |
+
+Sources: [Oversight Board, June 2026](https://oversightboard.pr.gov/bondholder-group-rejects-offer-to-resolve-prepa-bankruptcy/); [Metro PR, July 14, 2026](https://www.metro.pr/noticias/2026/07/14/bonistas-de-la-aee-rechazan-oferta-de-la-junta-fiscal-y-la-acusan-de-prolongar-la-quiebra/); [Metro PR, June 30, 2026](https://www.metro.pr/noticias/2026/06/30/junta-fiscal-eleva-a-3000-millones-su-oferta-a-bonistas-de-la-aee-para-intentar-cerrar-la-quiebra/).
+
+The range from the board's offer to the bondholders' figure is worth about $27 to $31 a month on an 800 kilowatt hour bill. That is six or seven times the trust's middle case savings. The single most valuable thing for ratepayers is a settlement near the low end, and the trust's political case depends on it.
+
+## 8. Federal money: the bigger risk
+
+Each $1 billion of federal grid money lost and replaced with 30 year debt would cost ratepayers about $63.2 million a year, or 0.41 cents per kilowatt hour and $3.26 a month on an 800 kilowatt hour bill, for 30 years. That wipes out about 70% of the trust's middle case savings. One more contested operator exit at LUMA's itemized claim of $378.9 million would add 1.22 cents per kilowatt hour for two years. These are our model's numbers.
+
+FEMA's general rule book for María, version 2 of its Public Assistance Program and Policy Guide (April 2017), judges legal responsibility for repairs by ownership "at the time of the incident" (pp. 21 and 22). For real property improved with FEMA money, it says FEMA headquarters gives disposition instructions, that FEMA's policy on this was "under development," and that until one is published applicants "must obtain specific disposition instructions from FEMA" (p. 31). The guide has no rule for moving a whole utility to a new owner in the middle of open projects. FEMA does not hand its money to just anyone. Its guide for María's fixed cost projects lets responsibility for a project pass to another eligible public subrecipient, as long as the paperwork shows an unbroken chain of legal responsibility back to the hurricane, but excludes private nonprofit organizations from that path ([FEMA Section 428 guide for DR-4339](https://recovery.pr.gov/documents/PAAP_Guide_for_Permanent_Work_DR_4339_PR_V3_2_10_2020_FINAL_508.pdf)). That is why the trust must be a public body, not a private charity.
+
+The risk of doing it wrong is real. In May 2025 FEMA denied funds to the Ponce Port Authority because the transfer of port assets to it was not complete when María struck ([FEMA appeal decision](https://www.fema.gov/appeal/legal-responsibility-59)). Changing operators, by contrast, has not stopped the money: LUMA has run the grid since 2021 while PREPA remained the owner of record for FEMA ([GAO-26-107772](https://www.gao.gov/assets/gao-26-107772.pdf)). And when Puerto Rico's partnerships agency put the grid contract out to bid in 2019, it told bidders that a transfer of ownership to another eligible entity "would require FEMA's pre-approval" ([P3 Authority memo, 2019](https://docs.pr.gov/files/P3-PublicaPrivadas/Projects/Projects/TD%20-%20LUMA/White%20papers/White_Paper_TD_Data_Room_Federal_Funding_Version_FINAL.pdf)).
+
+Our reading: if the trust is a public body and the transfer is papered correctly, the risk of losing obligated money is low. The risk of delay is high, and delay is what costs money. So the transfer should take effect only when FEMA and COR3 approve it in writing, with every approved scope of work unchanged, and the request should go in now, not in the months before the September 2027 deadline.
+
+## 9. The bankruptcy route
+
+A law that simply hands the grid to a trust would be attacked as stripping the bondholders' collateral, since their lien follows whoever owns or operates the system and their contract binds PREPA's successors. The contract is explicit. While any bonds are outstanding, PREPA may not "sell, lease or otherwise dispose of or encumber the System or any part thereof" except as the agreement allows (Section 712(a)). The one route it allows for a transfer of system property to a "public corporation or other governmental entity" requires the new owner to "assume the Authority's obligations under this Agreement" (Section 712(c)) ([Trust Agreement, pp. 97 to 100](https://energia.pr.gov/wp-content/uploads/sites/7/2026/02/20260123-SREAEEs-Legal-Brief-Exhibit-A-Trust-Agreement.pdf)). Outside a plan, in other words, a public trust could take the grid only by taking the debt with it. PREPA's own charter adds that it may not take any action that impairs its bonds. The clean route is the plan of adjustment. A confirmed plan can move assets and release liens, as Detroit's 2014 plan moved its art museum into an independent charitable trust funded by $816 million from foundations, donors and the state ([Detroit Historical Society](https://detroithistorical.org/learn/encyclopedia-of-detroit/grand-bargain)). PROMESA does not import the Bankruptcy Code's ordinary asset sale section, which makes the plan the natural vehicle ([48 U.S.C. 2161](https://statecodesfiles.justia.com/us/2021/title-48/chapter-20/subchapter-iii/sec-2161/sec-2161.pdf)).
+
+The Oversight Board holds a veto either way. It can void a territorial law it finds "significantly inconsistent with the Fiscal Plan," and a plan can be confirmed only if it is "consistent with the applicable Fiscal Plan" ([48 U.S.C. 2174](https://statecodesfiles.justia.com/us/2021/title-48/chapter-20/subchapter-iii/sec-2174/sec-2174.pdf)). A trust that owns the assets and hires a private operator under performance terms still delivers private operation, which takes away the board's strongest objection.
+
+The case is unsettled in ways that cut both ways. Judge Swain denied the bondholders' priority claim of at least $3.7 billion on March 16, 2026 ([Oversight Board](https://oversightboard.pr.gov/board-welcomes-ruling-denying-3-7b-prepa-bondholder-claims/)), and the First Circuit heard the appeal on Sept. 15 ([San Juan Daily Star](https://www.sanjuandailystar.com/post/first-circuit-hears-high-stakes-clash-over-prepa-bondholder-claims)). The Energy Bureau's April rate order put no legacy debt in rates ([Energy Bureau rate order, ch. 6](https://energia.pr.gov/wp-content/uploads/sites/7/2026/04/20260415-AP20230003-Final-Resolution-and-Order.pdf)). And the Oversight Board's own makeup may change after the U.S. Supreme Court's rulings on removal power ([Bond Buyer](https://www.bondbuyer.com/news/scotus-decisions-could-impact-puerto-rico-board-prepa-restructuring)). The board is unpopular, but today it is the party holding the bondholders to a fraction of their claim. Talk of abolishing it belongs after the plan is confirmed.
+
+## 10. Objections and what would change our view
+
+**"The savings are too small to bother."** Conceded in part. The trust is not a rate cut, and we do not sell it as one. Its value is in what it prevents: another contested exit, another rewritten board, a receiver, a stalled federal pipeline. Each of those is worth more on the bill than the trust's savings.
+
+**"PREPA is cheaper."** Conceded on paper, by about $136 million over 10 years. PREPA's record of frozen rates, free power and rewritten boards is the reason to pay for protection, and PREPA cannot borrow or keep its savings from bondholders while in bankruptcy.
+
+**"A board elected by customers will be captured too."** A real risk. Elected boards can be captured by candidates who promise low rates and starve maintenance. That is why the design names future customers as beneficiaries, mixes elected and professional members, puts rates with the Energy Bureau and lets any customer sue for breach of duty. Pedernales Electric Cooperative in Texas shows both the risk and the cure: its board once chose its own members, its former general manager was convicted in 2010, and it now has an elected board ([Washington Times](https://www.washingtontimes.com/news/2015/may/3/utility-regains-footing-after-criminal-activity-re/)).
+
+**"There is no time."** True for a full trust running the grid by November 2027. That is why the sequence matters: the law now, a contracted operator for the transition, and the transfer of title only when the plan takes effect and FEMA approves.
+
+**"Opponents will outspend us."** Likely. In Maine in 2023 voters rejected a customer owned utility 69.74% to 30.26% after opposing committees tied to the incumbent utilities raised $39.9 million against $1.2 million for supporters ([Ballotpedia](https://ballotpedia.org/Maine_Pine_Tree_Power_Company_Initiative_%282023%29)). A trust created in a bankruptcy plan with bipartisan support is a different fight from a ballot measure, but the money will be there.
+
+**What would change our view.** If FEMA says a new owner would have to restart reviews of obligated projects, PREPA should keep title until the plan is confirmed and only the operator should change now. If the plan stalls past September 2027, the fallback is a contracted operator under PREPA with the standby public operator created by law. If no credible operator bids, the standby operator becomes the operator, and the trust becomes a public utility with an elected board, closer to Guam's model.
+
+## 11. Recommendations and timeline
+
+The dates are our targets, set backward from the court's deadline and the FEMA deadline.
+
+**Table 9. What to do, who does it and by when**
+
+| | Action | Who | By |
+|---|---|---|---|
+| 1 | Request written concurrence that obligated grid projects can transfer to a public successor owner with scopes unchanged | Governor, COR3, PREPA; FEMA decides | March 31, 2027 |
+| 2 | Negotiate LUMA's exit under court supervision, with final payments tied to handing over data, systems and federal project files | P3 Authority, PREPA, LUMA, trial court | Nov. 25, 2027 |
+| 3 | Pass the trust's enabling law with votes from more than one party, effective when the plan of adjustment takes effect, and create the standby public operator in it | Legislature, governor | June 30, 2027 |
+| 4 | Design the trust to fit the fiscal plan, with private operation in its first term, and seek the Oversight Board's support | Governor, Oversight Board | June 30, 2027 |
+| 5 | Name the trust in the plan of adjustment as successor owner, with the lien released on what it receives, and size the settlement to what the bill can carry | Oversight Board, Title III court | Before September 2027 |
+| 6 | Pay the operator on all in reliability measures, with its share separated from the plants' share | Energy Bureau | In the next operator contract |
+| 7 | Put the new operator contract out to competitive bid with a shorter term, more pay at risk and an exit cost for the owner no higher than the operator's failure cost | Trust, P3 Authority, Energy Bureau | First half of 2028 |
+| 8 | Prepare to separate fuel supply from plant operation, since New Fortress runs the plants through Genera and also sells them gas | Energy Bureau, P3 Authority | Plan by 2028 |
+| 9 | Recognize the right of cooperatives and municipalities to own and run microgrids under Energy Bureau rules | Legislature, Energy Bureau | In the enabling law |
+
+On the eighth item: New Fortress Energy took a plan to restructure $6.5 billion of debt to court in the United Kingdom this year ([Clifford Chance](https://www.cliffordchance.com/content/dam/cliffordchance/briefings/2026/07/new-fortress-energy.pdf)). Puerto Rico should not replace Genera in the same year as LUMA and risk another islandwide blackout, but it needs a plan ready.
+
+## 12. What we do not know
+
+**FEMA's answer.** We have now read the parts of FEMA's policy guide for María (version 2, April 2017) on legal responsibility and disposition, and they confirm that a transfer needs FEMA's specific written instructions. We found no case of a utility changing owners with FEMA projects open. Only FEMA and COR3 can settle this.
+
+**The bond contract's fine print.** We have now read the 1974 trust agreement's rate covenant, sale covenant and default remedies. Whether the older 1947 bonds that condition the transfer clause are fully retired, and how a plan of adjustment would override Sections 712 and 804, are questions for a bankruptcy lawyer before anyone relies on this route.
+
+**The full LUMA contract.** We confirmed the definitions of both termination fees, the term and the owner fee directly on Dec. 1, 2026. The annex multiplier, the list of exits that trigger the fee and the Title III terms come from our earlier reading and from CNE's 2022 brief; we could not reopen Article 14 this round.
+
+**Entrenchment.** A law does not bind the next Legislature. Whether a bankruptcy plan and bond covenants can protect the board design from a simple statute is a legal question for experts.
+
+**Reliability detail.** The monthly reliability numbers LUMA files with the Energy Bureau are in spreadsheets we could not read. Our benchmark uses EIA's annual figures, which may be built on a different basis from the state tables.
+
+**The value of reliability.** Fewer and shorter outages are the main reason to change how the grid is run, and their value likely exceeds every number in section 7, but we have no sourced estimate of that value for Puerto Rico.
+
+## Methods and sources
+
+**Data.** Prices and bills come from the Energy Bureau's orders and press reports of them; reliability from EIA's Electric Power Annual and its Puerto Rico reports; income from the Census Bureau's Puerto Rico Community Survey; federal money from GAO and LUMA's annual report; peers from their own filings. Each figure's exact page is in the ledger.
+
+**Our arithmetic.** Every ratio, conversion and total we computed is in the ledger's `calc` column, and the check reruns it. The cost model's tables are generated by code, and the check fails if any input stops matching its ledger row.
+
+**Judgment.** The option ratings in Table 4, the design in Table 5 and the dates in Table 9 are our judgment and are labeled so in the ledger.
+
+**Audit.** Run `python3 audit/check.py --strict` to confirm that every number and link in this report has a ledger row and that every row is verified. The scorecard against CNE's best reports is in `reports/Audit summary.md`.

@@ -31,3 +31,24 @@ Raw notes from fetches of primary pages. Each item names the page it came from. 
 - Fact sheet (FY2023): "Maintained investment-grade credit ratings" S&P BBB, Moody's Baa2, Fitch BBB, all stable.
 - InvestGuam deck, Apr. 29, 2026, slide 20: senior debt service coverage 1.4x to 1.7x FY2020 to FY2025. Slide 9: Ukudu 198 MW combined cycle built by an independent power producer on a 25 year contract, after which "ownership becomes GPA."
 - No SAIDI/SAIFI published in these sources.
+
+## Rate and household burden
+
+- AP via Fortune, Oct. 2, 2026 (https://fortune.com/2026/10/02/puerto-rico-electric-bills-record-high/): "The new rate of 33.86 cents per kWh far surpasses the average rate of 18.3 cents per kWh for residential customers in the U.S. mainland, according to the U.S. Energy Information Administration." 800 kWh bill "from $229 to $271"; Energy Bureau "approved an increase of 5.28 cents per kWh"; in effect until at least Dec. 31. "more than 40% of residents live in poverty."
+- El Nuevo Día, Sept. 30, 2026: record 33.86 cents, October to December, driven by Genera's fuel costs and projections.
+- ACEEE, How High Are Household Energy Burdens?, September 2020 (https://www.energy.gov/sites/default/files/2023-05/Attachment%20J%20-%20ACEEE%2C%20How%20High%20are%20Household%20Energy%20Burdens.pdf): p. ii, high burden "more than 6% of income"; p. iii, U.S. households "spend an average of 3.1% of income on home energy bills" (median); low income 8.1%. Covers all home energy, not only electricity.
+
+## Documents supplied by andres, Dec. 1, 2026
+
+**1974 Trust Agreement, full text** (same document as https://energia.pr.gov/wp-content/uploads/sites/7/2026/02/20260123-SREAEEs-Legal-Brief-Exhibit-A-Trust-Agreement.pdf; text copy filed in Title III Doc. 5599-2). Printed page numbers:
+- Sec. 502 (pp. 63 to 65), covenant as to rates: rates so Revenues cover Current Expenses and "one hundred twenty per centum (120%) of the aggregate Principal and Interest Requirements for the next fiscal year"; if the Authority fails to adjust rates, the Trustee, "upon the request of the holders of not less than ten per centum (10%)" shall sue to compel adjustment.
+- Sec. 712(a) (p. 97): "it will not sell, lease or otherwise dispose of or encumber the System or any part thereof" while bonds are outstanding, "except as in this Agreement otherwise permitted."
+- Sec. 712(c) (pp. 98 to 100): after the 1947 Indenture Bonds are paid or provided for, property may be sold or transferred under coverage tests; "the transferee may be considered in lieu of the Authority ... if the transferee agrees to assume the Authority's obligations under this Agreement"; "If the transferee is a public corporation or other governmental entity, such transfer shall be permitted notwithstanding the Authority's failure to demonstrate the necessary coverage requirement," with a consulting engineers' certificate.
+- Sec. 712(d) (p. 100): may lease or contract for operation of portions of the System with consulting engineers' report.
+- Sec. 802(f), (g) (pp. 102 to 103): a proceeding "for the purpose of adjusting the claims of such creditors pursuant to any federal or Commonwealth statute" is an event of default.
+- Sec. 804 (pp. 104 to 105): Trustee may seek "the appointment of a receiver as authorized by the Authority Act"; "shall not be required to proceed for the appointment of a receiver of the System unless it shall receive the written request of the holders of not less than twenty-five centum (25%)."
+
+**FEMA Public Assistance Program and Policy Guide, version 2, FP 104-009-2, April 2017** (text copy supplied by andres):
+- pp. 21 to 22, Legal Responsibility: FEMA "evaluates whether the Applicant claiming the costs had legal responsibility for disaster-related restoration of the facility at the time of the incident based on ownership and the terms of any written agreements"; "Ownership of a facility is generally sufficient."
+- p. 31, Disposition of Real Property: "The PA Division at FEMA Headquarters provides disposition instructions when acquired or improved real property is no longer needed for the originally authorized purpose." Footnote 109: "FEMA policy to meet these requirements is under development. Absent publication of a specific policy, Recipients and Applicants must obtain specific disposition instructions from FEMA."
+- No provision found on transferring a whole applicant's open projects to a new owner (searched "transfer", "successor", "change in ownership").
