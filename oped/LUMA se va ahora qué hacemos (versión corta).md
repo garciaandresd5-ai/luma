@@ -77,6 +77,8 @@ Tenemos un año. Podemos usarlo para buscar otro nombre para la factura, o para 
 
 LUMA se va. Si lo único que cambia es el nombre en la factura, y en el cambio se nos escapa el dinero federal, la próxima vez que se vaya la luz no será culpa de un contratista. Será culpa nuestra.
 
+Sé lo que muchos están pensando. Todo esto suena muy bien, pero ¿cómo? ¿Qué dice la Constitución? ¿Quién tiene la llave de la quiebra? ¿Cuántos votos hacen falta, y alcanza el tiempo? Son las preguntas correctas, y tengo las respuestas. Las daré en la segunda parte, con la ley en la mano y sin prometer más de lo que la ley permite.
+
 ---
 
 *Este ensayo resume un informe más largo, en inglés, con cada número, cada fuente y cada cálculo auditados: [After LUMA, el informe completo (PDF)](PEGAR_AQUI_EL_ENLACE_AL_PDF).*

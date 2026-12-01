@@ -2,7 +2,7 @@
 
 *Segunda parte. Una idea sin camino es un deseo. Esta es la prueba del camino: qué dice la ley, quién tiene la llave, cuántos votos hacen falta y dónde se puede romper.*
 
-En la primera parte dije qué hacer cuando LUMA se vaya: poner la red en manos de un fideicomiso público, un dueño que no puede quedarse con nada y que le responde a quien paga la luz. Muchos me escribieron con la misma pregunta, y es la pregunta correcta. Bonito, pero ¿cómo?
+En la primera parte dije qué hacer cuando LUMA se vaya: poner la red en manos de un fideicomiso público, un dueño que no puede quedarse con nada y que le responde a quien paga la luz. Y terminé con una promesa, porque sabía cuál sería la pregunta, y es la pregunta correcta. Bonito, pero ¿cómo?
 
 Les debo una respuesta honesta, y la honestidad aquí tiene tres colores. Hay cosas que la ley ya resolvió. Hay preguntas que ningún tribunal ha contestado. Y hay lecturas mías, que un abogado tiene que poner a prueba. Voy a decirles cuál es cuál, porque la peor forma de defender una buena idea es prometer más de lo que la ley permite.
 
