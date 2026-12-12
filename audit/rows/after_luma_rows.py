@@ -320,17 +320,40 @@ PATCH3 = {
  "115": dict(claim="Amendment needs two thirds of each chamber and voters, three quarters to share the general ballot; as sworn in January 2025, Senate 28 (PNP 19, PPD 5, PIP 2, Proyecto Dignidad 1, independent 1) and House 53, including one PIP seat added under the minority clause (PNP 36, PPD 13, PIP 3, Proyecto Dignidad 1); no change found through November 2026; two thirds is 19 and 36, so the governing party has exactly the votes needed, none to spare; three quarters 21 and 40; earliest general ballot November 2028; Congress not bound (Aurelius).", urls=CLAR + ";" + BALLOTPR + ";" + "https://www.supremecourt.gov/opinions/19pdf/18-1334_new_fd9g.pdf;https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Derechos%20Civiles/CONST/CONST.pdf", best=CLAR, loc="Claridad, Jan. 8, 2025 (House 36 PNP, 13 PPD, 1 PD, 3 PIP; Senate 19 PNP, 5 PPD, 2 PIP, 1 PD, independent Eliezer Molina); Periódico Visión, Jan. 2, 2025 (minority clause seat); House roster on Wikipedia citing camara.pr.gov as of April 26, 2026", fix="'Exactly two thirds' was arithmetically loose (36 of 53 is 67.9%); now 'exactly the number of seats two thirds requires.' The first audit's 35 was wrong; 36 confirmed by two January 2025 press reports and the April 2026 roster. Changes after April 2026 not independently confirmed, so the text adds that one defection or absence leaves the party short, which is true either way. Claridad added as a source."),
 }
 
+# Fixes of Dec. 12, 2026: transition deadline after reconsideration, the dissent on Section 16.1, LUMA's exit cost in the model.
+AUD4 = "Dec. 12, 2026 fixes: "
+D4 = "2026-12-12"
+END25 = "https://www.elnuevodia.com/noticias/locales/notas/tribunal-supremo-cancela-el-contrato-de-luma-energy/"
+MET07 = "https://www.metro.pr/noticias/2026/12/07/luma-pide-al-supremo-reconsiderar-decision-que-anulo-extension-de-su-contrato/"
+MET10 = "https://www.metro.pr/noticias/2026/12/10/supremo-le-dice-no-a-luma/"
+DISS = "https://www.lexjuris.com/LexJuris/tspr2026/2026tspr118-2.pdf"
+PH25 = "https://www.primerahora.com/noticias/gobierno-politica/notas/supremo-cancela-el-contrato-de-luma-y-ordena-una-transicion-de-un-ano/"
+PATCH4 = {
+ "02": dict(claim="On Nov. 25, 2026 the Supreme Court of Puerto Rico voided the 2022 extension of LUMA's contract and gave 12 months for the transition, counted from when the decision becomes final ('advenga final y firme'); LUMA sought reconsideration Dec. 7, 2026, denied Dec. 10, 2026, so the year ends no earlier than about Dec. 10, 2027; exact date depends on notification and mandate.", numbers="25;2022;2026;2027;118;12;7;10", urls=SC + ";" + END25 + ";" + MET07 + ";" + MET10, loc="El Nuevo Día, Nov. 25, 2026 quotes the court: 'dentro de los 12 meses siguientes a que advenga final y firme nuestra determinación'; Metro Dec. 7 (motion filed Monday, Dec. 7, asked to hold the mandate); Metro Dec. 10 (resolution in CT-2025-0006 and CT-2025-0007: 'Se provee No Ha Lugar a la petición de reconsideración. Aténgase a lo resuelto por este Tribunal')", fix="Report said the year runs to about Nov. 25, 2027. The court ties the year to finality, and LUMA's reconsideration motion delayed finality. Primera Hora's paraphrase (year counted from notification on Nov. 25) conflicts with the court's words as quoted by El Nuevo Día; the quote controls. The opinion PDF could not be opened directly this pass (host blocked; fetch read only through p. 83), so p. 84 rests on El Nuevo Día's verbatim quote. A lawyer should confirm the exact end date."),
+ "79": dict(claim="Table 9 dates (March 31, 2027; June 30, 2027; about Dec. 10, 2027; September 2027; 2028) are our targets.", numbers="31;2027;30;10;2028", fix="Nov. 25, 2027 replaced by about Dec. 10, 2027 after reconsideration was denied."),
+ "119": dict(claim="Table 9, 19 rows, dates March 31, June 30 and about Dec. 10, 2027, late 2027, 2028 and November 2028: our judgment.", numbers="19;31;30;10;2027;2028;11;17", fix="Row 11 date now about Dec. 10, 2027, exact date to confirm."),
+}
+EXTRA3 = [
+("125", "LUMA has said it may go to the U.S. Supreme Court; on my reading an appeal would not stop the transition clock without a stay.", "", MET10, V, OP, MET10, "Metro, Dec. 10, 2026: LUMA had said it could go to the U.S. Supreme Court if the local court denied reconsideration", "Statement of LUMA's position is reported; the stay point is my reading, labeled as such", "", "", ""),
+("126", "Dissent (Martínez Torres, joined by Oronoz Rodríguez and Kolthoff Caballero) reads Section 16.1: if the agreement is terminated before the Service Commencement Date, the Back-End Transition Commencement Date shall not occur; the 15 year term was to begin on that date, which never came.", "16.1;15;51;2026;118", DISS, VC, P, DISS, "Dissent p. 51 quotes Section 16.1 in English; that the 15 year initial term starts only at the Service Commencement Date, which never occurred, per CNE, Another Look at the PREPA LUMA Agreement, Sept. 14, 2022 (https://grupocne.org/wp-content/uploads/2022/09/2022.09.14-Another-Look-at-the-PREPA-LUMA-Agreement.pdf), citing Supplemental Agreement 2.4", "Dissent verified on lexjuris copy; term start rests on CNE's reading of the contract, not re-read in the contract this pass", "Reread Supplemental Agreement 2.4 and the Service Commencement Date definition in the contract before sending.", "", ""),
+("127", "Majority: voiding is not a termination event (p. 82); main contract 'expiró automáticamente, lo cual no equivale a una terminación' and Section 20.10 keeps Article 16 rights and obligations alive after expiration or termination; the Section 16.1 'shall not occur' clause does not apply (p. 83). Reconsideration denied Dec. 10, 2026.", "20.10;16;16.1;82;83;10;2026;118", SC + ";" + MET10, V, P, SC, "Op. pp. 82 to 83 (read on the lexjuris HTML copy of 2026 TSPR 118)", "Verified Dec. 12, 2026", "", "", ""),
+("128", "The trial court supervises the transition and can grant the remedies needed to enforce the contract's transition terms.", "25;2026", PH25, V, S, PH25, "Primera Hora, Nov. 25, 2026: 'El Tribunal de Primera Instancia tendrá a su cargo supervisar la transición' and may grant procedural remedies needed to ensure compliance", "Secondary paraphrase of the opinion; the remedy passage after p. 83 was not read directly", "", "", ""),
+("129", "Three hedges against the dissent's reading: fund the transition account anyway; ask the trial court to order the data and systems handover; keep the standby operator able to hire the workforce if the ServCo transfer is blocked.", "", "", V, OP, DOC, "Chapter 5, 'One risk runs straight at these clauses'", "My recommendation", "", "", ""),
+("130", "LUMA's claimed cost of voiding its extension, about $1.3 billion, is left out of the cost model because LUMA leaves in 2027 under every option; any part owed is the same under all three and arises before 2029 to 2038.", "1.3;2027;2029;2038", SJ13, V, OP, CM, "Model window fiscal 2029 to 2038; LUMA figure per San Juan Daily Star (AL-10)", "My reasoning on model scope; the dollar figure is LUMA's", "", "", ""),
+("131", "Report header: dated Dec. 1, 2026, revised Dec. 12, 2026.", "1;12;2026", "", V, OP, DOC, "Header", "Date", "", "", ""),
+]
+
 def rows():
     out = []
-    for (n, claim, nums, urls, status, kind, best, loc, ev, fix, calc, exp) in R + EXTRA + EXTRA2:
+    for (n, claim, nums, urls, status, kind, best, loc, ev, fix, calc, exp) in R + EXTRA + EXTRA2 + EXTRA3:
         if n in DROP2: continue
-        for pt, tag in ((PATCH.get(n, {}), AUD), (PATCH2.get(n, {}), AUD2), (PATCH3.get(n, {}), AUD3)):
+        for pt, tag in ((PATCH.get(n, {}), AUD), (PATCH2.get(n, {}), AUD2), (PATCH3.get(n, {}), AUD3), (PATCH4.get(n, {}), AUD4)):
             claim = pt.get("claim", claim); nums = pt.get("numbers", nums); urls = pt.get("urls", urls)
             best = pt.get("best", best); loc = pt.get("loc", loc); status = pt.get("status", status)
             if "fix" in pt: fix = (fix + " " if fix else "") + tag + pt["fix"]
         out.append({"id": f"AL-{n}", "doc": DOC, "line": "", "claim": claim, "numbers": nums,
                     "doc_urls": urls, "status": status, "source_kind": kind, "best_source": best,
-                    "locator": loc, "evidence_note": ev, "fix": fix, "checked_on": D, "calc": calc, "expected": exp})
+                    "locator": loc, "evidence_note": ev, "fix": fix, "checked_on": D4 if (n in PATCH4 or n in {r[0] for r in EXTRA3}) else D, "calc": calc, "expected": exp})
     return out
 
 if __name__ == "__main__":
@@ -339,4 +362,4 @@ if __name__ == "__main__":
         rd = csv.DictReader(f); fields = rd.fieldnames; keep = [r for r in rd if r["doc"] != DOC]
     with led.open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n"); w.writeheader(); w.writerows(keep + rows())
-    print(f"wrote {len(R)+len(EXTRA)+len(EXTRA2)-len(DROP2)} rows for {DOC}")
+    print(f"wrote {len(R)+len(EXTRA)+len(EXTRA2)+len(EXTRA3)-len(DROP2)} rows for {DOC}")

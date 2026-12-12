@@ -1,6 +1,6 @@
 # Fixes for the After LUMA report
 
-Three changes to the Dec. 1, 2026 report, checked against the opinion (2026 TSPR 118) and news through Dec. 10, 2026. Replacement text is ready to paste.
+Applied to the report on Dec. 12, 2026, with sources rechecked; the report text is now the record and differs slightly from the drafts below (the First Circuit sentence was dropped, the dissent is cited at p. 51 and the majority at pp. 82 to 83). Three changes to the Dec. 1, 2026 report, checked against the opinion (2026 TSPR 118) and news through Dec. 10, 2026. Replacement text is ready to paste.
 
 ## 1. The deadline (chapter one and Table 9, row 11)
 

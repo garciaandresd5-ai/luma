@@ -202,13 +202,14 @@ LUMA: who should own Puerto Rico’s grid, and what it would cost</h1>
 <p><em>A policy report on the transition ordered by the Supreme Court of
 Puerto Rico, the case for a public trust as the grid’s owner, and the
 steps and dates that decide whether it works.</em></p>
-<p>Dec. 1, 2026. This report expands the op ed “LUMA se va, ¿ahora qué
-hacemos?”. Every number and link in this report is traced to its source
-in a public claims ledger, <code>audit/claims.csv</code>. My own
-arithmetic is labeled as mine and can be rerun. The report reads as one
-argument in three parts: the problem, the answer and how to get there.
-The executive summary gives the verdict first, each chapter opens with
-the question it answers, and the annexes hold the technical detail.</p>
+<p>Dec. 1, 2026, revised Dec. 12, 2026. This report expands the op ed
+“LUMA se va, ¿ahora qué hacemos?”. Every number and link in this report
+is traced to its source in a public claims ledger,
+<code>audit/claims.csv</code>. My own arithmetic is labeled as mine and
+can be rerun. The report reads as one argument in three parts: the
+problem, the answer and how to get there. The executive summary gives
+the verdict first, each chapter opens with the question it answers, and
+the annexes hold the technical detail.</p>
 <h2 id="contents">Contents</h2>
 <nav id="toc"><ol>
 <li><a href="#executive-summary"><span class="t">Executive summary</span><span class="lead"></span><span class="pg">3</span></a></li>
@@ -376,11 +377,23 @@ question it leaves open is what, exactly, has been failing.</em></p>
 own and run the transmission and distribution grid when LUMA leaves, and
 how to get there without losing federal money or handing the grid to
 creditors.</p>
-<p>Three dates frame the answer. The court’s one year transition runs to
-about Nov. 25, 2027 (<a
+<p>Three dates frame the answer. The court gave the parties 12 months
+from the day its decision became final, “advenga final y firme” in its
+words (<a
 href="https://dts.poderjudicial.pr/ts/2026/2026tspr118.pdf">Supreme
-Court of Puerto Rico, 2026 TSPR 118</a>). FEMA’s hazard mitigation money
-for the grid expires in September 2027 if it is not obligated first (<a
+Court of Puerto Rico, 2026 TSPR 118</a>; <a
+href="https://www.elnuevodia.com/noticias/locales/notas/tribunal-supremo-cancela-el-contrato-de-luma-energy/">El
+Nuevo Día</a>). LUMA asked for reconsideration on Dec. 7, 2026, and the
+court said no on Dec. 10 (<a
+href="https://www.metro.pr/noticias/2026/12/07/luma-pide-al-supremo-reconsiderar-decision-que-anulo-extension-de-su-contrato/">Metro,
+Dec. 7, 2026</a>; <a
+href="https://www.metro.pr/noticias/2026/12/10/supremo-le-dice-no-a-luma/">Metro,
+Dec. 10, 2026</a>), so the transition runs to no earlier than about
+Dec. 10, 2027. The exact day turns on when the denial was notified and
+the mandate issued, which a lawyer should confirm. LUMA has said it may
+go to the U.S. Supreme Court; on my reading, that would not stop the
+clock unless a court ordered a stay. FEMA’s hazard mitigation money for
+the grid expires in September 2027 if it is not obligated first (<a
 href="https://files.gao.gov/reports/GAO-26-107772/index.html">GAO-26-107772</a>).
 And PREPA’s bankruptcy, open since July 2, 2017, has no confirmed plan;
 the Oversight Board’s executive director said in May 2026 that a
@@ -1026,6 +1039,30 @@ LUMA’s management company must transfer “all the ownership interests in
 ServCo,” the company that employs the workers, to the owner or its
 designee (Section 7.11.3). Severance for workers the successor does not
 hire is not LUMA’s cost (Section 7.5.4).</p>
+<p><strong>One risk runs straight at these clauses.</strong> In dissent,
+Justice Martínez Torres read Section 16.1 to mean that if the agreement
+ends before the date its 15 year term was to begin, which never came,
+the exit transition never starts (<a
+href="https://www.lexjuris.com/LexJuris/tspr2026/2026tspr118-2.pdf">2026
+TSPR 118, dissent, p. 51</a>). If he were right, the transition account,
+the data handover and the ServCo transfer would all be in doubt. The
+majority answered him directly. Voiding the extension “no es un evento
+de terminación,” the main contract “expiró automáticamente, lo cual no
+equivale a una terminación,” and Section 20.10 keeps the Article 16
+duties alive after expiration, so that part of Section 16.1 does not
+apply (<a
+href="https://dts.poderjudicial.pr/ts/2026/2026tspr118.pdf">2026 TSPR
+118, pp. 82 to 83</a>). The court refused to reconsider on Dec. 10,
+2026, so the majority’s reading governs. LUMA could still press the
+dissent’s point before the trial court or in federal court, and the
+handover should not rest on that reading alone. I would fund the
+transition account anyway, so LUMA has no contractual reason to stop. I
+would ask the trial court, which can grant the remedies needed to
+enforce the contract’s transition terms (<a
+href="https://www.primerahora.com/noticias/gobierno-politica/notas/supremo-cancela-el-contrato-de-luma-y-ordena-una-transicion-de-un-ano/">Primera
+Hora, Nov. 25, 2026</a>), to order the data and systems handover
+directly. And I would keep the standby public operator able to hire the
+workforce on its own if the ServCo transfer is blocked.</p>
 <p>My reading: the handover is only as reliable as PREPA’s cash, which
 is why the transition account has to be funded first. And the workforce
 has a door. A standby public operator named as the owner’s designee
@@ -1378,7 +1415,11 @@ counts only costs that differ between options: the operator fee, the
 owner’s governance, the one time cost of the switch and its financing,
 and any change in efficiency. Fuel, purchased power, generation,
 pensions and legacy debt are the same under all three and are left out.
-Every input is in the ledger; the full model is
+So is what LUMA says voiding its extension would cost, about $1.3
+billion: LUMA leaves in 2027 whatever Puerto Rico chooses next, so
+whatever part of that claim Puerto Rico ends up owing is the same under
+all three options and arises before the 2029 to 2038 window. Every input
+is in the ledger; the full model is
 <code>model/trust_cost_model.py</code> and the full write up is
 <code>reports/Public trust cost model.md</code>.</p>
 <p>The starting point is PREPA’s certified budget for fiscal 2027: a
@@ -1785,7 +1826,7 @@ Rico arrives with its federal money intact.</p>
 <td>LUMA’s exit under the court</td>
 <td>Trial court, P3 Authority, PREPA</td>
 <td>None</td>
-<td>By Nov. 25, 2027</td>
+<td>By about Dec. 10, 2027 (exact date to confirm)</td>
 <td>Feasible, with litigation over money</td>
 </tr>
 <tr class="odd">
@@ -1842,7 +1883,7 @@ manager was convicted in 2010, and it now has an elected board (<a
 href="https://www.washingtontimes.com/news/2015/may/3/utility-regains-footing-after-criminal-activity-re/">Washington
 Times</a>).</p>
 <p><strong>“There is no time.”</strong> True for a full trust running
-the grid by November 2027. That is why the sequence matters: the law
+the grid by December 2027. That is why the sequence matters: the law
 now, a contracted operator for the transition, and the transfer of title
 only when the plan takes effect and FEMA approves.</p>
 <p><strong>“The Oversight Board will say no.”</strong> It might, and if
@@ -1978,7 +2019,7 @@ its first term, and seek the Oversight Board’s support</td>
 the exit under court supervision, with final payments tied to handing
 over data, systems and federal project files</td>
 <td>P3 Authority, PREPA, LUMA, trial court</td>
-<td>Nov. 25, 2027</td>
+<td>About Dec. 10, 2027 (exact date to confirm)</td>
 </tr>
 <tr class="even">
 <td>12</td>
