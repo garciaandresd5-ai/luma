@@ -340,7 +340,7 @@ EXTRA3 = [
 ("128", "The trial court supervises the transition and can grant the remedies needed to enforce the contract's transition terms.", "25;2026", PH25, V, S, PH25, "Primera Hora, Nov. 25, 2026: 'El Tribunal de Primera Instancia tendrá a su cargo supervisar la transición' and may grant procedural remedies needed to ensure compliance", "Secondary paraphrase of the opinion; the remedy passage after p. 83 was not read directly", "", "", ""),
 ("129", "Three hedges against the dissent's reading: fund the transition account anyway; ask the trial court to order the data and systems handover; keep the standby operator able to hire the workforce if the ServCo transfer is blocked.", "", "", V, OP, DOC, "Chapter 5, 'One risk runs straight at these clauses'", "My recommendation", "", "", ""),
 ("130", "LUMA's claimed cost of voiding its extension, about $1.3 billion, is left out of the cost model because LUMA leaves in 2027 under every option; any part owed is the same under all three and arises before 2029 to 2038.", "1.3;2027;2029;2038", SJ13, V, OP, CM, "Model window fiscal 2029 to 2038; LUMA figure per San Juan Daily Star (AL-10)", "My reasoning on model scope; the dollar figure is LUMA's", "", "", ""),
-("131", "Report header: dated Dec. 1, 2026, revised Dec. 12, 2026.", "1;12;2026", "", V, OP, DOC, "Header", "Date", "", "", ""),
+("131", "Report footer: revised Dec. 12, 2026; the opening paragraph with the date was removed at the author's request on Dec. 12, 2026.", "12;2026", "", V, OP, DOC, "Footer", "Date", "", "", ""),
 ]
 
 def rows():

@@ -2,8 +2,6 @@
 
 *A policy report on the transition ordered by the Supreme Court of Puerto Rico, the case for a public trust as the grid's owner, and the steps and dates that decide whether it works.*
 
-Dec. 1, 2026, revised Dec. 12, 2026. This report expands the op ed "LUMA se va, ¿ahora qué hacemos?". Every number and link in this report is traced to its source in a public claims ledger, `audit/claims.csv`. My own arithmetic is labeled as mine and can be rerun. The report reads as one argument in three parts: the problem, the answer and how to get there. The executive summary gives the verdict first, each chapter opens with the question it answers, and the annexes hold the technical detail.
-
 ## Contents
 
 <nav id="toc"></nav>
